@@ -1,22 +1,13 @@
 {
   "board": {
-    "612230": {
-      "domain": "frontend-backend",
-      "firstSeenAt": "2026-11-23T00:45:56.544Z",
-      "fullName": "nvm-sh/nvm",
-      "language": "Shell",
-      "rank": 9,
-      "starsThisWeek": 651,
-      "url": "https://github.com/nvm-sh/nvm"
-    },
-    "1061953414": {
+    "1015815983": {
       "domain": "ai",
-      "firstSeenAt": "2026-11-15T23:55:44.013Z",
-      "fullName": "anthropics/skills",
+      "firstSeenAt": "2026-11-30T01:53:31.048Z",
+      "fullName": "zhouxiaoka/autoclip",
       "language": "Python",
-      "rank": 6,
-      "starsThisWeek": 3864,
-      "url": "https://github.com/anthropics/skills"
+      "rank": 4,
+      "starsThisWeek": 5298,
+      "url": "https://github.com/zhouxiaoka/autoclip"
     },
     "1073224795": {
       "domain": "ai",
@@ -24,7 +15,7 @@
       "fullName": "obra/superpowers",
       "language": "Shell",
       "rank": 2,
-      "starsThisWeek": 7956,
+      "starsThisWeek": 6230,
       "url": "https://github.com/obra/superpowers"
     },
     "1136590548": {
@@ -32,8 +23,8 @@
       "firstSeenAt": "2026-11-23T00:45:56.544Z",
       "fullName": "affaan-m/ECC",
       "language": "JavaScript",
-      "rank": 4,
-      "starsThisWeek": 5444,
+      "rank": 6,
+      "starsThisWeek": 4277,
       "url": "https://github.com/affaan-m/ECC"
     },
     "1140843380": {
@@ -42,7 +33,7 @@
       "fullName": "mvanhorn/last30days-skill",
       "language": "Python",
       "rank": 5,
-      "starsThisWeek": 4731,
+      "starsThisWeek": 4898,
       "url": "https://github.com/mvanhorn/last30days-skill"
     },
     "1148788086": {
@@ -51,7 +42,7 @@
       "fullName": "mattpocock/skills",
       "language": "Shell",
       "rank": 3,
-      "starsThisWeek": 5545,
+      "starsThisWeek": 5366,
       "url": "https://github.com/mattpocock/skills"
     },
     "1229774092": {
@@ -60,35 +51,44 @@
       "fullName": "elementalsouls/Claude-BugHunter",
       "language": "Python",
       "rank": 1,
-      "starsThisWeek": 11269,
+      "starsThisWeek": 11133,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
-    "1331261687": {
-      "domain": "ai",
-      "firstSeenAt": "2026-11-08T23:38:50.039Z",
-      "fullName": "milind-soni/OpenMausBot",
-      "language": "TypeScript",
-      "rank": 8,
-      "starsThisWeek": 3728,
-      "url": "https://github.com/milind-soni/OpenMausBot"
+    "1469638984": {
+      "domain": "frontend-backend",
+      "firstSeenAt": "2026-11-30T01:53:31.048Z",
+      "fullName": "Aenvo/MuseLink",
+      "language": "Rust",
+      "rank": 10,
+      "starsThisWeek": 294,
+      "url": "https://github.com/Aenvo/MuseLink"
     },
-    "1356077516": {
+    "1469678325": {
+      "domain": "frontend-backend",
+      "firstSeenAt": "2026-11-30T01:53:31.048Z",
+      "fullName": "linjiejim/ohmwork",
+      "language": "TypeScript",
+      "rank": 9,
+      "starsThisWeek": 825,
+      "url": "https://github.com/linjiejim/ohmwork"
+    },
+    "1471422729": {
       "domain": "ai",
-      "firstSeenAt": "2026-11-23T00:45:56.544Z",
-      "fullName": "kajisho5/ffmpeg-skill",
+      "firstSeenAt": "2026-11-30T01:53:31.048Z",
+      "fullName": "alesha-pro/llm.asm",
       "language": "Python",
       "rank": 7,
-      "starsThisWeek": 3748,
-      "url": "https://github.com/kajisho5/ffmpeg-skill"
+      "starsThisWeek": 3730,
+      "url": "https://github.com/alesha-pro/llm.asm"
     },
-    "1462885033": {
-      "domain": "frontend-backend",
-      "firstSeenAt": "2026-11-23T00:45:56.544Z",
-      "fullName": "dynamicdeblackice-commits/joplin-arvella-notes",
+    "1471624301": {
+      "domain": "ai",
+      "firstSeenAt": "2026-11-30T01:53:31.048Z",
+      "fullName": "nexu-io/opengame",
       "language": "TypeScript",
-      "rank": 10,
-      "starsThisWeek": 147,
-      "url": "https://github.com/dynamicdeblackice-commits/joplin-arvella-notes"
+      "rank": 8,
+      "starsThisWeek": 3608,
+      "url": "https://github.com/nexu-io/opengame"
     }
   },
   "intros": {
@@ -199,6 +199,10 @@
     "1008304614": {
       "intro": "Semantica 專為 AI 代理打造圖譜原生基礎設施，解決傳統黑箱 AI 缺乏可解釋性與稽核軌跡的問題。核心特色包含：建立 Context Graph 與知識圖譜、決策智慧、W3C PROV-O 完整溯源、確定性推理引擎與本體論管理，支援多源資料管線及企業數據平台直連。適合在金融、醫療等高風險受監管領域中，需要嚴格合規、可追溯且具備確定性推理的 AI 平台與合規團隊。",
       "introAt": "2026-08-16T22:30:27.586Z"
+    },
+    "1015815983": {
+      "intro": "AutoClip 是開源的 OpusClip 替代方案，專為短片、播客與直播設計。主打本機優先，免訂閱月費，能自動尋找亮點、智慧重構並生成字幕與封面。核心特色包含全新 AI 風格複製器、36 種樣板及內建 MCP 支援 AI Agent。提供桌面應用程式、命令列與 Docker 自架選項，適合內容創作者快速輸出 TikTok、YouTube Shorts、Reels 及小紅書等平台影片。",
+      "introAt": "2026-11-30T01:53:31.048Z"
     },
     "1024118326": {
       "intro": "WeKnora 解決企業文件理解、語意檢索與自主推理的難題。它整合 RAG 快速問答、ReAct Agent 複雜任務處理，以及將原始文件轉為自動維護 Markdown 知識庫的 Wiki 模式。支援飛書、Notion、GitLab 等多源同步、10+ 種檔案格式、20+ 種大語言模型（含 Ollama、OpenAI、DeepSeek），並具備跨工作區 RBAC 權限管理與 Langfuse 可觀測性，適合需要建立私有、具備自我進化與推理能力的企業級智慧知識庫與聊天機器人應用。",
@@ -515,120 +519,32 @@
     "1462885033": {
       "intro": "本專案提供一個基於 Joplin 資料模型的桌面筆記應用程式，主打端到端加密與本地優先架構，讓使用者能在離線狀態下安全管理 Markdown 筆記。核心特色包含階層式筆記本、全文檢索、版本歷史，以及支援 WebDAV 與檔案系統的雙向同步引擎。非常適合重視隱私、習慣離線作業並需要跨平台同步 Markdown 知識庫的研究人員與文字工作者。",
       "introAt": "2026-11-23T00:45:56.544Z"
+    },
+    "1469638984": {
+      "intro": "MuseLink 是一款基於 Rust 與 Tauri 開發的跨網路遠端管理工具。它解決了多台 Windows、Linux 與 macOS 裝置間的連線與操控問題，無需公網固定 IP。\n\n核心特色包含：支援 Tailscale 與 Cloudflare 隧道進行安全加密直連；提供細粒度檔案授權與原生二進位直傳；並具備 Windows 專屬的寫受限沙箱與三檔命令審批機制。\n\n適合需要在跨網路環境中，安全檢索、讀寫檔案或遠端執行專案命令的多裝置協作者。",
+      "introAt": "2026-11-30T01:53:31.048Z"
+    },
+    "1469678325": {
+      "intro": "Ohmwork 是一個互動式電子電路學習平台，旨在填補傳統靜態教材與複雜仿真軟體間的空白，讓零基礎學習者不用先成為工程師，就能透過動手調整滑塊與參數，即時看見電路反應。平台包含 4 個階段、12 章共 54 節課程，結合動態 SVG 向量電路圖、即時計算的數學模型、語音動畫與 ⌘K 快速搜尋。支援手機操作與本地或雲端進度同步，採用 React 19、TypeScript 與 MDX 開發，適合想以直覺互動方式由淺入深學習電路、感測器與 PCB 設計的學習者。",
+      "introAt": "2026-11-30T01:53:31.048Z"
+    },
+    "1471422729": {
+      "intro": "這個專案透過純 x86-64組合語言（NASM）與零 libc 依賴，將大型語言模型、模型訓練與虛擬化直接實作在裸機、Ring -1 虛擬化與 Linux 核心 eBPF 中。核心特色包含僅 15.1 KB 的 Qwen3 推論（超越 llama.cpp 效能）、開機即用的裸機作業系統、Mini-GPT 訓練器及 eBPF LSM 整合，且皆具備與 PyTorch 高度數值對齊的驗證表現。適合極致效能追求者、底層系統開發與 AI 邊緣運算研究者使用。",
+      "introAt": "2026-11-30T01:53:31.048Z"
+    },
+    "1471624301": {
+      "intro": "OpenGame 是首款開源超級遊戲代理，能將 DeepSeek、Claude Code 等本地編碼代理轉化為全端 AI 遊戲工作室。支援從單一提示詞直接打造 AAA 級 3D 世界或可變現的小遊戲。核心特色包含內建 25 款可遊玩範本、支援一鍵重混與換風格，並提供自動化邏輯檢查與發布渠道。適合獨立遊戲開發者與創作者進行快速原型開發、Vibe Coding 與跨平台小遊戲發布。",
+      "introAt": "2026-11-30T01:53:31.048Z"
     }
   },
-  "lastBoardPushAt": "2026-11-23T00:45:56.544Z",
-  "lastNewsPushAt": "2026-11-29T01:12:41.878Z",
+  "lastBoardPushAt": "2026-11-30T01:53:31.048Z",
+  "lastNewsPushAt": "2026-11-30T01:53:31.048Z",
   "publish": {
     "boardSummary": {
-      "generatedAt": "2026-11-23T00:45:56.544Z",
-      "summary": "本次綜合榜 #1 為 elementalsouls/Claude-BugHunter，榜單共計 7 個新進、0 個竄升、2 個下降，其中新進全數分佈於 AI 5 個與前後端 2 個領域。"
+      "generatedAt": "2026-11-30T01:53:31.048Z",
+      "summary": "本次榜單共 5 個新進、0 個竄升、1 個下降，新進與竄升集中於 AI 3 個與前後端 2 個領域，綜合榜首由 elementalsouls/Claude-BugHunter 奪下。"
     },
     "feed": [
-      {
-        "content": "Grafana 官方發布多個版本更新，修復了數個安全性漏洞。建議開發者與維運團隊盡速升級相關版本，以確保基礎設施安全。",
-        "id": "news:https://grafana.com/grafana/download",
-        "publishedAt": "2026-11-25T03:29:56.134Z",
-        "title": "Grafana 發布多個版本安全性更新以修復漏洞",
-        "type": "news",
-        "url": "https://grafana.com/grafana/download"
-      },
-      {
-        "content": "開發團隊正式推出 Ternary Bonsai 2.5 27B 模型，帶來全新的模型架構與效能表現，為開發者在建構 AI 應用時提供更多選擇。",
-        "id": "news:https://prismml.com/news/bonsai-2-5-27b",
-        "publishedAt": "2026-11-25T03:29:56.134Z",
-        "title": "Ternary Bonsai 2.5 27B 模型正式發布",
-        "type": "news",
-        "url": "https://prismml.com/news/bonsai-2-5-27b"
-      },
-      {
-        "content": "Confluent 團隊嘗試利用 AI 編碼代理將 Kafka Java 用戶端重寫為 Rust 語言，歷時三個月後決定放棄並重新來過，為 AI 輔助開發提供深刻實務省思。",
-        "id": "news:https://thenewstack.io/confluent-kafka-rust-agents",
-        "publishedAt": "2026-11-25T03:29:56.134Z",
-        "title": "Confluent 以 AI 重寫 Kafka Java 用戶端遭遇挫折後重新開始",
-        "type": "news",
-        "url": "https://thenewstack.io/confluent-kafka-rust-agents/"
-      },
-      {
-        "content": "最新研究指出矩陣乘法的運算複雜度為 Θ(n^2.25)，在基礎計算理論上取得進展，有助於未來在高效能運算與機器學習中優化大規模運算效能。",
-        "id": "news:https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-        "publishedAt": "2026-11-25T03:29:56.134Z",
-        "title": "矩陣乘法演算法複雜度研究取得新突破",
-        "type": "news",
-        "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
-      },
-      {
-        "content": "技術團隊分享 iFood 將 AI 編碼代理推廣至 15,000 個程式碼儲存庫的實戰經驗，探討大規模分散式環境中的自動化工作流程與品質管理策略。",
-        "id": "news:https://openai.com/business/customer-stories/ifood",
-        "publishedAt": "2026-11-25T03:29:56.134Z",
-        "title": "iFood 如何在 15,000 個儲存庫中規模化應用 AI 編碼代理",
-        "type": "news",
-        "url": "https://openai.com/business/customer-stories/ifood"
-      },
-      {
-        "content": "研究團隊利用 AI 代理與形式化驗證技術改善量子演算法，展示 AI 在核融合與化學等科學計算領域中的實際應用潛力。",
-        "id": "news:https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-        "publishedAt": "2026-11-25T03:29:56.134Z",
-        "title": "結合 AI 代理與形式化驗證尋找更快的量子演算法",
-        "type": "news",
-        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-      },
-      {
-        "content": "介紹針對機器人操作的 Sim2Real 工作流程，結合 Isaac Lab 與 Newton 進行障礙迴避訓練，為具身智能開發者提供參考案例。",
-        "id": "news:https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-        "publishedAt": "2026-11-25T03:29:56.134Z",
-        "title": "Microduck 障礙迴避：基於 Isaac Lab 與 Newton 的 Sim2Real 工作流程",
-        "type": "news",
-        "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance"
-      },
-      {
-        "content": "針對 3D 生成模型推出詳盡的微調指南，深入探討模型訓練、參數調整與優化策略，為相關領域開發者提供實用的技術參考。",
-        "id": "news:https://huggingface.co/blog/3d-lora-finetuning",
-        "publishedAt": "2026-11-25T03:29:56.134Z",
-        "title": "3D 生成模型微調技術指南",
-        "type": "news",
-        "url": "https://huggingface.co/blog/3d-lora-finetuning"
-      },
-      {
-        "content": "最新測試顯示 GPT-6 模型具備原生且內建的蛋白質設計能力，可應用於生醫領域的分子結構設計，標誌著 LLM 在跨領域科學研究上的延伸。",
-        "id": "news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-        "publishedAt": "2026-11-25T03:29:56.134Z",
-        "title": "GPT-6 模型展現內建蛋白質設計能力",
-        "type": "news",
-        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
-      },
-      {
-        "content": "開源郵件伺服器專案 Stalwart 宣佈現已成為 Microsoft Exchange 的直接替代方案，為企業與開發者提供開源且支援現代協定的基礎設施選擇。",
-        "id": "news:https://stalw.art/blog/microsoft-exchange-replacement",
-        "publishedAt": "2026-11-25T03:29:56.134Z",
-        "title": "Stalwart 推出可直接替換 Microsoft Exchange 的郵件伺服器方案",
-        "type": "news",
-        "url": "https://stalw.art/blog/microsoft-exchange-replacement/"
-      },
-      {
-        "content": "高效能 UI 框架 GPUI 宣佈將從主專案中獨立出來建立專屬儲存庫，推動生態系發展並方便外部開發者參與貢獻。",
-        "id": "news:https://github.com/zed-industries/gpui",
-        "publishedAt": "2026-11-25T03:29:56.134Z",
-        "title": "GPUI 框架將獨立建立專屬儲存庫",
-        "type": "news",
-        "url": "https://github.com/zed-industries/gpui"
-      },
-      {
-        "content": "隱私導向搜尋引擎 Kagi 旗下新產品 Kagi Mail 宣佈推出公開測試版，提供注重隱私與高效郵件管理的用戶與開發者進行體驗評測。",
-        "id": "news:https://blog.kagi.com/kagi-mail-public-beta",
-        "publishedAt": "2026-11-25T03:29:56.134Z",
-        "title": "Kagi Mail 開放公開測試版",
-        "type": "news",
-        "url": "https://blog.kagi.com/kagi-mail-public-beta"
-      },
-      {
-        "content": "OpenAI 在最新預印論文中宣稱，已成功解決自 1969 年以來困擾理論計算機科學界長達 57 年的數學難題。這項突破可能對底層 AI 計算架構與效率帶來深遠影響，備受業界關注。",
-        "id": "news:https://thenewstack.io/openai-matrix-multiplication-exponent",
-        "publishedAt": "2026-11-26T02:45:13.516Z",
-        "title": "OpenAI 宣稱解決影響 AI 計算核心的 57 年數學難題",
-        "type": "news",
-        "url": "https://thenewstack.io/openai-matrix-multiplication-exponent/"
-      },
       {
         "content": "JetBrains 推出專為快速程式碼編輯與工具互動設計的開源程式碼模型 Mellum 最新變體。該模型透過精簡思考過程，實現了減少 45% Token 消耗量的顯著效率提升，對開發者在日常編碼中的 AI 輔助成本有直接幫助。",
         "id": "news:https://thenewstack.io/jetbrains-mellum2-1-instruct-coding-model",
@@ -924,253 +840,226 @@
         "title": "Unkernel：將真實 Linux 核心編譯為 WebAssembly 的前瞻工程實作",
         "type": "news",
         "url": "https://unkernel.dev"
+      },
+      {
+        "id": "repo:1015815983:new:2026-11-30",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "zhouxiaoka/autoclip 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/zhouxiaoka/autoclip"
+      },
+      {
+        "id": "repo:1471422729:new:2026-11-30",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "alesha-pro/llm.asm 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/alesha-pro/llm.asm"
+      },
+      {
+        "id": "repo:1471624301:new:2026-11-30",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "nexu-io/opengame 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/nexu-io/opengame"
+      },
+      {
+        "id": "repo:1469678325:new:2026-11-30",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "linjiejim/ohmwork 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/linjiejim/ohmwork"
+      },
+      {
+        "id": "repo:1469638984:new:2026-11-30",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "Aenvo/MuseLink 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/Aenvo/MuseLink"
+      },
+      {
+        "content": "獨立網頁瀏覽器引擎 Ladybird 正式發布首個 Alpha 版本，這是朝向完全自主、不依賴現有主流核心的跨平台瀏覽器邁出的重大開源里程碑。",
+        "id": "news:https://simonwillison.net/2026/Nov/23/ladybird",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "Ladybird 瀏覽器引擎釋出首個 Alpha 版本",
+        "type": "news",
+        "url": "https://simonwillison.net/2026/Nov/23/ladybird/"
+      },
+      {
+        "content": "本文深入探討在分散式系統中如何透過 Database Pin 技術，在確保強讀寫一致性的同時達成零停機資料庫遷移，對資料庫架構設計極具參考價值。",
+        "id": "news:https://linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "實現強讀寫一致性與零停機的資料庫遷移技術探討",
+        "type": "news",
+        "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency"
+      },
+      {
+        "content": "探討在多個 AI 代理共用 AWS IAM 角色進行 Bedrock 推論時所帶來的帳單追蹤難題，並分析如何透過工具精確歸屬各個工作負載的成本。",
+        "id": "news:https://thenewstack.io/attribute-aws-ai-spend",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "當三個 AI 代理共用一個 IAM 角色時如何追蹤成本",
+        "type": "news",
+        "url": "https://thenewstack.io/attribute-aws-ai-spend/"
+      },
+      {
+        "content": "分析在設計 AI 代理時的常見盲點：盲目餵入過多背景資料常導致模型注意力分散、降低執行穩定性，探討如何精準控制上下文以提升代理表現。",
+        "id": "news:https://thenewstack.io/ai-agent-data-reliability",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "為什麼給予 AI 代理更多資料反而會降低其可靠性",
+        "type": "news",
+        "url": "https://thenewstack.io/ai-agent-data-reliability/"
+      },
+      {
+        "content": "探討在設計 AI 代理任務時的約束條件與控制方法，分析如何在保持靈活性同時精確調校 AI 生成的結果。",
+        "id": "news:https://githubnext.com/posts/four-knobs",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "AI 代理技能：如何透過四個旋鈕精細控制代理產出",
+        "type": "news",
+        "url": "https://githubnext.com/posts/four-knobs/"
+      },
+      {
+        "content": "介紹一款專為終端設備設計的超小參數代理語言模型 BotPsy，探討如何在資源受限的設備上實現高效的個人助理功能。",
+        "id": "news:https://huggingface.co/blog/qvac/botpsy",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "BotPsy：基於十億參數以下端側代理語言模型的個人助理",
+        "type": "news",
+        "url": "https://huggingface.co/blog/qvac/botpsy"
+      },
+      {
+        "content": "一個將瀏覽器分頁虛擬化為 Kubernetes 節點的實驗性專案，展示了創新的叢集架構與容器化思維，對容器調度與瀏覽器技術具啟發性。",
+        "id": "news:https://tabernet.es/",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "Tabernetes：將瀏覽器分頁作為節點的 Kubernetes 集群",
+        "type": "news",
+        "url": "https://tabernet.es/"
+      },
+      {
+        "content": "熱門開源後端專案 PocketBase 宣佈將代管與基礎設施遷移出 GitHub，改由自主託管平台運行，對依賴該專案的開發者在源碼取得與貢獻流程上帶來重大變動。",
+        "id": "news:https://github.com/pocketbase/pocketbase/issues/7872",
+        "publishedAt": "2026-11-30T01:53:31.048Z",
+        "title": "開源專案 PocketBase 正式宣佈離開 GitHub",
+        "type": "news",
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872"
       }
     ],
     "news": {
-      "generatedAt": "2026-11-29T01:12:41.878Z",
+      "generatedAt": "2026-11-30T01:53:31.048Z",
       "items": [
         {
-          "content": "資安研究發現，開源模型社群 Hugging Face 上出現偽裝成 GGUF 格式的惡意模型，目前已累積超過 2,400 名受害者。過去社群普遍認為 GGUF 等量化格式相較於容易執行任意程式碼的 Pickle 格式更加安全，但攻擊者仍找到了嵌入惡意酬載的漏洞手段。此事件對仰賴開源模型進行本地部署的 AI 開發者敲響警鐘，提醒團隊在下載和載入未經審查的第三方模型權重時，必須建立沙盒隔離與安全性校驗機制。",
+          "content": "獨立網頁瀏覽器引擎 Ladybird 正式發布首個 Alpha 版本，這是朝向完全自主、不依賴現有主流核心的跨平台瀏覽器邁出的重大開源里程碑。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "sourceId": "simonwillison",
+          "sourceTitle": "Ladybird's first alpha release",
           "sources": [
-            "hn"
+            "simonwillison"
           ],
-          "title": "Hugging Face 驚現夾帶惡意軟體的 GGUF 模型，已波及逾 2,400 名受害者",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-          "weightedScore": 259
+          "title": "Ladybird 瀏覽器引擎釋出首個 Alpha 版本",
+          "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+          "weightedScore": 100
         },
         {
-          "content": "串流巨頭 Spotify 正式發布其 9 月份大規模服務中斷的事後檢討報告（Post-mortem）。報告詳細拆解了當時系統故障的根本原因、級聯反應過程以及工程團隊在復原過程中所面臨的挑戰。對於維護大規模微服務架構與分散式系統的後端與 DevOps 工程師而言，此份檢討報告提供了寶貴的架構設計借鏡，特別是在依賴隔離、自動故障切換機制以及大規模流量驟增時的容災策略。",
+          "content": "本文深入探討在分散式系統中如何透過 Database Pin 技術，在確保強讀寫一致性的同時達成零停機資料庫遷移，對資料庫架構設計極具參考價值。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "lobsters-devops",
-          "sourceTitle": "Spotify September Outage: What we learnt",
+          "sourceTitle": "The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency",
           "sources": [
             "lobsters-devops"
           ],
-          "title": "Spotify 公布九月重大中斷事後檢討：大規模雲端系統故障分析與經驗總結",
-          "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+          "title": "實現強讀寫一致性與零停機的資料庫遷移技術探討",
+          "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency",
           "weightedScore": 100
         },
         {
-          "content": "Google 發表全新注意力機制架構 DeepCrossAttention，能在維持大型語言模型輸出品質的前提下，將注意力計算與推論延遲降低至多 3 倍。這項技術針對現有 Transformer 架構中 Cross-Attention 的計算瓶頸進行重構，大幅減少了記憶體頻寬負載與計算複雜度。對於從事底層模型訓練、推論加速與自託管基礎設施最佳化的工程師而言，此架構有望大幅降低大規模模型服務的硬體成本並提升即時吞吐量。",
+          "content": "探討在多個 AI 代理共用 AWS IAM 角色進行 Bedrock 推論時所帶來的帳單追蹤難題，並分析如何透過工具精確歸屬各個工作負載的成本。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "thenewstack",
+          "sourceTitle": "Three AI agents share one IAM role. Which one ran up the bill?",
+          "sources": [
+            "thenewstack"
+          ],
+          "title": "當三個 AI 代理共用一個 IAM 角色時如何追蹤成本",
+          "url": "https://thenewstack.io/attribute-aws-ai-spend/",
+          "weightedScore": 50
+        },
+        {
+          "content": "分析在設計 AI 代理時的常見盲點：盲目餵入過多背景資料常導致模型注意力分散、降低執行穩定性，探討如何精準控制上下文以提升代理表現。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "thenewstack",
+          "sourceTitle": "Why giving AI agents more data can actually make them less reliable",
+          "sources": [
+            "thenewstack"
+          ],
+          "title": "為什麼給予 AI 代理更多資料反而會降低其可靠性",
+          "url": "https://thenewstack.io/ai-agent-data-reliability/",
+          "weightedScore": 50
+        },
+        {
+          "content": "探討在設計 AI 代理任務時的約束條件與控制方法，分析如何在保持靈活性同時精確調校 AI 生成的結果。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+          "sourceId": "github-next",
+          "sourceTitle": "Agent skill: dialing in the work, four knobs at a time",
           "sources": [
-            "hn"
+            "github-next"
           ],
-          "title": "Google 提出 DeepCrossAttention 新架構：推論速度提升高達 3 倍且維持同等模型品質",
-          "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-          "weightedScore": 597
+          "title": "AI 代理技能：如何透過四個旋鈕精細控制代理產出",
+          "url": "https://githubnext.com/posts/four-knobs/",
+          "weightedScore": 100
         },
         {
-          "content": "一項針對 Anthropic 程式碼工具 Claude Code 的初步實證研究指出，開發者提供任務指引時所採用的敘述框架（Task Framing），會直接影響 AI 模型在解析專案結構、編寫測試與產生程式碼時的執行路徑與準確度。研究發現特定約束引導方式能顯著降低代理人的無效推論迴圈。此研究為日常依賴 AI Agent 進行輔助程式開發的工程師提供了實用的提示工程與工作流設計指引。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "sources": [
-            "hn"
-          ],
-          "title": "實證研究：任務框架描述（Task Framing）如何改變 Claude Code 的行為表現",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "weightedScore": 906
-        },
-        {
-          "content": "技術團隊分享了在單張 NVIDIA RTX PRO 6000 顯示卡上部署與調校 Inkling 2 Mini 模型的工程實踐。作者利用爬山演算法（Hill-climbing）針對推論引擎的各項超參數、記憶體配置與批次調度進行系統性搜尋，成功在有限硬體資源下壓榨出最高的推論效能。這項深度實作經驗為需要在單 GPU 或邊緣工作站環境最佳化小型開源模型推論的 AI 與 MLOps 工程師提供了具體的調校方法論。",
+          "content": "介紹一款專為終端設備設計的超小參數代理語言模型 BotPsy，探討如何在資源受限的設備上實現高效的個人助理功能。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "huggingface-blog",
-          "sourceTitle": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+          "sourceTitle": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
           "sources": [
             "huggingface-blog"
           ],
-          "title": "單張 RTX PRO 6000 實測：以爬山演算法極限調優 Inkling 2 Mini 推論效能",
-          "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+          "title": "BotPsy：基於十億參數以下端側代理語言模型的個人助理",
+          "url": "https://huggingface.co/blog/qvac/botpsy",
           "weightedScore": 100
         },
         {
-          "content": "DevOps 工程團隊深入剖析了自動化組態管理工具 Ansible 在最新版 Ubuntu 26 節點執行特權提升（become / sudo）時發生超時與中斷的底層技術原因。文章追蹤了 Ubuntu 新版本中 PAM、TTY 處理與使用者環境權限配置的變更，並給出了具體的 Ansible 參數調整與設定解決方案。這對於管理現代 Linux 基礎設施與自動化部署管線的維運工程師而言，是避免重大部署失敗的重要參考。",
+          "content": "一個將瀏覽器分頁虛擬化為 Kubernetes 節點的實驗性專案，展示了創新的叢集架構與容器化思維，對容器調度與瀏覽器技術具啟發性。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "lobsters-devops",
-          "sourceTitle": "Ansible Fails waiting for privilege escalation on Ubuntu 26",
+          "sourceId": "hn",
+          "sourceTitle": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
           "sources": [
-            "lobsters-devops"
+            "hn"
           ],
-          "title": "Ansible 在 Ubuntu 26 特權提升失敗的深度排查與底層機制解析",
-          "url": "https://www.jeffgeerling.com/blog/2026/ansible-fails-become-ubuntu2604/",
-          "weightedScore": 100
+          "title": "Tabernetes：將瀏覽器分頁作為節點的 Kubernetes 集群",
+          "url": "https://tabernet.es/",
+          "weightedScore": 222
         },
         {
-          "content": "開源專案 Unkernel 成功將真實的 Linux 核心編譯為 WebAssembly（Wasm）模組，使完整的 Linux 作業系統環境得以直接在 Wasm 執行階段內運行。這項突破打破了傳統作業系統與沙盒環境的界限，讓開發者無需底層硬體虛擬化技術即可在瀏覽器或輕量級伺服器端環境中快速啟動 Linux 實例。這為邊緣運算、輕量容器替代方案以及瀏覽器內的沙盒隔離技術開闢了全新的架構可能性。",
+          "content": "熱門開源後端專案 PocketBase 宣佈將代管與基礎設施遷移出 GitHub，改由自主託管平台運行，對依賴該專案的開發者在源碼取得與貢獻流程上帶來重大變動。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+          "sourceTitle": "PocketBase has moved off GitHub",
           "sources": [
             "hn"
           ],
-          "title": "Unkernel：將真實 Linux 核心編譯為 WebAssembly 的前瞻工程實作",
-          "url": "https://unkernel.dev",
-          "weightedScore": 575
+          "title": "開源專案 PocketBase 正式宣佈離開 GitHub",
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "weightedScore": 389
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Upcoming deprecation of selected GitHub Copilot models in mid-November",
-      "url": "https://github.blog/changelog/2026-10-15-upcoming-deprecation-of-selected-github-copilot-models-in-mid-november"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "OpenAI promised developers six months’ notice. GPT-4o users got three.",
-      "url": "https://thenewstack.io/openai-gpt4o-api-shutdown"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Agentic autofix for code scanning alerts general availability",
-      "url": "https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "Introducing Muse Spark Open: the most capable US open-weight model to date",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1x6r9pz/introducing_muse_spark_open_the_most_capable_us"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB · Hugging Face",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1x6o31q/nvidianvidianemotron35bolt74ba9b24gb_hugging_face"
-    },
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "gh-nodejs",
-      "sources": [
-        "gh-nodejs"
-      ],
-      "title": "2026-10-14, Version 26.12.0 (Current), @richardlau",
-      "url": "https://github.com/nodejs/node/releases/tag/v26.12.0"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Vercel adds always-on workers to run more of your backend",
-      "url": "https://thenewstack.io/vercel-faces-its-daemons"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "Granite Switch 4.1: Chat, Decisions, and Speech from One Endpoint",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "A fully programmable secure web gateway",
-      "url": "https://blog.cloudflare.com/programmable-gateway-dlp"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Deploy with Void",
-      "url": "https://blog.cloudflare.com/deploy-with-void"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "The AI race: China's open-weight models trail US closed models by just 7 months",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1x5pjv7/the_ai_race_chinas_openweight_models_trail_us"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "kubernetes-blog",
-      "sources": [
-        "kubernetes-blog"
-      ],
-      "title": "Why Is My Kubernetes Job Still Pending? Tracing Kueue Admission with Headlamp",
-      "url": "https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "cncf-blog",
-      "sources": [
-        "cncf-blog"
-      ],
-      "title": "Carbon as a first-class signal: Bringing software carbon intensity to OpenTelemetry",
-      "url": "https://cncf.io/blog/2026/10/15/carbon-as-a-first-class-signal-bringing-software-carbon-intensity-to-opentelemetry"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-15T23:00:22.238Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Online ads weaponised to deliver ‘zero-click’ spyware, researchers say",
-      "url": "https://theguardian.com/technology/2026/oct/15/israeli-firm-digital-ads-enabling-installation-of-zero-click-spyware-researchers-say"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-10-16T22:45:53.308Z",
@@ -6577,6 +6466,86 @@
       ],
       "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
       "url": "https://unkernel.dev/"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-11-30T01:53:31.048Z",
+      "sourceId": "simonwillison",
+      "sources": [
+        "simonwillison"
+      ],
+      "title": "Ladybird's first alpha release",
+      "url": "https://simonwillison.net/2026/Nov/23/ladybird"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-11-30T01:53:31.048Z",
+      "sourceId": "lobsters-devops",
+      "sources": [
+        "lobsters-devops"
+      ],
+      "title": "The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency",
+      "url": "https://linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-11-30T01:53:31.048Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "Three AI agents share one IAM role. Which one ran up the bill?",
+      "url": "https://thenewstack.io/attribute-aws-ai-spend"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-11-30T01:53:31.048Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "Why giving AI agents more data can actually make them less reliable",
+      "url": "https://thenewstack.io/ai-agent-data-reliability"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-11-30T01:53:31.048Z",
+      "sourceId": "github-next",
+      "sources": [
+        "github-next"
+      ],
+      "title": "Agent skill: dialing in the work, four knobs at a time",
+      "url": "https://githubnext.com/posts/four-knobs"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-11-30T01:53:31.048Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+      "url": "https://huggingface.co/blog/qvac/botpsy"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-11-30T01:53:31.048Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+      "url": "https://tabernet.es/"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-11-30T01:53:31.048Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872"
     }
   ]
 }
