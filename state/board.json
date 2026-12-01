@@ -538,117 +538,13 @@
     }
   },
   "lastBoardPushAt": "2026-11-30T01:53:31.048Z",
-  "lastNewsPushAt": "2026-11-30T01:53:31.048Z",
+  "lastNewsPushAt": "2026-12-01T09:21:11.027Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-11-30T01:53:31.048Z",
       "summary": "本次榜單共 5 個新進、0 個竄升、1 個下降，新進與竄升集中於 AI 3 個與前後端 2 個領域，綜合榜首由 elementalsouls/Claude-BugHunter 奪下。"
     },
     "feed": [
-      {
-        "content": "JetBrains 推出專為快速程式碼編輯與工具互動設計的開源程式碼模型 Mellum 最新變體。該模型透過精簡思考過程，實現了減少 45% Token 消耗量的顯著效率提升，對開發者在日常編碼中的 AI 輔助成本有直接幫助。",
-        "id": "news:https://thenewstack.io/jetbrains-mellum2-1-instruct-coding-model",
-        "publishedAt": "2026-11-26T02:45:13.516Z",
-        "title": "JetBrains 推出全新 Mellum 程式碼模型，Token 消耗量減少 45%",
-        "type": "news",
-        "url": "https://thenewstack.io/jetbrains-mellum2-1-instruct-coding-model/"
-      },
-      {
-        "content": "Google 正式宣布推出 Gemini 4 Carbon，為開發者與企業用戶提供最新的 AI 模型能力更新，進一步擴展其模型生態系與應用場景。",
-        "id": "news:https://deepmind.google/blog/gemini-4-carbon-is-now-available",
-        "publishedAt": "2026-11-26T02:45:13.516Z",
-        "title": "Google 推出全新 Gemini 4 Carbon 模型",
-        "type": "news",
-        "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
-      },
-      {
-        "content": "平台推出全新 Search for Agents 功能，只要開啟開關即可讓網站對 AI 代理完全可搜尋。包含自動內容索引、可發現的搜尋 API 以及原生的 HTTP QUERY 支援，方便 AI 代理更有效率地抓取與檢索網站資料。",
-        "id": "news:https://blog.cloudflare.com/search-for-agents",
-        "publishedAt": "2026-11-26T02:45:13.516Z",
-        "title": "推出 Search for Agents 功能，讓網站支援 AI 代理搜尋",
-        "type": "news",
-        "url": "https://blog.cloudflare.com/search-for-agents/"
-      },
-      {
-        "content": "GitHub 官方發布公告指出，若組織未針對具備 Copilot 授權成員的 Copilot 程式碼審查選擇計費方式，相關費用將自特定日期起自動預設計費至組織帳戶，提醒管理員留意相關設定與成本分攤。",
-        "id": "news:https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-        "publishedAt": "2026-11-26T02:45:13.516Z",
-        "title": "GitHub Copilot 程式碼審查費用將預設由組織帳戶支付",
-        "type": "news",
-        "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
-      },
-      {
-        "content": "DNS 安全服務商 Quad9 宣布將其 DNS 服務從法國撤出，此舉直接影響該地區的網路基礎設施與開發者可依賴的解析服務，屬於重要的外部營運變動事件。",
-        "id": "news:https://quad9.net/news/blog/quad9-service-deactivation-in-france",
-        "publishedAt": "2026-11-26T02:45:13.516Z",
-        "title": "Quad9 宣布自法國撤出其 DNS 服務",
-        "type": "news",
-        "url": "https://quad9.net/news/blog/quad9-service-deactivation-in-france/"
-      },
-      {
-        "content": "本文深入介紹如何結合 Inkling、Qwen 與 Unsloth 等開源模型與微調工具，在本地端建構與執行 AI 工作流程，為希望擺脫雲端依賴的開發者提供實用的實作經驗。",
-        "id": "news:https://gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-        "publishedAt": "2026-11-26T02:45:13.516Z",
-        "title": "使用 Inkling、Qwen 與 Unsloth 的本地 AI 初學者指南",
-        "type": "news",
-        "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth"
-      },
-      {
-        "content": "本文探討前端開發者如何突破 iOS Safari 預設的 60 FPS 渲染限制，透過底層效能最佳化技巧，讓網頁應用程式（PWA）具備流暢的原生級互動體驗，對前端效能調校極具參考價值。",
-        "id": "news:https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
-        "publishedAt": "2026-11-26T02:45:13.516Z",
-        "title": "繞過 iOS Safari 60 FPS 限制以打造原生質感的網頁應用程式",
-        "type": "news",
-        "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit"
-      },
-      {
-        "content": "Anthropic 釋出針對 GRH 定理更精簡的 Lean 形式化驗證版本，展示了利用自動化推理與機器輔助證明來驗證複雜數學與邏輯問題的最新進展。",
-        "id": "news:https://github.com/lsernau/grh-lean",
-        "publishedAt": "2026-11-26T02:45:13.516Z",
-        "title": "Anthropic 發布更簡短的 GRH Lean 形式化驗證版本",
-        "type": "news",
-        "url": "https://github.com/lsernau/grh-lean"
-      },
-      {
-        "content": "開發者利用大型語言模型（LLM）的程式碼理解與逆向能力，成功將開源韌體 Rockbox 移植到一款來自拍賣網站、無官方技術文檔的 9 美元神祕 MP3 播放器上，展示了 AI 在硬體底層逆向與移植上的創新應用。",
-        "id": "news:https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
-        "publishedAt": "2026-11-26T02:45:13.516Z",
-        "title": "藉助 LLM 將 Rockbox 移植到無規格文件的 9 美元平價 MP3 播放器",
-        "type": "news",
-        "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html"
-      },
-      {
-        "content": "開發者為 9front 作業系統打造了致敬經典 Macintosh 風格的現代化圖形桌面環境 9/UX，大幅提升了系統的易用性與操作體驗，是作業系統與介面實作的重要開源進展。",
-        "id": "news:https://progrium.github.io/9ux",
-        "publishedAt": "2026-11-26T02:45:13.516Z",
-        "title": "9front 推出受 Macintosh 啟發的全新桌面環境 9/UX",
-        "type": "news",
-        "url": "https://progrium.github.io/9ux/"
-      },
-      {
-        "content": "密碼管理工具 1Password 近期傳出安全事件，官方正進行調查並提醒用戶與開發者關注帳號與憑證安全，對依賴密碼庫的團隊具備高度安全警示意義。",
-        "id": "news:https://1password.com/blog/update-on-nov-2026-security-incident",
-        "publishedAt": "2026-11-26T02:45:13.516Z",
-        "title": "1Password 發生安全事件通報",
-        "type": "news",
-        "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
-      },
-      {
-        "content": "Google 正式宣布推出 Gemini 4 Hydrogen。作為 Gemini 4 系列的最新成員，此發布延續了該模型家族在不同運算等級與專業場景上的布局。對開發者而言，Hydrogen 版本的亮相提供了新的模型選擇與 API 整合可能，有助於在推論成本、反應速度與任務複雜度之間取得更合適的平衡。開發者應關注其在各項基準測試中的效能表現，以及後續在 Google AI Studio 與 Vertex AI 上的部署細節。",
-        "id": "news:https://deepmind.google/blog/introducing-gemini-4-hydrogen",
-        "publishedAt": "2026-11-27T02:45:49.430Z",
-        "title": "Google 發布 Gemini 4 Hydrogen 模型，拓展 Gemini 4 系列能力",
-        "type": "news",
-        "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
-      },
-      {
-        "content": "Google 發布了名為 Cogentic 的系列論文，聚焦於整數分解（Integer Factorization）與離散對數（Discrete Logarithms）等經典數學與計算難題。整數分解與離散對數是現代公鑰密碼學（如 RSA 與 Diffie-Hellman）的安全性基石；Google 透過結合先進演算法與計算架構提出的新方法，引起了密碼學界與開發社群對既有加密體系長期強韌度的討論。這項研究提醒資安與後端架構師應持續關注後量子密碼學（PQC）的過渡時程，並提早評估長期資料保護方案的抗威脅能力。",
-        "id": "news:https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
-        "publishedAt": "2026-11-27T02:45:49.430Z",
-        "title": "Google 發表 Cogentic 系列研究論文，探索整數分解與離散對數演算法突破",
-        "type": "news",
-        "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers"
-      },
       {
         "content": "Google 宣布將讓其 AI Agent 採用 Anthropic 主導的模型上下文協定（Model Context Protocol, MCP），並著手推出官方 MCP 伺服器整合 Google 旗下服務。值得注意的是，其官方 Gmail MCP 伺服器目前設計為無法直接寄送電子郵件，僅允許讀取等較受限的操作。這項轉變標誌著 MCP 協定進一步跨越廠商藩籬成為 Agent 工具整合的事實標準，同時也展示了主流大廠在賦予自主 Agent 外部操作權限時的安全護欄考量。對開發者而言，可加速基於 MCP 標準建構跨平台 Agent，並需依循其權限邊界設計工作流程。",
         "id": "news:https://techstackups.com/articles/google-workspace-ai-agents-mcp",
@@ -939,277 +835,301 @@
         "title": "開源專案 PocketBase 正式宣佈離開 GitHub",
         "type": "news",
         "url": "https://github.com/pocketbase/pocketbase/issues/7872"
+      },
+      {
+        "content": "Anthropic 宣布自即日起在所有 GitHub Copilot 體驗（包含 Copilot Chat、行內編輯、問答與代理模式及程式碼補全）中，正式停止支援 Claude Opus 4.8 (fast) 版本。開發者需注意遷移至其他支援的模型。",
+        "id": "news:https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "Claude Opus 4.8 (fast) 正式停止支援",
+        "type": "news",
+        "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"
+      },
+      {
+        "content": "Node.js 發布 v24.23.0 'Krypton' 長期支援版本（LTS）。本次更新包含多項重要變更，如 buffer 模組新增 Buffer.stringLength() 與 isLatin1、http 模組新增標頭驗證函式，並將 Alpine Linux 提升為二級支援。",
+        "id": "news:https://github.com/nodejs/node/releases/tag/v24.23.0",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "Node.js v24.23.0 'Krypton' (LTS) 發布",
+        "type": "news",
+        "url": "https://github.com/nodejs/node/releases/tag/v24.23.0"
+      },
+      {
+        "content": "Node.js 發布 v26.14.0 'Lithium' 長期支援版本（LTS）。本次更新帶來多項語意次要變更，包含 child_process 新增 subprocess.timedOut、fs 模組新增 mkstemp() 等實用功能。",
+        "id": "news:https://github.com/nodejs/node/releases/tag/v26.14.0",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "Node.js v26.14.0 'Lithium' (LTS) 發布",
+        "type": "news",
+        "url": "https://github.com/nodejs/node/releases/tag/v26.14.0"
+      },
+      {
+        "content": "AWS 宣布推出 Project C2 服務，利用大型語言模型為程式碼編寫數學證明，旨在找出頂尖 AI 模型也容易遺漏的潛在程式碼錯誤，提升系統安全性與可靠性。",
+        "id": "news:https://thenewstack.io/aws-c2-automated-reasoning",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "AWS 推出運用 LLM 自動編寫數學證明的 C2 工具",
+        "type": "news",
+        "url": "https://thenewstack.io/aws-c2-automated-reasoning/"
+      },
+      {
+        "content": "IBM 推出 Granite Docling V2 緊湊型視覺語言模型，專為端到端文件轉換任務設計，提供高效率且精準的開源解決方案，適合處理各類文件解析需求。",
+        "id": "news:https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "IBM 發布 Granite Docling V2 輕量多模態文件轉換模型",
+        "type": "news",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+      },
+      {
+        "content": "Google 宣布 Gmail 的 Send as（另址寄信）功能將於 2027 年 1 月結束服務。這項變更將影響依賴外部 SMTP 或自定義寄件地址整合的開發者與企業服務，需提前規劃替代方案。",
+        "id": "news:https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "Gmail「另址寄信」功能將於 2027 年 1 月終止",
+        "type": "news",
+        "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+      },
+      {
+        "content": "社群推出 Nvdriver，這是一個採用純淨室設計、以 Rust 撰寫的開源 Linux 核心 Nvidia 顯示卡驅動程式。對於關注核心開發與硬體底層整合的開發者而言，提供了安全且透明的替代方案。",
+        "id": "news:https://github.com/QuixiAI/nvdriver",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "Nvdriver：從零打造的開源 Rust Linux 核心 Nvidia 顯示卡驅動",
+        "type": "news",
+        "url": "https://github.com/QuixiAI/nvdriver"
+      },
+      {
+        "content": "DoorDash 分享其在生產環境中優化大型語言模型搜尋系統的經驗，透過架構與提示詞優化，成功將 AI 搜尋成本大幅削減 98%，同時維持原有的準確率，為大規模 AI 應用提供實用的成本控制範例。",
+        "id": "news:https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "DoorDash 如何在不失準確度下將 LLM 搜尋成本降低 98%",
+        "type": "news",
+        "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+      },
+      {
+        "content": "本文介紹如何結合 Falco 運行時安全警報與 Kyverno 策略引擎，打造一個能在偵測到 Kubernetes 叢集威脅時自動產生合併請求（Merge Request）的 AI 代理實作方案，實現自動化修復。",
+        "id": "news:https://cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "使用 Falco 與 Kyverno 自動緩解 Kubernetes 威脅",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/"
+      },
+      {
+        "content": "某大型用戶分享將高達 2,500 台 VM 的測試實驗室從傳統 VMware vSphere 遷移至 CNCF 專案堆疊的經驗，利用 Kubernetes 作為平台、KubeVirt 運行 VM、Metal3 進行裸機管理，展示現代化虛擬化架構的實踐。",
+        "id": "news:https://cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "將 2,500 台虛擬機測試實驗室從 vSphere 遷移至 KubeVirt",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/"
+      },
+      {
+        "content": "開發者展示在同態加密環境下運行 Llama 3.1 8B 模型，達成每秒 1.7 個 token 的推論速度。這項技術允許在加密資料上直接進行 AI 運算，兼顧隱私與效能。",
+        "id": "news:https://bel.belfortlabs.com/",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "實現同態加密 Llama 3.1 8B 達到每秒 1.7 個 Token",
+        "type": "news",
+        "url": "https://bel.belfortlabs.com/"
+      },
+      {
+        "content": "針對 Anthropic 近期發布關於晶格密碼學的數學研究成果，社群與研究人員進行了初步評估與深入討論，分析其對後量子密碼學安全性的潛在影響。",
+        "id": "news:https://cirg.org/statements/1",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "Anthropic 關於晶格密碼學研究結果的初步評估",
+        "type": "news",
+        "url": "https://cirg.org/statements/1/"
+      },
+      {
+        "content": "經過八年漫長開發，Roc 程式語言正式發布 0.1.0 版本。Roc 是一門專注於極致效能、安全與開發者體驗的強型別語言，本次發表標誌著其生態系邁入新里程碑。",
+        "id": "news:https://rtfeldman.com/roc-0.1.0",
+        "publishedAt": "2026-12-01T09:21:11.027Z",
+        "title": "歷時八年開發，Roc 程式語言釋出 0.1.0 版本",
+        "type": "news",
+        "url": "https://rtfeldman.com/roc-0.1.0"
       }
     ],
     "news": {
-      "generatedAt": "2026-11-30T01:53:31.048Z",
+      "generatedAt": "2026-12-01T09:21:11.027Z",
       "items": [
         {
-          "content": "獨立網頁瀏覽器引擎 Ladybird 正式發布首個 Alpha 版本，這是朝向完全自主、不依賴現有主流核心的跨平台瀏覽器邁出的重大開源里程碑。",
+          "content": "Anthropic 宣布自即日起在所有 GitHub Copilot 體驗（包含 Copilot Chat、行內編輯、問答與代理模式及程式碼補全）中，正式停止支援 Claude Opus 4.8 (fast) 版本。開發者需注意遷移至其他支援的模型。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "simonwillison",
-          "sourceTitle": "Ladybird's first alpha release",
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
           "sources": [
-            "simonwillison"
+            "github-changelog-copilot"
           ],
-          "title": "Ladybird 瀏覽器引擎釋出首個 Alpha 版本",
-          "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+          "title": "Claude Opus 4.8 (fast) 正式停止支援",
+          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
           "weightedScore": 100
         },
         {
-          "content": "本文深入探討在分散式系統中如何透過 Database Pin 技術，在確保強讀寫一致性的同時達成零停機資料庫遷移，對資料庫架構設計極具參考價值。",
+          "content": "Node.js 發布 v24.23.0 'Krypton' 長期支援版本（LTS）。本次更新包含多項重要變更，如 buffer 模組新增 Buffer.stringLength() 與 isLatin1、http 模組新增標頭驗證函式，並將 Alpine Linux 提升為二級支援。",
           "degraded": false,
-          "domain": "devops",
+          "domain": "frontend-backend",
           "sourceCount": 1,
-          "sourceId": "lobsters-devops",
-          "sourceTitle": "The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency",
+          "sourceId": "gh-nodejs",
+          "sourceTitle": "2026-11-30, Version 24.23.0 'Krypton' (LTS), @aduh95",
           "sources": [
-            "lobsters-devops"
+            "gh-nodejs"
           ],
-          "title": "實現強讀寫一致性與零停機的資料庫遷移技術探討",
-          "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency",
+          "title": "Node.js v24.23.0 'Krypton' (LTS) 發布",
+          "url": "https://github.com/nodejs/node/releases/tag/v24.23.0",
           "weightedScore": 100
         },
         {
-          "content": "探討在多個 AI 代理共用 AWS IAM 角色進行 Bedrock 推論時所帶來的帳單追蹤難題，並分析如何透過工具精確歸屬各個工作負載的成本。",
+          "content": "Node.js 發布 v26.14.0 'Lithium' 長期支援版本（LTS）。本次更新帶來多項語意次要變更，包含 child_process 新增 subprocess.timedOut、fs 模組新增 mkstemp() 等實用功能。",
+          "degraded": false,
+          "domain": "frontend-backend",
+          "sourceCount": 1,
+          "sourceId": "gh-nodejs",
+          "sourceTitle": "2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
+          "sources": [
+            "gh-nodejs"
+          ],
+          "title": "Node.js v26.14.0 'Lithium' (LTS) 發布",
+          "url": "https://github.com/nodejs/node/releases/tag/v26.14.0",
+          "weightedScore": 100
+        },
+        {
+          "content": "AWS 宣布推出 Project C2 服務，利用大型語言模型為程式碼編寫數學證明，旨在找出頂尖 AI 模型也容易遺漏的潛在程式碼錯誤，提升系統安全性與可靠性。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "thenewstack",
-          "sourceTitle": "Three AI agents share one IAM role. Which one ran up the bill?",
+          "sourceTitle": "AWS says its new tool finds the bugs the best AI models miss",
           "sources": [
             "thenewstack"
           ],
-          "title": "當三個 AI 代理共用一個 IAM 角色時如何追蹤成本",
-          "url": "https://thenewstack.io/attribute-aws-ai-spend/",
+          "title": "AWS 推出運用 LLM 自動編寫數學證明的 C2 工具",
+          "url": "https://thenewstack.io/aws-c2-automated-reasoning/",
           "weightedScore": 50
         },
         {
-          "content": "分析在設計 AI 代理時的常見盲點：盲目餵入過多背景資料常導致模型注意力分散、降低執行穩定性，探討如何精準控制上下文以提升代理表現。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "Why giving AI agents more data can actually make them less reliable",
-          "sources": [
-            "thenewstack"
-          ],
-          "title": "為什麼給予 AI 代理更多資料反而會降低其可靠性",
-          "url": "https://thenewstack.io/ai-agent-data-reliability/",
-          "weightedScore": 50
-        },
-        {
-          "content": "探討在設計 AI 代理任務時的約束條件與控制方法，分析如何在保持靈活性同時精確調校 AI 生成的結果。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-next",
-          "sourceTitle": "Agent skill: dialing in the work, four knobs at a time",
-          "sources": [
-            "github-next"
-          ],
-          "title": "AI 代理技能：如何透過四個旋鈕精細控制代理產出",
-          "url": "https://githubnext.com/posts/four-knobs/",
-          "weightedScore": 100
-        },
-        {
-          "content": "介紹一款專為終端設備設計的超小參數代理語言模型 BotPsy，探討如何在資源受限的設備上實現高效的個人助理功能。",
+          "content": "IBM 推出 Granite Docling V2 緊湊型視覺語言模型，專為端到端文件轉換任務設計，提供高效率且精準的開源解決方案，適合處理各類文件解析需求。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "huggingface-blog",
-          "sourceTitle": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+          "sourceTitle": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
           "sources": [
             "huggingface-blog"
           ],
-          "title": "BotPsy：基於十億參數以下端側代理語言模型的個人助理",
-          "url": "https://huggingface.co/blog/qvac/botpsy",
+          "title": "IBM 發布 Granite Docling V2 輕量多模態文件轉換模型",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
           "weightedScore": 100
         },
         {
-          "content": "一個將瀏覽器分頁虛擬化為 Kubernetes 節點的實驗性專案，展示了創新的叢集架構與容器化思維，對容器調度與瀏覽器技術具啟發性。",
+          "content": "Google 宣布 Gmail 的 Send as（另址寄信）功能將於 2027 年 1 月結束服務。這項變更將影響依賴外部 SMTP 或自定義寄件地址整合的開發者與企業服務，需提前規劃替代方案。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+          "sourceTitle": "Gmail \"Send as\" ends January 2027",
           "sources": [
             "hn"
           ],
-          "title": "Tabernetes：將瀏覽器分頁作為節點的 Kubernetes 集群",
-          "url": "https://tabernet.es/",
-          "weightedScore": 222
+          "title": "Gmail「另址寄信」功能將於 2027 年 1 月終止",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "weightedScore": 583
         },
         {
-          "content": "熱門開源後端專案 PocketBase 宣佈將代管與基礎設施遷移出 GitHub，改由自主託管平台運行，對依賴該專案的開發者在源碼取得與貢獻流程上帶來重大變動。",
+          "content": "社群推出 Nvdriver，這是一個採用純淨室設計、以 Rust 撰寫的開源 Linux 核心 Nvidia 顯示卡驅動程式。對於關注核心開發與硬體底層整合的開發者而言，提供了安全且透明的替代方案。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "sources": [
+            "hn"
+          ],
+          "title": "Nvdriver：從零打造的開源 Rust Linux 核心 Nvidia 顯示卡驅動",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "weightedScore": 881
+        },
+        {
+          "content": "DoorDash 分享其在生產環境中優化大型語言模型搜尋系統的經驗，透過架構與提示詞優化，成功將 AI 搜尋成本大幅削減 98%，同時維持原有的準確率，為大規模 AI 應用提供實用的成本控制範例。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+          "sources": [
+            "hn"
+          ],
+          "title": "DoorDash 如何在不失準確度下將 LLM 搜尋成本降低 98%",
+          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+          "weightedScore": 218
+        },
+        {
+          "content": "本文介紹如何結合 Falco 運行時安全警報與 Kyverno 策略引擎，打造一個能在偵測到 Kubernetes 叢集威脅時自動產生合併請求（Merge Request）的 AI 代理實作方案，實現自動化修復。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "cncf-blog",
+          "sourceTitle": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
+          "sources": [
+            "cncf-blog"
+          ],
+          "title": "使用 Falco 與 Kyverno 自動緩解 Kubernetes 威脅",
+          "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/",
+          "weightedScore": 100
+        },
+        {
+          "content": "某大型用戶分享將高達 2,500 台 VM 的測試實驗室從傳統 VMware vSphere 遷移至 CNCF 專案堆疊的經驗，利用 Kubernetes 作為平台、KubeVirt 運行 VM、Metal3 進行裸機管理，展示現代化虛擬化架構的實踐。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "cncf-blog",
+          "sourceTitle": "Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC",
+          "sources": [
+            "cncf-blog"
+          ],
+          "title": "將 2,500 台虛擬機測試實驗室從 vSphere 遷移至 KubeVirt",
+          "url": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/",
+          "weightedScore": 100
+        },
+        {
+          "content": "開發者展示在同態加密環境下運行 Llama 3.1 8B 模型，達成每秒 1.7 個 token 的推論速度。這項技術允許在加密資料上直接進行 AI 運算，兼顧隱私與效能。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+          "sources": [
+            "hn"
+          ],
+          "title": "實現同態加密 Llama 3.1 8B 達到每秒 1.7 個 Token",
+          "url": "https://bel.belfortlabs.com/",
+          "weightedScore": 177
+        },
+        {
+          "content": "針對 Anthropic 近期發布關於晶格密碼學的數學研究成果，社群與研究人員進行了初步評估與深入討論，分析其對後量子密碼學安全性的潛在影響。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "sources": [
+            "hn"
+          ],
+          "title": "Anthropic 關於晶格密碼學研究結果的初步評估",
+          "url": "https://cirg.org/statements/1/",
+          "weightedScore": 616
+        },
+        {
+          "content": "經過八年漫長開發，Roc 程式語言正式發布 0.1.0 版本。Roc 是一門專注於極致效能、安全與開發者體驗的強型別語言，本次發表標誌著其生態系邁入新里程碑。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "PocketBase has moved off GitHub",
+          "sourceTitle": "Roc version 0.1.0, eight years in the making",
           "sources": [
             "hn"
           ],
-          "title": "開源專案 PocketBase 正式宣佈離開 GitHub",
-          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-          "weightedScore": 389
+          "title": "歷時八年開發，Roc 程式語言釋出 0.1.0 版本",
+          "url": "https://rtfeldman.com/roc-0.1.0",
+          "weightedScore": 467
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "China proposes export controls on 23 AI technologies (including large models, agents & clusters); already open-sourced tech is exempted",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1x7g3zq/china_proposes_export_controls_on_23_ai"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
-      "url": "https://huggingface.co/blog/reflection-beam"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Employees are vibe-coding their own apps. Cloudflare open-sources Void to give IT a handle on them",
-      "url": "https://thenewstack.io/cloudflare-voidzero-void-vibe-coding"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "Welcome FLUX.3 Image Klein in Diffusers",
-      "url": "https://huggingface.co/blog/flux-3"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Continuous accountability for Verified bots",
-      "url": "https://blog.cloudflare.com/verified-bots-accountability"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Character.ai has initiated voluntary Chapter 11 bankruptcy",
-      "url": "https://blog.character.ai/an-update-on-character-ai"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "OpenCode 2.0",
-      "url": "https://anoma.ly/notes/opencode-2-0"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Claude reveals ECDSA curve origins",
-      "url": "https://anthropic.com/research/ecdsa-curve-origins"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "cncf-blog",
-      "sources": [
-        "cncf-blog"
-      ],
-      "title": "Deploying, maintaining, and migrating production n8n on EKS",
-      "url": "https://cncf.io/blog/2026/10/16/deploying-maintaining-and-migrating-production-n8n-on-eks"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "New TTS king in town: Fish's Drama 3 35B3A!",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1x6f9p2/new_tts_king_in_town_fishs_drama_3_35b3a"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "cncf-blog",
-      "sources": [
-        "cncf-blog"
-      ],
-      "title": "Extending Kubernetes policy enforcement to runtime security for AI workloads",
-      "url": "https://cncf.io/blog/2026/10/15/extending-kubernetes-policy-enforcement-to-runtime-security-for-ai-workloads"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "Someone is running Qwen 27B at ~20 tok/s on a jailbroken PS5's GPU",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1x5ak2n/someone_is_running_qwen_27b_at_20_toks_on_a"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "90% of US working hours are spent on tasks not covered well by AI benchmarks",
-      "url": "https://mercor.com/research/labor-index/benchmark-map"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "lobsters-ai",
-      "sources": [
-        "lobsters-ai"
-      ],
-      "title": "Running RAG with a (small) language model in the browser",
-      "url": "https://bart.degoe.de/rag-with-a-small-language-model-in-the-browser"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-16T22:45:53.308Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "AdFection: Targeted ads turned into a pipeline for zero-click mercenary spyware",
-      "url": "https://citizenlab.ca/research/how-discover-tech-turned-targeted-ads-into-a-pipeline-for-spyware"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-10-17T22:12:40.144Z",
@@ -6546,6 +6466,136 @@
       ],
       "title": "PocketBase has moved off GitHub",
       "url": "https://github.com/pocketbase/pocketbase/issues/7872"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"
+    },
+    {
+      "domain": "frontend-backend",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "gh-nodejs",
+      "sources": [
+        "gh-nodejs"
+      ],
+      "title": "2026-11-30, Version 24.23.0 'Krypton' (LTS), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v24.23.0"
+    },
+    {
+      "domain": "frontend-backend",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "gh-nodejs",
+      "sources": [
+        "gh-nodejs"
+      ],
+      "title": "2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v26.14.0"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "AWS says its new tool finds the bugs the best AI models miss",
+      "url": "https://thenewstack.io/aws-c2-automated-reasoning"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
+      "url": "https://cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC",
+      "url": "https://cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-01T09:21:11.027Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0"
     }
   ]
 }
