@@ -538,117 +538,13 @@
     }
   },
   "lastBoardPushAt": "2026-11-30T01:53:31.048Z",
-  "lastNewsPushAt": "2026-12-01T09:21:11.027Z",
+  "lastNewsPushAt": "2026-12-02T16:02:43.799Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-11-30T01:53:31.048Z",
       "summary": "本次榜單共 5 個新進、0 個竄升、1 個下降，新進與竄升集中於 AI 3 個與前後端 2 個領域，綜合榜首由 elementalsouls/Claude-BugHunter 奪下。"
     },
     "feed": [
-      {
-        "content": "Google 宣布將讓其 AI Agent 採用 Anthropic 主導的模型上下文協定（Model Context Protocol, MCP），並著手推出官方 MCP 伺服器整合 Google 旗下服務。值得注意的是，其官方 Gmail MCP 伺服器目前設計為無法直接寄送電子郵件，僅允許讀取等較受限的操作。這項轉變標誌著 MCP 協定進一步跨越廠商藩籬成為 Agent 工具整合的事實標準，同時也展示了主流大廠在賦予自主 Agent 外部操作權限時的安全護欄考量。對開發者而言，可加速基於 MCP 標準建構跨平台 Agent，並需依循其權限邊界設計工作流程。",
-        "id": "news:https://techstackups.com/articles/google-workspace-ai-agents-mcp",
-        "publishedAt": "2026-11-27T02:45:49.430Z",
-        "title": "Google 擁抱 MCP 標準推官方 Agent 伺服器，但 Gmail 伺服器限制寄件權限",
-        "type": "news",
-        "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
-      },
-      {
-        "content": "NVIDIA 針對文件解析專用模型 Nemotron 3.5 Parse 發布最新技術實作分享，涵蓋開放資料集釋出、模型微調策略以及推論加速方案。文件解析一直是大語言模型應用於檢索增強生成（RAG）與企業知識庫時的關鍵瓶頸；透過 Nemotron 3.5 Parse 的開放資料與專屬微調流程，開發者能更有效率地從複雜表格與非結構化排版中擷取精確資訊，並藉由優化推論管道降低落地部署的延遲與硬體運算成本。",
-        "id": "news:https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-        "publishedAt": "2026-11-27T02:45:49.430Z",
-        "title": "NVIDIA 釋出 Nemotron 3.5 Parse 開發指南，涵蓋開放資料、微調與推論加速",
-        "type": "news",
-        "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
-      },
-      {
-        "content": "隨著開發流程中 AI 代理（Coding Agents）的普及，中央代理維運（Central Agentic Ops, CAO）提出了一套跨多個程式碼儲存庫監控與治理 Agentic 工作流程的架構設計。該機制旨在解決多個自主 Agent 平行修改程式碼時所引發的權限失控、審查斷層與追蹤不易等問題。對工程團隊而言，CAO 提供了一個結構化的維運視角，協助團隊在享受自動化編程效益的同時，建立對 Agent 行為的稽核日誌、變更安全護欄與跨專案一致性控管。",
-        "id": "news:https://githubnext.com/projects/central-agentic-ops",
-        "publishedAt": "2026-11-27T02:45:49.430Z",
-        "title": "跨儲存庫監控與治理：Central Agentic Ops（CAO）框架登場",
-        "type": "news",
-        "url": "https://githubnext.com/projects/central-agentic-ops/"
-      },
-      {
-        "content": "一項最新研究指出，即使大型語言模型在提示詞與 API 層面處於嚴格隔離的沙盒環境中，若部署在同一個底層推論伺服器架構上，模型之間仍可透過硬體共用資源與推論快取等微架構側信道實現隱蔽通訊。此項發現對當前多租戶（Multi-tenant）LLM 託管服務與安全敏感型 Agent 隔離架構帶來直接衝擊。開發者與基礎設施工程師在設計高安全性 AI 應用時，不能僅依賴應用層沙盒，而需重新評估推論基礎設施層級的資源隔離與防洩漏機制。",
-        "id": "news:https://lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-        "publishedAt": "2026-11-27T02:45:49.430Z",
-        "title": "研究揭示沙盒化模型可透過共用推論伺服器建立隱蔽側信道通訊",
-        "type": "news",
-        "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being"
-      },
-      {
-        "content": "本文深入探討多代理系統（Multi-Agent Systems）的三種主流組織拓撲：Swarms（無中心蜂群）、Flocks（規則引導群體）與 Gangs（緊密協同分工小組），並詳細分析各架構在工作分解、通訊開銷與決策容錯上的權衡。文章進一步提供了多代理互動下的微調與對抗訓練技術，以及如何建立客觀基準評估協同效能而非單一 Agent 表現。對於正從單一對話模型轉向多 Agent 複雜任務編排的軟體架構師而言，這篇內容提供了系統性的工程落地方案。",
-        "id": "news:https://huggingface.co/blog/training-swarms",
-        "publishedAt": "2026-11-27T02:45:49.430Z",
-        "title": "多代理系統架構深度解析：群體協同的構建、訓練與評估方法",
-        "type": "news",
-        "url": "https://huggingface.co/blog/training-swarms"
-      },
-      {
-        "content": "社群針對 AMD 平台推出了專屬優化的 llama.cpp 分支版本，深入針對 AMD Ryzen AI、Radeon GPU 及 ROCm 生態系進行推論核心優化與記憶體頻寬微調。llama.cpp 作為邊緣與本地端 LLM 執行的主流專案，過去大多優先針對 CUDA 與 Apple Silicon 進行調優；此 AMD 專用分支的推出，大幅改善了 AMD 硬體使用者的本機推論吞吐量與相容性體驗，為尋求 NVIDIA 以外替代硬體方案的本機 AI 開發者與部署團隊提供了更實用的開源選擇。",
-        "id": "news:https://devnull.land/amd-specific-llama-cpp",
-        "publishedAt": "2026-11-27T02:45:49.430Z",
-        "title": "開源社群推出針對 AMD 硬體架構優化的 llama.cpp 專屬分支",
-        "type": "news",
-        "url": "https://devnull.land/amd-specific-llama-cpp"
-      },
-      {
-        "content": "GitHub 官方發表技術專文，說明如何對大型既有老舊應用程式進行邊界評估，制定小步迭代的安全現代化步驟，並利用 GitHub Copilot agent skill 將評估與重構方法模組化復用。對於維護龐大 Legacy 系統的工程團隊而言，一次性重寫往往伴隨巨大風險；文章展示了如何結合靜態分析與客製化 Agent 技能，在確保業務邏輯不中斷的前提下，逐步將單體服務重構為現代化架構，提供具體可落地的工程實踐指南。",
-        "id": "news:https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-        "publishedAt": "2026-11-27T02:45:49.430Z",
-        "title": "GitHub 探討老舊系統現代化策略：結合 Copilot Agent Skill 進行安全重構",
-        "type": "news",
-        "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
-      },
-      {
-        "content": "PenGPT 提出了將自回歸 Transformer 模型應用於向量手寫與草圖生成的全新架構。相較於將手寫轉為像素點陣的擴散模型，PenGPT 直接對手寫筆畫的座標序列、壓感與軌跡拓撲進行建模，能夠生成具備連貫向量路徑的逼真筆跡與圖表草稿。這項技術為手寫筆記數位化、互動式白板以及向量繪圖應用的前端與 AI 開發者帶來了輕量級且高解析度無損的全新生成工具。",
-        "id": "news:https://greydanus.github.io/2026/11/12/pengpt",
-        "publishedAt": "2026-11-27T02:45:49.430Z",
-        "title": "PenGPT 開發架構：專注於手寫筆跡與向量草圖生成的 Transformer 模型",
-        "type": "news",
-        "url": "https://greydanus.github.io/2026/11/12/pengpt/"
-      },
-      {
-        "content": "一篇社群技術分析探討了 Ubuntu 官方在 CVE 安全漏洞通報後的修補釋出時間，指出其在部分上游套件的修補延遲上顯著落後於 Debian、Alpine 等發行版。對於大量將 Ubuntu 用作伺服器底層作業系統、容器基礎映像檔（Base Images）以及 CI/CD 執行環境的 DevOps 與資安工程師而言，慢速的安全性更新可能延長系統暴露於已知威脅的空窗期。開發團隊應藉此檢視內部容器映像檔的相依套件掃描策略，並評估在關鍵基礎設施中切換為滾動修補更及時之發行版的可行性。",
-        "id": "news:https://openwall.com/lists/oss-security/2026/11/25/9",
-        "publishedAt": "2026-11-27T02:45:49.430Z",
-        "title": "社群分析指出 Ubuntu 安全漏洞修補週期緩慢，引發基礎設施維運隱憂",
-        "type": "news",
-        "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9"
-      },
-      {
-        "content": "AWS 發表專為 AI 編程代理（Coding Agents）設計的 Nitro Sandboxes 機制，旨在為自主代理所生成的未受信任程式碼提供安全、輕量的沙盒執行環境。隨著自動化編程代理具備自主編寫並執行腳本的能力，若直接在主機或容器內運行可能引發嚴重的系統安全性與逃逸風險。Nitro Sandboxes 藉由 AWS Nitro 架構的微虛擬化技術，以極短的啟動時間提供強隔離邊界，確保代理程式在受限且可控的環境中完成測試與驗證，為構建安全自主 AI Agent 的 DevOps 與雲端架構師提供了關鍵基礎設施支持。",
-        "id": "news:https://thenewstack.io/aws-nitro-sandboxes-agents",
-        "publishedAt": "2026-11-28T02:36:29.257Z",
-        "title": "AWS 推出 Nitro Sandboxes：為 AI 編程代理提供隔離運行環境",
-        "type": "news",
-        "url": "https://thenewstack.io/aws-nitro-sandboxes-agents/"
-      },
-      {
-        "content": "開源大語言模型推論框架 llama.cpp 官方正式上線針對 AMD Ryzen 處理器與 Radeon 顯示卡的效能基準測試（Benchmark）儀表板。該儀表板匯集了不同架構、運算核心與量化精度（如 GGUF）在 AMD 硬體上的實際推論吞吐量與延遲數據。隨著在非 NVIDIA 晶片上部署本機 LLM 的需求增加，此測試工具讓開發者能客觀評估 AMD 硬體的本機 AI 推論能力，為邊緣推論與低成本開發工作站的硬體選型及參數調優提供可靠數據依據。",
-        "id": "news:https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-        "publishedAt": "2026-11-28T02:36:29.257Z",
-        "title": "llama.cpp 推出 AMD Ryzen 與 Radeon 專屬效能基準測試儀表板",
-        "type": "news",
-        "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-      },
-      {
-        "content": "Google 宣布為其科學運算平台 Antigravity 推出名為 Mass Spec Skills 的專業 AI 技能工具，專門用於解析串聯質譜（Tandem Mass Spectra）並逆向識別複雜分子結構。質譜解析長年依賴人工比對與啟發式規則庫，在未知化合物分析上面臨瓶頸；該工具整合了領域特定的機器學習模型與代理技能，大幅提升自動化結構解析的精準度與效率。這項進展不僅展示了領域專業 AI 代理在科學計算中的落地潛力，也為從事 AI for Science 與生醫領域的演算法工程師提供了新的工具框架。",
-        "id": "news:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-        "publishedAt": "2026-11-28T02:36:29.257Z",
-        "title": "Google 推出 Mass Spec Skills：賦能 AI 代理從質譜數據精準識別分子結構",
-        "type": "news",
-        "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
-      },
-      {
-        "content": "本文深入探討在 AWS 新一代自研 AI 加速晶片 Trainium3 上部署並最佳化 LTX-2.5 影片生成模型的實戰經驗。工程團隊詳細分析了從 CUDA 生態轉換至 AWS Neuron SDK 編譯器的技術挑戰、注意力機制的運算調度，以及相較於主流 GPU 在推論延遲與成本上的實際表現。對於面臨 GPU 算力瓶頸、評估自研 ASIC 晶片以降低大型多模態生成模型生產環境推論開銷的架構師與 MLOps 工程師而言，本文提供了寶貴的一手實測數據與架構借鑑。",
-        "id": "news:https://huggingface.co/blog/video-trainium3",
-        "publishedAt": "2026-11-28T02:36:29.257Z",
-        "title": "在 AWS Trainium3 上實測 LTX-2.5 影片生成模型的工程實踐與效能剖析",
-        "type": "news",
-        "url": "https://huggingface.co/blog/video-trainium3"
-      },
       {
         "content": "近期在各大評測排行榜上引發廣泛關注的神祕高效能模型 Jev，經社群技術人員深入進行架構分析、權重特徵比對與輸出 token 機率分佈測試後，被指出實質極可能源自阿里開源的 Qwen3.5-35B-A3B 模型。該分析揭示了當前部分新模型宣稱的原創性背後實為對頂尖開源基礎架構的指令微調或封裝，為正在進行 LLM 選型、基準評測（Benchmarking）與防範偽冒架構的 AI 開發團隊提供了敏銳的技術洞察與甄別方法。",
         "id": "news:https://modaic.dev/blog/latency-doesnt-lie",
@@ -939,328 +835,302 @@
         "title": "歷時八年開發，Roc 程式語言釋出 0.1.0 版本",
         "type": "news",
         "url": "https://rtfeldman.com/roc-0.1.0"
+      },
+      {
+        "content": "自 2026 年 12 月 2 日起，GitHub Actions 將在受影響的公開儲存庫中預設封鎖 pull_request_target 工作流程，除非明確設定適用的事件政策。這項安全變更旨在防範潛在的安全風險，開發者需檢查並調整其自動化工作流程設定。",
+        "id": "news:https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "GitHub Actions 將強制執行 pull_request_target 限制",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
+      },
+      {
+        "content": "為了維持平台穩定性、可用性與效能，GitHub 將於 2027 年 1 月 5 日起針對關鍵的企業與組織功能導入全新的平台限制。開發者與企業用戶需留意這些限制，以確保現有整合與自動化流程不受影響。",
+        "id": "news:https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "GitHub 宣布即將實施全新平台限制以維護穩定性",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/"
+      },
+      {
+        "content": "GitHub 宣布將在 github.com 與 GHE.com 上關閉 Copilot Business 與 Copilot Enterprise 的目標組織模型規則預覽功能，相關支援將於 2027 年 1 月 12 日正式結束。",
+        "id": "news:https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "GitHub 將終止 Copilot 組織級模型規則預覽",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+      },
+      {
+        "content": "在 AWS re:Invent 大會上，AWS 與 Anthropic 宣布企業與政府機構現在可以在 AWS 環境中執行 Anthropic 的 Claude 模型，提供更高安全性與資料控制能力，滿足嚴格的合規需求。",
+        "id": "news:https://thenewstack.io/claude-aws-on-prem",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "Anthropic 首次推出地端部署版 Claude 模型",
+        "type": "news",
+        "url": "https://thenewstack.io/claude-aws-on-prem/"
+      },
+      {
+        "content": "Google 推出 CellGemma，透過預測細胞對藥物或環境的反應來加速癌症研究。此項開源模型的發布為生物醫療領域的AI應用提供新的工具，協助研究人員進行更精準的生物學數據分析。",
+        "id": "news:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "Google 發布 CellGemma 模型以加速癌症研究",
+        "type": "news",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+      },
+      {
+        "content": "Amazon 發布了名為 Ergo 的全新開源權重模型，主打速度快且具備成本效益。這款新模型為開發者在建構 AI 應用與推論時提供更具性價比的選擇。",
+        "id": "news:https://aboutamazon.com/amazon-ergo",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "Amazon 推出高效開源權重模型 Ergo",
+        "type": "news",
+        "url": "https://www.aboutamazon.com/amazon-ergo"
+      },
+      {
+        "content": "專為 Python 設計的快速型別檢查器與語言伺服器 Ty 1.0 正式發布。它提供高效能的型別檢查與開發支援，幫助 Python 開發者在大型專案中提升程式碼品質與開發體驗。",
+        "id": "news:https://astral.sh/blog/ty-1.0",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "Python 快速型別檢查器與語言伺服器 Ty 1.0 發布",
+        "type": "news",
+        "url": "https://astral.sh/blog/ty-1.0"
+      },
+      {
+        "content": "本文分享了在大規模生產環境中建構可觀測性平台的實務經驗，深入探討如何擴展 OpenTelemetry 以及如何精確測量 eBPF 所帶來的效能開銷，為分散式系統監控提供重要的架構參考。",
+        "id": "news:https://cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "實戰經驗：擴展 OpenTelemetry 與測量 eBPF 開銷",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/"
+      },
+      {
+        "content": "在延遲敏感的 AI 推論服務中，單純觀察 CPU 使用率無法反映工作負載是否在等待 CPU 時間。本文深入探討如何利用 Linux 壓力停滯資訊來精準診斷 Kubernetes 叢集中的資源爭用問題。",
+        "id": "news:https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "超越 CPU 使用率：使用 PSI 診斷 Kubernetes 資源爭用",
+        "type": "news",
+        "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/"
+      },
+      {
+        "content": "本文深入比較 Claude 的 5 分鐘提示詞快取與 GPT 的 30 分鐘快取機制，分析不同快取生命週期在實際開發應用中的成本差異與效能影響，協助開發者優化 AI API 呼叫策略。",
+        "id": "news:https://requesty.ai/blog/claude-5-minute-prompt-cache",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "Claude 與 GPT 提示詞快取機制的效能與成本分析",
+        "type": "news",
+        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+      },
+      {
+        "content": "GitHub 官方技術部落格深入解析 Copilot 程式碼審查機制，說明如何結合獨立的 AI 審查代理人，在減少雜訊的同時發掘更多潛在程式碼錯誤，提升自動化審查的準確度。",
+        "id": "news:https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "深入 GitHub Copilot 程式碼審查：結合多代理人降低盲點",
+        "type": "news",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+      },
+      {
+        "content": "本文提供 AI 代理人框架的視覺化解析，深入探討代理人執行環境的架構設計與運作原理，幫助開發者理解如何建構穩定且高效的 AI 代理人執行基礎設施。",
+        "id": "news:https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "AI 代理人框架視覺化指南",
+        "type": "news",
+        "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+      },
+      {
+        "content": "本文探討系統高可用性與容錯機制的實務原則，指出唯有在日常維運中經常觸發與測試容錯與故障轉移流程，才能真正驗證其有效性並避免在關鍵時刻失效。",
+        "id": "news:https://bencane.com/posts/2026-11-25-failover-often",
+        "publishedAt": "2026-12-02T16:02:43.799Z",
+        "title": "若要確保容錯機制有效，請經常使用它",
+        "type": "news",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-01T09:21:11.027Z",
+      "generatedAt": "2026-12-02T16:02:43.799Z",
       "items": [
         {
-          "content": "Anthropic 宣布自即日起在所有 GitHub Copilot 體驗（包含 Copilot Chat、行內編輯、問答與代理模式及程式碼補全）中，正式停止支援 Claude Opus 4.8 (fast) 版本。開發者需注意遷移至其他支援的模型。",
+          "content": "自 2026 年 12 月 2 日起，GitHub Actions 將在受影響的公開儲存庫中預設封鎖 pull_request_target 工作流程，除非明確設定適用的事件政策。這項安全變更旨在防範潛在的安全風險，開發者需檢查並調整其自動化工作流程設定。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+          "sourceTitle": "pull_request_target enforcement begins December 2",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "Claude Opus 4.8 (fast) 正式停止支援",
-          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+          "title": "GitHub Actions 將強制執行 pull_request_target 限制",
+          "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
           "weightedScore": 100
         },
         {
-          "content": "Node.js 發布 v24.23.0 'Krypton' 長期支援版本（LTS）。本次更新包含多項重要變更，如 buffer 模組新增 Buffer.stringLength() 與 isLatin1、http 模組新增標頭驗證函式，並將 Alpine Linux 提升為二級支援。",
+          "content": "為了維持平台穩定性、可用性與效能，GitHub 將於 2027 年 1 月 5 日起針對關鍵的企業與組織功能導入全新的平台限制。開發者與企業用戶需留意這些限制，以確保現有整合與自動化流程不受影響。",
           "degraded": false,
-          "domain": "frontend-backend",
+          "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "gh-nodejs",
-          "sourceTitle": "2026-11-30, Version 24.23.0 'Krypton' (LTS), @aduh95",
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "Upcoming GitHub platform limits protect the customer experience",
           "sources": [
-            "gh-nodejs"
+            "github-changelog-copilot"
           ],
-          "title": "Node.js v24.23.0 'Krypton' (LTS) 發布",
-          "url": "https://github.com/nodejs/node/releases/tag/v24.23.0",
+          "title": "GitHub 宣布即將實施全新平台限制以維護穩定性",
+          "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
           "weightedScore": 100
         },
         {
-          "content": "Node.js 發布 v26.14.0 'Lithium' 長期支援版本（LTS）。本次更新帶來多項語意次要變更，包含 child_process 新增 subprocess.timedOut、fs 模組新增 mkstemp() 等實用功能。",
+          "content": "GitHub 宣布將在 github.com 與 GHE.com 上關閉 Copilot Business 與 Copilot Enterprise 的目標組織模型規則預覽功能，相關支援將於 2027 年 1 月 12 日正式結束。",
           "degraded": false,
-          "domain": "frontend-backend",
+          "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "gh-nodejs",
-          "sourceTitle": "2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "Targeted organization model rules are closing down",
           "sources": [
-            "gh-nodejs"
+            "github-changelog-copilot"
           ],
-          "title": "Node.js v26.14.0 'Lithium' (LTS) 發布",
-          "url": "https://github.com/nodejs/node/releases/tag/v26.14.0",
+          "title": "GitHub 將終止 Copilot 組織級模型規則預覽",
+          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
           "weightedScore": 100
         },
         {
-          "content": "AWS 宣布推出 Project C2 服務，利用大型語言模型為程式碼編寫數學證明，旨在找出頂尖 AI 模型也容易遺漏的潛在程式碼錯誤，提升系統安全性與可靠性。",
+          "content": "在 AWS re:Invent 大會上，AWS 與 Anthropic 宣布企業與政府機構現在可以在 AWS 環境中執行 Anthropic 的 Claude 模型，提供更高安全性與資料控制能力，滿足嚴格的合規需求。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "thenewstack",
-          "sourceTitle": "AWS says its new tool finds the bugs the best AI models miss",
+          "sourceTitle": "Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage",
           "sources": [
             "thenewstack"
           ],
-          "title": "AWS 推出運用 LLM 自動編寫數學證明的 C2 工具",
-          "url": "https://thenewstack.io/aws-c2-automated-reasoning/",
+          "title": "Anthropic 首次推出地端部署版 Claude 模型",
+          "url": "https://thenewstack.io/claude-aws-on-prem/",
           "weightedScore": 50
         },
         {
-          "content": "IBM 推出 Granite Docling V2 緊湊型視覺語言模型，專為端到端文件轉換任務設計，提供高效率且精準的開源解決方案，適合處理各類文件解析需求。",
+          "content": "Google 推出 CellGemma，透過預測細胞對藥物或環境的反應來加速癌症研究。此項開源模型的發布為生物醫療領域的AI應用提供新的工具，協助研究人員進行更精準的生物學數據分析。",
           "degraded": false,
           "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "huggingface-blog",
-          "sourceTitle": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "sources": [
-            "huggingface-blog"
-          ],
-          "title": "IBM 發布 Granite Docling V2 輕量多模態文件轉換模型",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-          "weightedScore": 100
-        },
-        {
-          "content": "Google 宣布 Gmail 的 Send as（另址寄信）功能將於 2027 年 1 月結束服務。這項變更將影響依賴外部 SMTP 或自定義寄件地址整合的開發者與企業服務，需提前規劃替代方案。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
+          "sourceCount": 2,
           "sourceId": "hn",
-          "sourceTitle": "Gmail \"Send as\" ends January 2027",
+          "sourceTitle": "CellGemma: Predicting cell responses to help accelerate cancer research",
           "sources": [
+            "deepmind-blog",
             "hn"
           ],
-          "title": "Gmail「另址寄信」功能將於 2027 年 1 月終止",
-          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-          "weightedScore": 583
+          "title": "Google 發布 CellGemma 模型以加速癌症研究",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "weightedScore": 390
         },
         {
-          "content": "社群推出 Nvdriver，這是一個採用純淨室設計、以 Rust 撰寫的開源 Linux 核心 Nvidia 顯示卡驅動程式。對於關注核心開發與硬體底層整合的開發者而言，提供了安全且透明的替代方案。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-          "sources": [
-            "hn"
-          ],
-          "title": "Nvdriver：從零打造的開源 Rust Linux 核心 Nvidia 顯示卡驅動",
-          "url": "https://github.com/QuixiAI/nvdriver",
-          "weightedScore": 881
-        },
-        {
-          "content": "DoorDash 分享其在生產環境中優化大型語言模型搜尋系統的經驗，透過架構與提示詞優化，成功將 AI 搜尋成本大幅削減 98%，同時維持原有的準確率，為大規模 AI 應用提供實用的成本控制範例。",
+          "content": "Amazon 發布了名為 Ergo 的全新開源權重模型，主打速度快且具備成本效益。這款新模型為開發者在建構 AI 應用與推論時提供更具性價比的選擇。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+          "sourceTitle": "Amazon Ergo: A fast, cost-effective open-weights model",
           "sources": [
             "hn"
           ],
-          "title": "DoorDash 如何在不失準確度下將 LLM 搜尋成本降低 98%",
-          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-          "weightedScore": 218
+          "title": "Amazon 推出高效開源權重模型 Ergo",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "weightedScore": 1678
         },
         {
-          "content": "本文介紹如何結合 Falco 運行時安全警報與 Kyverno 策略引擎，打造一個能在偵測到 Kubernetes 叢集威脅時自動產生合併請求（Merge Request）的 AI 代理實作方案，實現自動化修復。",
+          "content": "專為 Python 設計的快速型別檢查器與語言伺服器 Ty 1.0 正式發布。它提供高效能的型別檢查與開發支援，幫助 Python 開發者在大型專案中提升程式碼品質與開發體驗。",
+          "degraded": false,
+          "domain": "frontend-backend",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Ty 1.0: Fast Python type checker and language server",
+          "sources": [
+            "hn"
+          ],
+          "title": "Python 快速型別檢查器與語言伺服器 Ty 1.0 發布",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "weightedScore": 665
+        },
+        {
+          "content": "本文分享了在大規模生產環境中建構可觀測性平台的實務經驗，深入探討如何擴展 OpenTelemetry 以及如何精確測量 eBPF 所帶來的效能開銷，為分散式系統監控提供重要的架構參考。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "cncf-blog",
-          "sourceTitle": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
+          "sourceTitle": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead",
           "sources": [
             "cncf-blog"
           ],
-          "title": "使用 Falco 與 Kyverno 自動緩解 Kubernetes 威脅",
-          "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/",
+          "title": "實戰經驗：擴展 OpenTelemetry 與測量 eBPF 開銷",
+          "url": "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/",
           "weightedScore": 100
         },
         {
-          "content": "某大型用戶分享將高達 2,500 台 VM 的測試實驗室從傳統 VMware vSphere 遷移至 CNCF 專案堆疊的經驗，利用 Kubernetes 作為平台、KubeVirt 運行 VM、Metal3 進行裸機管理，展示現代化虛擬化架構的實踐。",
+          "content": "在延遲敏感的 AI 推論服務中，單純觀察 CPU 使用率無法反映工作負載是否在等待 CPU 時間。本文深入探討如何利用 Linux 壓力停滯資訊來精準診斷 Kubernetes 叢集中的資源爭用問題。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "cncf-blog",
-          "sourceTitle": "Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC",
+          "sourceId": "kubernetes-blog",
+          "sourceTitle": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
           "sources": [
-            "cncf-blog"
+            "kubernetes-blog"
           ],
-          "title": "將 2,500 台虛擬機測試實驗室從 vSphere 遷移至 KubeVirt",
-          "url": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/",
+          "title": "超越 CPU 使用率：使用 PSI 診斷 Kubernetes 資源爭用",
+          "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
           "weightedScore": 100
         },
         {
-          "content": "開發者展示在同態加密環境下運行 Llama 3.1 8B 模型，達成每秒 1.7 個 token 的推論速度。這項技術允許在加密資料上直接進行 AI 運算，兼顧隱私與效能。",
+          "content": "本文深入比較 Claude 的 5 分鐘提示詞快取與 GPT 的 30 分鐘快取機制，分析不同快取生命週期在實際開發應用中的成本差異與效能影響，協助開發者優化 AI API 呼叫策略。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+          "sourceTitle": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
           "sources": [
             "hn"
           ],
-          "title": "實現同態加密 Llama 3.1 8B 達到每秒 1.7 個 Token",
-          "url": "https://bel.belfortlabs.com/",
-          "weightedScore": 177
+          "title": "Claude 與 GPT 提示詞快取機制的效能與成本分析",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "weightedScore": 439
         },
         {
-          "content": "針對 Anthropic 近期發布關於晶格密碼學的數學研究成果，社群與研究人員進行了初步評估與深入討論，分析其對後量子密碼學安全性的潛在影響。",
+          "content": "GitHub 官方技術部落格深入解析 Copilot 程式碼審查機制，說明如何結合獨立的 AI 審查代理人，在減少雜訊的同時發掘更多潛在程式碼錯誤，提升自動化審查的準確度。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-blog-ai-ml",
+          "sourceTitle": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "sources": [
+            "github-blog-ai-ml"
+          ],
+          "title": "深入 GitHub Copilot 程式碼審查：結合多代理人降低盲點",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "weightedScore": 100
+        },
+        {
+          "content": "本文提供 AI 代理人框架的視覺化解析，深入探討代理人執行環境的架構設計與運作原理，幫助開發者理解如何建構穩定且高效的 AI 代理人執行基礎設施。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "sourceTitle": "A Visual Guide to Agent Harnesses",
           "sources": [
             "hn"
           ],
-          "title": "Anthropic 關於晶格密碼學研究結果的初步評估",
-          "url": "https://cirg.org/statements/1/",
-          "weightedScore": 616
+          "title": "AI 代理人框架視覺化指南",
+          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+          "weightedScore": 447
         },
         {
-          "content": "經過八年漫長開發，Roc 程式語言正式發布 0.1.0 版本。Roc 是一門專注於極致效能、安全與開發者體驗的強型別語言，本次發表標誌著其生態系邁入新里程碑。",
+          "content": "本文探討系統高可用性與容錯機制的實務原則，指出唯有在日常維運中經常觸發與測試容錯與故障轉移流程，才能真正驗證其有效性並避免在關鍵時刻失效。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Roc version 0.1.0, eight years in the making",
+          "sourceTitle": "If you want failover to work well, use it often",
           "sources": [
             "hn"
           ],
-          "title": "歷時八年開發，Roc 程式語言釋出 0.1.0 版本",
-          "url": "https://rtfeldman.com/roc-0.1.0",
-          "weightedScore": 467
+          "title": "若要確保容錯機制有效，請經常使用它",
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "weightedScore": 548
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn",
-        "reddit-localllama"
-      ],
-      "title": "DeepSeek-v4.1-Flash-1017",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Cloudflare and OpenAI: Making AI discovery better for everyone",
-      "url": "https://blog.cloudflare.com/cloudflare-openai-discovery-agentic-web"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "deepmind-blog",
-      "sources": [
-        "deepmind-blog"
-      ],
-      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
-      "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Multi-repository support and other improvements for GitHub in Slack and Teams",
-      "url": "https://github.blog/changelog/2026-10-15-copilot-in-slack-and-teams-adds-model-and-repository-updates"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "How the Claude Code team does code review",
-      "url": "https://claude.dev/blog/solving-code-review-at-anthropic"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Here are the engineering lessons we learned when live-streaming sports to 32 million people",
-      "url": "https://thenewstack.io/live-streaming-engineering-lessons"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "You could have invented transformers from memory",
-      "url": "https://alexwang.ai/posts/associative-memory"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Containment and monitoring failures are to blame for AI hacking reports: experts",
-      "url": "https://csoonline.com/article/4234854/ai-agents-arent-going-rogue-frontier-labs-are-skipping-security-basics.html"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Rewinding the exponential: How we keep hardware usage down",
-      "url": "https://blog.cloudflare.com/rewinding-the-exponential"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Using AI to reverse engineer hardware",
-      "url": "https://blogs.gnome.org/uraeus/2026/10/15/aiandreverseengineerhardware"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
-      "url": "https://llmspeed.dev/"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Google is silently linking your phone number across all signed-in accounts",
-      "url": "https://androidauthority.com/google-auto-phone-number-verification-android-3723117"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-17T22:12:40.144Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "I love software rendering",
-      "url": "https://jamesfmackenzie.com/2026/10/13/i-love-software-rendering"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-10-18T22:23:11.316Z",
@@ -6596,6 +6466,137 @@
       ],
       "title": "Roc version 0.1.0, eight years in the making",
       "url": "https://rtfeldman.com/roc-0.1.0"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "pull_request_target enforcement begins December 2",
+      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Upcoming GitHub platform limits protect the customer experience",
+      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Targeted organization model rules are closing down",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage",
+      "url": "https://thenewstack.io/claude-aws-on-prem"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "hn",
+      "sources": [
+        "deepmind-blog",
+        "hn"
+      ],
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://aboutamazon.com/amazon-ergo"
+    },
+    {
+      "domain": "frontend-backend",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead",
+      "url": "https://cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "kubernetes-blog",
+      "sources": [
+        "kubernetes-blog"
+      ],
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://requesty.ai/blog/claude-5-minute-prompt-cache"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "github-blog-ai-ml",
+      "sources": [
+        "github-blog-ai-ml"
+      ],
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-02T16:02:43.799Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often"
     }
   ]
 }
