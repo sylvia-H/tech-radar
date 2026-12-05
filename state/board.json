@@ -538,124 +538,13 @@
     }
   },
   "lastBoardPushAt": "2026-11-30T01:53:31.048Z",
-  "lastNewsPushAt": "2026-12-03T20:30:42.912Z",
+  "lastNewsPushAt": "2026-12-05T02:23:21.321Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-11-30T01:53:31.048Z",
       "summary": "本次榜單共 5 個新進、0 個竄升、1 個下降，新進與竄升集中於 AI 3 個與前後端 2 個領域，綜合榜首由 elementalsouls/Claude-BugHunter 奪下。"
     },
     "feed": [
-      {
-        "id": "repo:1469638984:new:2026-11-30",
-        "publishedAt": "2026-11-30T01:53:31.048Z",
-        "title": "Aenvo/MuseLink 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/Aenvo/MuseLink"
-      },
-      {
-        "content": "獨立網頁瀏覽器引擎 Ladybird 正式發布首個 Alpha 版本，這是朝向完全自主、不依賴現有主流核心的跨平台瀏覽器邁出的重大開源里程碑。",
-        "id": "news:https://simonwillison.net/2026/Nov/23/ladybird",
-        "publishedAt": "2026-11-30T01:53:31.048Z",
-        "title": "Ladybird 瀏覽器引擎釋出首個 Alpha 版本",
-        "type": "news",
-        "url": "https://simonwillison.net/2026/Nov/23/ladybird/"
-      },
-      {
-        "content": "本文深入探討在分散式系統中如何透過 Database Pin 技術，在確保強讀寫一致性的同時達成零停機資料庫遷移，對資料庫架構設計極具參考價值。",
-        "id": "news:https://linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency",
-        "publishedAt": "2026-11-30T01:53:31.048Z",
-        "title": "實現強讀寫一致性與零停機的資料庫遷移技術探討",
-        "type": "news",
-        "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency"
-      },
-      {
-        "content": "探討在多個 AI 代理共用 AWS IAM 角色進行 Bedrock 推論時所帶來的帳單追蹤難題，並分析如何透過工具精確歸屬各個工作負載的成本。",
-        "id": "news:https://thenewstack.io/attribute-aws-ai-spend",
-        "publishedAt": "2026-11-30T01:53:31.048Z",
-        "title": "當三個 AI 代理共用一個 IAM 角色時如何追蹤成本",
-        "type": "news",
-        "url": "https://thenewstack.io/attribute-aws-ai-spend/"
-      },
-      {
-        "content": "分析在設計 AI 代理時的常見盲點：盲目餵入過多背景資料常導致模型注意力分散、降低執行穩定性，探討如何精準控制上下文以提升代理表現。",
-        "id": "news:https://thenewstack.io/ai-agent-data-reliability",
-        "publishedAt": "2026-11-30T01:53:31.048Z",
-        "title": "為什麼給予 AI 代理更多資料反而會降低其可靠性",
-        "type": "news",
-        "url": "https://thenewstack.io/ai-agent-data-reliability/"
-      },
-      {
-        "content": "探討在設計 AI 代理任務時的約束條件與控制方法，分析如何在保持靈活性同時精確調校 AI 生成的結果。",
-        "id": "news:https://githubnext.com/posts/four-knobs",
-        "publishedAt": "2026-11-30T01:53:31.048Z",
-        "title": "AI 代理技能：如何透過四個旋鈕精細控制代理產出",
-        "type": "news",
-        "url": "https://githubnext.com/posts/four-knobs/"
-      },
-      {
-        "content": "介紹一款專為終端設備設計的超小參數代理語言模型 BotPsy，探討如何在資源受限的設備上實現高效的個人助理功能。",
-        "id": "news:https://huggingface.co/blog/qvac/botpsy",
-        "publishedAt": "2026-11-30T01:53:31.048Z",
-        "title": "BotPsy：基於十億參數以下端側代理語言模型的個人助理",
-        "type": "news",
-        "url": "https://huggingface.co/blog/qvac/botpsy"
-      },
-      {
-        "content": "一個將瀏覽器分頁虛擬化為 Kubernetes 節點的實驗性專案，展示了創新的叢集架構與容器化思維，對容器調度與瀏覽器技術具啟發性。",
-        "id": "news:https://tabernet.es/",
-        "publishedAt": "2026-11-30T01:53:31.048Z",
-        "title": "Tabernetes：將瀏覽器分頁作為節點的 Kubernetes 集群",
-        "type": "news",
-        "url": "https://tabernet.es/"
-      },
-      {
-        "content": "熱門開源後端專案 PocketBase 宣佈將代管與基礎設施遷移出 GitHub，改由自主託管平台運行，對依賴該專案的開發者在源碼取得與貢獻流程上帶來重大變動。",
-        "id": "news:https://github.com/pocketbase/pocketbase/issues/7872",
-        "publishedAt": "2026-11-30T01:53:31.048Z",
-        "title": "開源專案 PocketBase 正式宣佈離開 GitHub",
-        "type": "news",
-        "url": "https://github.com/pocketbase/pocketbase/issues/7872"
-      },
-      {
-        "content": "Anthropic 宣布自即日起在所有 GitHub Copilot 體驗（包含 Copilot Chat、行內編輯、問答與代理模式及程式碼補全）中，正式停止支援 Claude Opus 4.8 (fast) 版本。開發者需注意遷移至其他支援的模型。",
-        "id": "news:https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "Claude Opus 4.8 (fast) 正式停止支援",
-        "type": "news",
-        "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"
-      },
-      {
-        "content": "Node.js 發布 v24.23.0 'Krypton' 長期支援版本（LTS）。本次更新包含多項重要變更，如 buffer 模組新增 Buffer.stringLength() 與 isLatin1、http 模組新增標頭驗證函式，並將 Alpine Linux 提升為二級支援。",
-        "id": "news:https://github.com/nodejs/node/releases/tag/v24.23.0",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "Node.js v24.23.0 'Krypton' (LTS) 發布",
-        "type": "news",
-        "url": "https://github.com/nodejs/node/releases/tag/v24.23.0"
-      },
-      {
-        "content": "Node.js 發布 v26.14.0 'Lithium' 長期支援版本（LTS）。本次更新帶來多項語意次要變更，包含 child_process 新增 subprocess.timedOut、fs 模組新增 mkstemp() 等實用功能。",
-        "id": "news:https://github.com/nodejs/node/releases/tag/v26.14.0",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "Node.js v26.14.0 'Lithium' (LTS) 發布",
-        "type": "news",
-        "url": "https://github.com/nodejs/node/releases/tag/v26.14.0"
-      },
-      {
-        "content": "AWS 宣布推出 Project C2 服務，利用大型語言模型為程式碼編寫數學證明，旨在找出頂尖 AI 模型也容易遺漏的潛在程式碼錯誤，提升系統安全性與可靠性。",
-        "id": "news:https://thenewstack.io/aws-c2-automated-reasoning",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "AWS 推出運用 LLM 自動編寫數學證明的 C2 工具",
-        "type": "news",
-        "url": "https://thenewstack.io/aws-c2-automated-reasoning/"
-      },
-      {
-        "content": "IBM 推出 Granite Docling V2 緊湊型視覺語言模型，專為端到端文件轉換任務設計，提供高效率且精準的開源解決方案，適合處理各類文件解析需求。",
-        "id": "news:https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "IBM 發布 Granite Docling V2 輕量多模態文件轉換模型",
-        "type": "news",
-        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
-      },
       {
         "content": "Google 宣布 Gmail 的 Send as（另址寄信）功能將於 2027 年 1 月結束服務。這項變更將影響依賴外部 SMTP 或自定義寄件地址整合的開發者與企業服務，需提前規劃替代方案。",
         "id": "news:https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
@@ -943,497 +832,324 @@
         "title": "Show HN：專為潤飾編碼代理輸出文字打造的 GUI 工具",
         "type": "news",
         "url": "https://draftmux.raine.dev/"
+      },
+      {
+        "content": "GitHub 官方宣布自 2027 年 1 月 5 日起，所有新註冊的 GitHub Apps 與 OAuth apps 將強制僅支援具過期時間的使用者存取權杖（expiring user tokens），在此之前發行的權杖不受影響。這項政策大幅收緊長期憑證的暴露風險，開發者若依賴永久權杖授權服務，需提前更新認證流程與權杖自動刷新機制。",
+        "id": "news:https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "GitHub 宣布新註冊 GitHub Apps 與 OAuth Apps 將強制要求過期權杖",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
+      },
+      {
+        "content": "CRI-O 官方宣布終止支援容器級別的還原（container-level restore）功能。CRI-O 作為 Kubernetes 節點的核心容器執行環境，原先透過該功能支援自檢查點恢復容器執行。終止支援代表依賴 checkpoint/restore 進行快速預熱、容器遷移或偵錯的架構師與 DevOps 工程師需評估替代方案，避免升級後排程與復原機制失效。",
+        "id": "news:https://cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "Kubernetes 容器執行環境 CRI-O 正式終止支援容器級還原功能",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/"
+      },
+      {
+        "content": "Cloudflare 宣布全平台將於 2027 年全面支援並過渡至後量子密碼學（PQC）。面對量子運算未來對現行非對稱加密技術的潛在威脅，該路線圖標誌著主流邊緣網路與 CDN 基礎設施將全面升級抗量子演算法。依賴 Cloudflare 代理的開發者與架構師需關注未來連線協議標準、TLS 握手延遲及客戶端相容性變更。",
+        "id": "news:https://blog.cloudflare.com/project-quantum-leap",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "Cloudflare 宣布將於 2027 年全面轉向後量子密碼學加密",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/project-quantum-leap/"
+      },
+      {
+        "content": "Tailscale 於 v1.106 版本正式加入後量子金鑰交換（post-quantum key exchange）支援。這項更新強化了基於 WireGuard 的虛擬網格網路，有效防範攻擊者採取「先攔截、後解密」以待未來量子電腦破解的威脅。開發者與維運人員升級客戶端後即可自動獲得後量子等級的安全通訊通道，無需手動調整網路拓撲。",
+        "id": "news:https://tailscale.com/blog/pqc-key-exchange",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "Tailscale v1.106 正式發布，全面導入後量子金鑰交換支援",
+        "type": "news",
+        "url": "https://tailscale.com/blog/pqc-key-exchange"
+      },
+      {
+        "content": "阿里正式推出新一代 Qwen 4 模型，專門強化在端側裝置（on-device）上的推論效能與邊緣智慧能力。該模型具備出色的輕量化推理速度與指令遵循能力，讓需要在本機或邊緣硬體環境運行 AI 代理、且對資料隱私與低延遲有嚴格要求的開發者擁有更高效的開源模型選擇。",
+        "id": "news:https://huggingface.co/blog/qwen4",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "阿里開源 Qwen 4 系列模型：主打端側裝置的高效邊緣智慧",
+        "type": "news",
+        "url": "https://huggingface.co/blog/qwen4"
+      },
+      {
+        "content": "MiniMax 發布開源權重的原生多模態混合專家架構（MoE）模型 MiniMax-M4。該模型整合多模態感知與文本推理能力，採用 MoE 架構兼顧參數規模與推論資源消耗，提供社群完整的模型權重下載，為需要私有化部署多模態理解服務的團隊提供強大的基礎模型替代方案。",
+        "id": "news:https://github.com/MiniMax-AI/MiniMax-M4",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "MiniMax 正式發布 MiniMax-M4：開源權重的原生多模態 MoE 模型",
+        "type": "news",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+      },
+      {
+        "content": "艾倫人工智慧研究所（Ai2）發布 Molmo 3 開源視覺語言模型，首次將 3D 空間理解與物體定位能力深度整合至開源 VLM 中。不同於以往僅侷限於 2D 像素層級的分析，Molmo 3 能感知實體環境的空間維度，對實體 AI、具身智慧、機器人感測與 3D 場景開發者帶來重大的開源技術躍進。",
+        "id": "news:https://huggingface.co/blog/allenai/molmo3",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "Ai2 發布 Molmo 3：為開源視覺語言模型引入 3D 理解與定位能力",
+        "type": "news",
+        "url": "https://huggingface.co/blog/allenai/molmo3"
+      },
+      {
+        "content": "歐洲平價雲端服務商 Hetzner 宣布推出官方託管的 Hetzner Inference API，正式進軍大語言模型託管市場。開發者能以極具性價比的計費方式調用熱門開源 AI 模型，對後端架構師而言，提供了一個能顯著壓低推論成本且符合歐洲資料合規標準的新雲端供應商選擇。",
+        "id": "news:https://hetzner.com/ai/inference-api",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "平價雲端巨頭 Hetzner 推出託管 AI 推理 API 服務",
+        "type": "news",
+        "url": "https://www.hetzner.com/ai/inference-api/"
+      },
+      {
+        "content": "Google 宣布 Genie 4 世界模型正式可用。Genie 4 能根據輸入指令生成並模擬高度動態的互動式環境，代表基礎世界模型從靜態影像合成邁向即時物理與互動邏輯的生成。此技術為遊戲引擎、虛擬環境模擬及自動化代理人的訓練環境構建開啟了全新可能性。",
+        "id": "news:https://deepmind.google/blog/genie-4-is-now-available",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "Google 正式推出生成式世界模型 Genie 4",
+        "type": "news",
+        "url": "https://deepmind.google/blog/genie-4-is-now-available/"
+      },
+      {
+        "content": "WireGuard 作者 Jason Donenfeld 發布長文，深入探討後量子密碼學演算法在輕量級 VPN 協定中的實作挑戰、WireGuard v2 的架構設計藍圖，以及利用 AI 輔助進行密碼學分析的最新進展。文章對底層網路協定設計、抗量子金鑰協商開銷與核心架構演進提供了深入的第一手工程洞察。",
+        "id": "news:https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "WireGuard 創辦人剖析後量子密碼整合、WireGuard v2 規劃與 AI 輔助分析",
+        "type": "news",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+      },
+      {
+        "content": "有開發者詳述其 GCP 帳號因原本標榜 20 分鐘觸發的費用警報延遲了 10 小時發送，導致 AI 服務短時間內產生高達 7.6 萬美元費用並遭催收的事故。該文剖析了雲端平台非同步監控系統的盲點，並提醒開發者在呼叫高單價 AI API 時，切勿完全依賴供應商的事後警報，必須在應用端建立即時中斷機制與硬性配額。",
+        "id": "news:https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "GCP 費用警報延遲 10 小時導致 7.6 萬美元帳單：雲端監控與預算中斷實務反思",
+        "type": "news",
+        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+      },
+      {
+        "content": "社群深入探討 AI 模型在格密碼學（Lattice Cryptography）研究中，是否自主重現了美國 NSA 自 2015 年即已掌握的攻擊路徑。內容分析了大模型在複雜數學推導與數論漏洞挖掘中的真實實力，對於密碼學工程師與安全研究人員評估 AI 輔助威脅建模的潛力與局限具有重要參考價值。",
+        "id": "news:https://an.dywa.ng/ecc.html",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "AI 是否重現了 NSA 掌握十年的密碼學攻擊？深度探討模型輔助密碼分析",
+        "type": "news",
+        "url": "https://an.dywa.ng/ecc.html"
+      },
+      {
+        "content": "資安調查揭露美國多家銀行的線上表單將包含社會安全碼（SSN）在內的使用者機敏資料進行雜湊後，意外傳送給 X 與 Reddit 的行銷追蹤像素。這起事件凸顯了前端第三方腳本的供應鏈治理危機，提醒全端與資安工程師必須嚴格審查前端資料外洩風險，並對所有行銷追蹤工具實施嚴密欄位隔離。",
+        "id": "news:https://melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "美國銀行表單外洩事件：敏感個資與 SSN 遭雜湊傳送至社群追蹤代碼",
+        "type": "news",
+        "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
+      },
+      {
+        "content": "Google Chrome 安全團隊深入探討現代瀏覽器維護 HTTPS 連線安全的核心架構，涵蓋憑證驗證邏輯、根憑證庫管理以及傳輸層加密攻擊的防護策略。對於負責網站基礎設施、TLS 憑證輪替與網路通訊安全的工程師而言，該文提供了理解 Chrome 安全標準演進與除錯 HTTPS 連線問題的實務指引。",
+        "id": "news:https://blog.google/security/keeping-https-connections-safe-in-chrome",
+        "publishedAt": "2026-12-05T02:23:21.321Z",
+        "title": "Chrome 官方詳解 HTTPS 連線安全機制與最新防護架構演進",
+        "type": "news",
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-03T20:30:42.912Z",
+      "generatedAt": "2026-12-05T02:23:21.321Z",
       "items": [
         {
-          "content": "美國國家安全局（NSA）發布最新安全指引，強烈建議組織與開發者立即規劃並過渡至後量子密碼學（Post-Quantum Cryptography），以防範未來量子計算對現有加密機制的威脅，確保系統與資料的長期安全性。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "NSA advises immediate transition to post-quantum cryptography",
-          "sources": [
-            "hn"
-          ],
-          "title": "美國國家安全局（NSA）建議立即過渡至後量子密碼學",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "weightedScore": 2676
-        },
-        {
-          "content": "GitHub 官方宣佈正式在 public preview 階段支援使用 SHA-256 雜湊演算法的 Git 儲存庫。這為新建的專案提供比傳統 SHA-1 更安全、更具抗碰撞能力的雜湊選項，提升程式碼託管與供應鏈的安全性。",
+          "content": "GitHub 官方宣布自 2027 年 1 月 5 日起，所有新註冊的 GitHub Apps 與 OAuth apps 將強制僅支援具過期時間的使用者存取權杖（expiring user tokens），在此之前發行的權杖不受影響。這項政策大幅收緊長期憑證的暴露風險，開發者若依賴永久權杖授權服務，需提前更新認證流程與權杖自動刷新機制。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "SHA-256 Git repositories are now in public preview",
+          "sourceTitle": "New GitHub Apps and OAuth apps require expiring user tokens",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "GitHub 現已公開預覽支援 SHA-256 Git 儲存庫",
-          "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+          "title": "GitHub 宣布新註冊 GitHub Apps 與 OAuth Apps 將強制要求過期權杖",
+          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
           "weightedScore": 100
         },
         {
-          "content": "Google 正式推出 Gemini 4 Live 及其即時翻譯功能（Gemini 4 Live Translate），提供更低延遲、更自然的互動體驗，為開發者與終端用戶帶來強大的語音對話與多語言即時處理能力。",
+          "content": "CRI-O 官方宣布終止支援容器級別的還原（container-level restore）功能。CRI-O 作為 Kubernetes 節點的核心容器執行環境，原先透過該功能支援自檢查點恢復容器執行。終止支援代表依賴 checkpoint/restore 進行快速預熱、容器遷移或偵錯的架構師與 DevOps 工程師需評估替代方案，避免升級後排程與復原機制失效。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "cncf-blog",
+          "sourceTitle": "CRI-O ended support for container-level restore",
+          "sources": [
+            "cncf-blog"
+          ],
+          "title": "Kubernetes 容器執行環境 CRI-O 正式終止支援容器級還原功能",
+          "url": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/",
+          "weightedScore": 100
+        },
+        {
+          "content": "Cloudflare 宣布全平台將於 2027 年全面支援並過渡至後量子密碼學（PQC）。面對量子運算未來對現行非對稱加密技術的潛在威脅，該路線圖標誌著主流邊緣網路與 CDN 基礎設施將全面升級抗量子演算法。依賴 Cloudflare 代理的開發者與架構師需關注未來連線協議標準、TLS 握手延遲及客戶端相容性變更。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 2,
+          "sourceId": "hn",
+          "sourceTitle": "Cloudflare will be fully post-quantum in 2027",
+          "sources": [
+            "cloudflare-blog",
+            "hn"
+          ],
+          "title": "Cloudflare 宣布將於 2027 年全面轉向後量子密碼學加密",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "weightedScore": 1010
+        },
+        {
+          "content": "Tailscale 於 v1.106 版本正式加入後量子金鑰交換（post-quantum key exchange）支援。這項更新強化了基於 WireGuard 的虛擬網格網路，有效防範攻擊者採取「先攔截、後解密」以待未來量子電腦破解的威脅。開發者與維運人員升級客戶端後即可自動獲得後量子等級的安全通訊通道，無需手動調整網路拓撲。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Post-quantum key exchange in Tailscale v1.106",
+          "sources": [
+            "hn"
+          ],
+          "title": "Tailscale v1.106 正式發布，全面導入後量子金鑰交換支援",
+          "url": "https://tailscale.com/blog/pqc-key-exchange",
+          "weightedScore": 504
+        },
+        {
+          "content": "阿里正式推出新一代 Qwen 4 模型，專門強化在端側裝置（on-device）上的推論效能與邊緣智慧能力。該模型具備出色的輕量化推理速度與指令遵循能力，讓需要在本機或邊緣硬體環境運行 AI 代理、且對資料隱私與低延遲有嚴格要求的開發者擁有更高效的開源模型選擇。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "huggingface-blog",
+          "sourceTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "sources": [
+            "huggingface-blog"
+          ],
+          "title": "阿里開源 Qwen 4 系列模型：主打端側裝置的高效邊緣智慧",
+          "url": "https://huggingface.co/blog/qwen4",
+          "weightedScore": 100
+        },
+        {
+          "content": "MiniMax 發布開源權重的原生多模態混合專家架構（MoE）模型 MiniMax-M4。該模型整合多模態感知與文本推理能力，採用 MoE 架構兼顧參數規模與推論資源消耗，提供社群完整的模型權重下載，為需要私有化部署多模態理解服務的團隊提供強大的基礎模型替代方案。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "sources": [
+            "hn"
+          ],
+          "title": "MiniMax 正式發布 MiniMax-M4：開源權重的原生多模態 MoE 模型",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "weightedScore": 563
+        },
+        {
+          "content": "艾倫人工智慧研究所（Ai2）發布 Molmo 3 開源視覺語言模型，首次將 3D 空間理解與物體定位能力深度整合至開源 VLM 中。不同於以往僅侷限於 2D 像素層級的分析，Molmo 3 能感知實體環境的空間維度，對實體 AI、具身智慧、機器人感測與 3D 場景開發者帶來重大的開源技術躍進。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "huggingface-blog",
+          "sourceTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "sources": [
+            "huggingface-blog"
+          ],
+          "title": "Ai2 發布 Molmo 3：為開源視覺語言模型引入 3D 理解與定位能力",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "weightedScore": 100
+        },
+        {
+          "content": "歐洲平價雲端服務商 Hetzner 宣布推出官方託管的 Hetzner Inference API，正式進軍大語言模型託管市場。開發者能以極具性價比的計費方式調用熱門開源 AI 模型，對後端架構師而言，提供了一個能顯著壓低推論成本且符合歐洲資料合規標準的新雲端供應商選擇。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Hetzner Inference API",
+          "sources": [
+            "hn"
+          ],
+          "title": "平價雲端巨頭 Hetzner 推出託管 AI 推理 API 服務",
+          "url": "https://www.hetzner.com/ai/inference-api/",
+          "weightedScore": 563
+        },
+        {
+          "content": "Google 宣布 Genie 4 世界模型正式可用。Genie 4 能根據輸入指令生成並模擬高度動態的互動式環境，代表基礎世界模型從靜態影像合成邁向即時物理與互動邏輯的生成。此技術為遊戲引擎、虛擬環境模擬及自動化代理人的訓練環境構建開啟了全新可能性。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "deepmind-blog",
-          "sourceTitle": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+          "sourceTitle": "Genie 4 is now available",
           "sources": [
             "deepmind-blog"
           ],
-          "title": "Google 推出 Gemini 4 Live 與即時翻譯功能",
-          "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+          "title": "Google 正式推出生成式世界模型 Genie 4",
+          "url": "https://deepmind.google/blog/genie-4-is-now-available/",
           "weightedScore": 100
         },
         {
-          "content": "Intuit 結合其商業領域脈絡與 OpenAI 的網路安全能力，共同打造 NightFalcon 系統，旨在自動化資安調查並引導開發與維運團隊進行弱點修復，提升複雜企業工作流程的安全性。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "openai-blog",
-          "sourceTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "sources": [
-            "openai-blog"
-          ],
-          "title": "Intuit 與 OpenAI 合作推出 NightFalcon 系統",
-          "url": "https://openai.com/business/customer-stories/intuit",
-          "weightedScore": 100
-        },
-        {
-          "content": "Vercel 推出 AI Gateway 更新，讓在 Claude Code、Codex 或其他支援的編碼代理中工作的開發者，能夠直接調用圖像、萃取與評分模型，而無需額外設定 API 金鑰，簡化開發流程。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key",
-          "sources": [
-            "thenewstack"
-          ],
-          "title": "Vercel 允許 Claude Code 與 Codex 直接調用模型",
-          "url": "https://thenewstack.io/vercel-mcp-inference-tools/",
-          "weightedScore": 50
-        },
-        {
-          "content": "Varlock 宣佈加入 Cloudflare，將結構化 schema 驗證與環境變數的安全防護機制引入 Cloudflare 平台。雙方將共同建立開源標準，保護本機開發、生產環境及 AI 工作流程中的機密資訊。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "cloudflare-blog",
-          "sourceTitle": "Varlock is joining Cloudflare",
-          "sources": [
-            "cloudflare-blog"
-          ],
-          "title": "密鑰驗證工具 Varlock 宣布加入 Cloudflare",
-          "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-          "weightedScore": 50
-        },
-        {
-          "content": "Nvidia 預告推出專為長期運行的編碼代理（Coding agents）打造的 Nemotron 4 Super 模型，旨在滿足不需要人工介入的自動化開發任務需求，提升程式碼生成與維護效率。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "Nvidia’s next Nemotron models are built for coding agents that never clock out",
-          "sources": [
-            "thenewstack"
-          ],
-          "title": "Nvidia 針對長時間運行代理推出 Nemotron 4 Super 模型",
-          "url": "https://thenewstack.io/nvidia-nemotron-4-models/",
-          "weightedScore": 50
-        },
-        {
-          "content": "GitHub 官方宣佈 Copilot 現已透過經 GitHub 驗證的 MCP 伺服器，新增支援 Azure DevOps、Trello、Cypress 等 17 項服務，目前處於公開預覽階段，讓開發者能在 Copilot 中整合更多日常工作工具。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub Copilot 現已支援連接 Azure DevOps 等 17 項新服務",
-          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-          "weightedScore": 100
-        },
-        {
-          "content": "社群推出全新的 Ephyra 測試庫，利用 AI 代理的特性進行屬性基測試（Property-based testing），協助開發者自動化發現傳統測試容易遺漏的程式碼漏洞與邊界條件問題。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "lobsters-ai",
-          "sourceTitle": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
-          "sources": [
-            "lobsters-ai"
-          ],
-          "title": "Ephyra：全新的代理式屬性基測試庫",
-          "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
-          "weightedScore": 100
-        },
-        {
-          "content": "全新的 9B 開源歐洲模型 Prelude 正式發布，提供開發者可在本地或自有基礎設施上部署的高效能權重模型，進一步擴充開源 AI 生態系的選擇。",
+          "content": "WireGuard 作者 Jason Donenfeld 發布長文，深入探討後量子密碼學演算法在輕量級 VPN 協定中的實作挑戰、WireGuard v2 的架構設計藍圖，以及利用 AI 輔助進行密碼學分析的最新進展。文章對底層網路協定設計、抗量子金鑰協商開銷與核心架構演進提供了深入的第一手工程洞察。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Prelude 9B open European model",
+          "sourceTitle": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
           "sources": [
             "hn"
           ],
-          "title": "歐洲開源模型 Prelude 9B 正式釋出",
-          "url": "https://openeurollm.eu/blog/prelude-announcement",
-          "weightedScore": 436
+          "title": "WireGuard 創辦人剖析後量子密碼整合、WireGuard v2 規劃與 AI 輔助分析",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "weightedScore": 993
         },
         {
-          "content": "某 KubeVirt 採用者分享了將 2,500 台 VM 測試實驗室從舊平台遷移至 CNCF 專案堆疊的完整經驗。以 Kubernetes 作為平台、KubeVirt 運行 VM，並結合 Metal3 透過 IPMI 進行資源調配與管理，提供極具參考價值的基礎設施現代化案例。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "cncf-blog",
-          "sourceTitle": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
-          "sources": [
-            "cncf-blog"
-          ],
-          "title": "使用 KubeVirt 重建 2,500 台虛擬機測試實驗室",
-          "url": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/",
-          "weightedScore": 100
-        },
-        {
-          "content": "深入探討在建構與運行 AI 代理（Agent）的執行 harness 時，為何導入 eBPF（Extended Berkeley Packet Filter）技術至關重要，能提供更深層的系統觀察性與執行安全控制。",
+          "content": "有開發者詳述其 GCP 帳號因原本標榜 20 分鐘觸發的費用警報延遲了 10 小時發送，導致 AI 服務短時間內產生高達 7.6 萬美元費用並遭催收的事故。該文剖析了雲端平台非同步監控系統的盲點，並提醒開發者在呼叫高單價 AI API 時，切勿完全依賴供應商的事後警報，必須在應用端建立即時中斷機制與硬性配額。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Agent harnesses need their eBPF",
+          "sourceTitle": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
           "sources": [
             "hn"
           ],
-          "title": "AI 代理執行 harness 需要 eBPF 技術支援",
-          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-          "weightedScore": 271
+          "title": "GCP 費用警報延遲 10 小時導致 7.6 萬美元帳單：雲端監控與預算中斷實務反思",
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+          "weightedScore": 571
         },
         {
-          "content": "探討如何借鏡 Kubernetes 在雲端生態系統成功建立共同基礎的經驗，透過 OpenShell 為 AI 應用打造一個共享的安全、基礎設施與營運工具底座，解決複雜 AI 代理的安全隱患。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "cncf-blog",
-          "sourceTitle": "Building secure AI agent infrastructure with OpenShell",
-          "sources": [
-            "cncf-blog"
-          ],
-          "title": "透過 OpenShell 建構安全的 AI 代理基礎設施",
-          "url": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
-          "weightedScore": 100
-        },
-        {
-          "content": "詳細解析目前開發與部署大型語言模型時，如何透過靜態評估、訓練與部署期間的監控，以及對抗性審計等多維度方法來衡量 AI 模型的對齊程度，並探討各自的優勢與侷限。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "openai-blog",
-          "sourceTitle": "How we measure alignment",
-          "sources": [
-            "openai-blog"
-          ],
-          "title": "業界如何衡量 AI 模型對齊與評估機制",
-          "url": "https://openai.com/index/how-we-measure-alignment",
-          "weightedScore": 100
-        },
-        {
-          "content": "開發者分享了一款專門的圖形介面工具，用於檢視、修改與打磨程式碼生成代理所產生的文字與註解，協助開發者更有效率地審查與微調 AI 產出的內容。",
+          "content": "社群深入探討 AI 模型在格密碼學（Lattice Cryptography）研究中，是否自主重現了美國 NSA 自 2015 年即已掌握的攻擊路徑。內容分析了大模型在複雜數學推導與數論漏洞挖掘中的真實實力，對於密碼學工程師與安全研究人員評估 AI 輔助威脅建模的潛力與局限具有重要參考價值。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Show HN: A GUI for polishing the text your coding agent writes",
+          "sourceTitle": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
           "sources": [
             "hn"
           ],
-          "title": "Show HN：專為潤飾編碼代理輸出文字打造的 GUI 工具",
-          "url": "https://draftmux.raine.dev/",
-          "weightedScore": 233
+          "title": "AI 是否重現了 NSA 掌握十年的密碼學攻擊？深度探討模型輔助密碼分析",
+          "url": "https://an.dywa.ng/ecc.html",
+          "weightedScore": 778
+        },
+        {
+          "content": "資安調查揭露美國多家銀行的線上表單將包含社會安全碼（SSN）在內的使用者機敏資料進行雜湊後，意外傳送給 X 與 Reddit 的行銷追蹤像素。這起事件凸顯了前端第三方腳本的供應鏈治理危機，提醒全端與資安工程師必須嚴格審查前端資料外洩風險，並對所有行銷追蹤工具實施嚴密欄位隔離。",
+          "degraded": false,
+          "domain": "general",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+          "sources": [
+            "hn"
+          ],
+          "title": "美國銀行表單外洩事件：敏感個資與 SSN 遭雜湊傳送至社群追蹤代碼",
+          "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+          "weightedScore": 666
+        },
+        {
+          "content": "Google Chrome 安全團隊深入探討現代瀏覽器維護 HTTPS 連線安全的核心架構，涵蓋憑證驗證邏輯、根憑證庫管理以及傳輸層加密攻擊的防護策略。對於負責網站基礎設施、TLS 憑證輪替與網路通訊安全的工程師而言，該文提供了理解 Chrome 安全標準演進與除錯 HTTPS 連線問題的實務指引。",
+          "degraded": false,
+          "domain": "general",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Keeping HTTPS Connections Safe in Chrome",
+          "sources": [
+            "hn"
+          ],
+          "title": "Chrome 官方詳解 HTTPS 連線安全機制與最新防護架構演進",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+          "weightedScore": 507
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn",
-        "lobsters-ai"
-      ],
-      "title": "Timestral: Mistral's time-series foundation models",
-      "url": "https://mistral.ai/news/timestral"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "Google Open Sources Harness2 for Self Improving AI Agents",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1x9gfnb/google_open_sources_harness2_for_self_improving"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Introducing Clairic, a new System One class of extraction models",
-      "url": "https://blog.cloudflare.com/clairic-extraction-model"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "MiniMax M3.1 Flash released, Model weights Oct 23",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1x9uzv9/minimax_m31_flash_released_model_weights_oct_23"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "GitHub Copilot models deprecated on October 19, 2026",
-      "url": "https://github.blog/changelog/2026-10-19-github-copilot-models-deprecated-on-october-19-2026"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Copilot model policy API for enterprise, orgs, and teams",
-      "url": "https://github.blog/changelog/2026-10-19-copilot-model-policy-api-for-enterprise-orgs-and-teams"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Beyond the patch: Protecting your NetScaler gateway against future vulnerabilities",
-      "url": "https://blog.cloudflare.com/protect-your-netscaler-gateway"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "openai-blog",
-      "sources": [
-        "openai-blog"
-      ],
-      "title": "Advancing Coding in Low-Resource Programming Languages",
-      "url": "https://openai.com/index/low-resource-programming-languages"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "cncf-blog",
-      "sources": [
-        "cncf-blog"
-      ],
-      "title": "How AI workloads are reshaping Kubernetes autoscaling",
-      "url": "https://cncf.io/blog/2026/10/19/how-ai-workloads-are-reshaping-kubernetes-autoscaling"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Hybrid Reasoning Agents: LLM agents that think in latent space, act through text",
-      "url": "https://arxiv.org/abs/2610.18861"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "If you don't run your own LLM proxy, how do you know whats going on?",
-      "url": "https://jrdsgl.com/if-you-dont-run-your-own-llm-proxy-how-the-fuck-do-you-even-know-whats-going-on"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "github-blog-ai-ml",
-      "sources": [
-        "github-blog-ai-ml"
-      ],
-      "title": "How to continue a GitHub Copilot app session in VS Code",
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-19T23:33:46.783Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Wine ported to OpenBSD",
-      "url": "https://marc.info/?l=openbsd-ports&m=179236125692175"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "DeepInfer: High-performance inference framework for DeepSeek models",
-      "url": "https://github.com/deepseek-ai/DeepInfer"
-    },
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "gh-typescript",
-      "sources": [
-        "gh-typescript"
-      ],
-      "title": "TypeScript 7.1 Beta",
-      "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1-beta"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "8 eMudhra certificates are compromised. Here's what you need to know",
-      "url": "https://blog.cloudflare.com/emudhra-certificate-compromise"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "DeepSeek banned from U.S. federal civilian agencies under new DHS order",
-      "url": "https://reuters.com/technology/us-banning-chinese-ai-deepseek-government-agency-it-systems-2026-10-19"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Voxtral 3",
-      "url": "https://mistral.ai/news/voxtral-3"
-    },
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "hn",
-      "sources": [
-        "cloudflare-blog",
-        "hn"
-      ],
-      "title": "Tsrs: A Port of TypeScript to Rust",
-      "url": "https://blog.cloudflare.com/typescript-rust-port"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "ollama-blog",
-      "sources": [
-        "ollama-blog"
-      ],
-      "title": "Clef is available on Ollama's cloud",
-      "url": "https://ollama.com/blog/clef"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Mercury 3: Diffusion at scale",
-      "url": "https://inceptionlabs.ai/blog/introducing-mercury-3"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Respan spent two years building on LiteLLM. One upgrade made it start over.",
-      "url": "https://thenewstack.io/respan-rust-ai-gateway"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "24GB is plenty if your engines take turns",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1xahi82/24gb_is_plenty_if_your_engines_take_turns"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "72 hours, four big open weights drops. The only one that fits in 24GB came from NVIDIA, of all companies.",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1x9d23j/72_hours_four_big_open_weights_drops_the_only_one"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Publish fake stats, get cited in LLMs",
-      "url": "https://peec.ai/blog/publish-stats-get-cited-the-tactic-that-put-my-data-all-over-the-web"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Tmux and Claude Code: Sessions, Send-Keys, and the Ceiling",
-      "url": "https://crystl.dev/guides/tmux-for-ai-agents"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-20T23:08:36.444Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "OpenBSD 8.0",
-      "url": "https://openbsd.org/80.html"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-10-21T23:12:31.298Z",
@@ -6667,6 +6383,147 @@
       ],
       "title": "Show HN: A GUI for polishing the text your coding agent writes",
       "url": "https://draftmux.raine.dev/"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "CRI-O ended support for container-level restore",
+      "url": "https://cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "hn",
+      "sources": [
+        "cloudflare-blog",
+        "hn"
+      ],
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Hetzner Inference API",
+      "url": "https://hetzner.com/ai/inference-api"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "deepmind-blog",
+      "sources": [
+        "deepmind-blog"
+      ],
+      "title": "Genie 4 is now available",
+      "url": "https://deepmind.google/blog/genie-4-is-now-available"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "url": "https://melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-05T02:23:21.321Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome"
     }
   ]
 }
