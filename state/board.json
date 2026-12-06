@@ -538,133 +538,13 @@
     }
   },
   "lastBoardPushAt": "2026-11-30T01:53:31.048Z",
-  "lastNewsPushAt": "2026-12-05T02:23:21.321Z",
+  "lastNewsPushAt": "2026-12-06T01:37:20.635Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-11-30T01:53:31.048Z",
       "summary": "本次榜單共 5 個新進、0 個竄升、1 個下降，新進與竄升集中於 AI 3 個與前後端 2 個領域，綜合榜首由 elementalsouls/Claude-BugHunter 奪下。"
     },
     "feed": [
-      {
-        "content": "Google 宣布 Gmail 的 Send as（另址寄信）功能將於 2027 年 1 月結束服務。這項變更將影響依賴外部 SMTP 或自定義寄件地址整合的開發者與企業服務，需提前規劃替代方案。",
-        "id": "news:https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "Gmail「另址寄信」功能將於 2027 年 1 月終止",
-        "type": "news",
-        "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
-      },
-      {
-        "content": "社群推出 Nvdriver，這是一個採用純淨室設計、以 Rust 撰寫的開源 Linux 核心 Nvidia 顯示卡驅動程式。對於關注核心開發與硬體底層整合的開發者而言，提供了安全且透明的替代方案。",
-        "id": "news:https://github.com/QuixiAI/nvdriver",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "Nvdriver：從零打造的開源 Rust Linux 核心 Nvidia 顯示卡驅動",
-        "type": "news",
-        "url": "https://github.com/QuixiAI/nvdriver"
-      },
-      {
-        "content": "DoorDash 分享其在生產環境中優化大型語言模型搜尋系統的經驗，透過架構與提示詞優化，成功將 AI 搜尋成本大幅削減 98%，同時維持原有的準確率，為大規模 AI 應用提供實用的成本控制範例。",
-        "id": "news:https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "DoorDash 如何在不失準確度下將 LLM 搜尋成本降低 98%",
-        "type": "news",
-        "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
-      },
-      {
-        "content": "本文介紹如何結合 Falco 運行時安全警報與 Kyverno 策略引擎，打造一個能在偵測到 Kubernetes 叢集威脅時自動產生合併請求（Merge Request）的 AI 代理實作方案，實現自動化修復。",
-        "id": "news:https://cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "使用 Falco 與 Kyverno 自動緩解 Kubernetes 威脅",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/"
-      },
-      {
-        "content": "某大型用戶分享將高達 2,500 台 VM 的測試實驗室從傳統 VMware vSphere 遷移至 CNCF 專案堆疊的經驗，利用 Kubernetes 作為平台、KubeVirt 運行 VM、Metal3 進行裸機管理，展示現代化虛擬化架構的實踐。",
-        "id": "news:https://cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "將 2,500 台虛擬機測試實驗室從 vSphere 遷移至 KubeVirt",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/"
-      },
-      {
-        "content": "開發者展示在同態加密環境下運行 Llama 3.1 8B 模型，達成每秒 1.7 個 token 的推論速度。這項技術允許在加密資料上直接進行 AI 運算，兼顧隱私與效能。",
-        "id": "news:https://bel.belfortlabs.com/",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "實現同態加密 Llama 3.1 8B 達到每秒 1.7 個 Token",
-        "type": "news",
-        "url": "https://bel.belfortlabs.com/"
-      },
-      {
-        "content": "針對 Anthropic 近期發布關於晶格密碼學的數學研究成果，社群與研究人員進行了初步評估與深入討論，分析其對後量子密碼學安全性的潛在影響。",
-        "id": "news:https://cirg.org/statements/1",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "Anthropic 關於晶格密碼學研究結果的初步評估",
-        "type": "news",
-        "url": "https://cirg.org/statements/1/"
-      },
-      {
-        "content": "經過八年漫長開發，Roc 程式語言正式發布 0.1.0 版本。Roc 是一門專注於極致效能、安全與開發者體驗的強型別語言，本次發表標誌著其生態系邁入新里程碑。",
-        "id": "news:https://rtfeldman.com/roc-0.1.0",
-        "publishedAt": "2026-12-01T09:21:11.027Z",
-        "title": "歷時八年開發，Roc 程式語言釋出 0.1.0 版本",
-        "type": "news",
-        "url": "https://rtfeldman.com/roc-0.1.0"
-      },
-      {
-        "content": "自 2026 年 12 月 2 日起，GitHub Actions 將在受影響的公開儲存庫中預設封鎖 pull_request_target 工作流程，除非明確設定適用的事件政策。這項安全變更旨在防範潛在的安全風險，開發者需檢查並調整其自動化工作流程設定。",
-        "id": "news:https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-        "publishedAt": "2026-12-02T16:02:43.799Z",
-        "title": "GitHub Actions 將強制執行 pull_request_target 限制",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
-      },
-      {
-        "content": "為了維持平台穩定性、可用性與效能，GitHub 將於 2027 年 1 月 5 日起針對關鍵的企業與組織功能導入全新的平台限制。開發者與企業用戶需留意這些限制，以確保現有整合與自動化流程不受影響。",
-        "id": "news:https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
-        "publishedAt": "2026-12-02T16:02:43.799Z",
-        "title": "GitHub 宣布即將實施全新平台限制以維護穩定性",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/"
-      },
-      {
-        "content": "GitHub 宣布將在 github.com 與 GHE.com 上關閉 Copilot Business 與 Copilot Enterprise 的目標組織模型規則預覽功能，相關支援將於 2027 年 1 月 12 日正式結束。",
-        "id": "news:https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
-        "publishedAt": "2026-12-02T16:02:43.799Z",
-        "title": "GitHub 將終止 Copilot 組織級模型規則預覽",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
-      },
-      {
-        "content": "在 AWS re:Invent 大會上，AWS 與 Anthropic 宣布企業與政府機構現在可以在 AWS 環境中執行 Anthropic 的 Claude 模型，提供更高安全性與資料控制能力，滿足嚴格的合規需求。",
-        "id": "news:https://thenewstack.io/claude-aws-on-prem",
-        "publishedAt": "2026-12-02T16:02:43.799Z",
-        "title": "Anthropic 首次推出地端部署版 Claude 模型",
-        "type": "news",
-        "url": "https://thenewstack.io/claude-aws-on-prem/"
-      },
-      {
-        "content": "Google 推出 CellGemma，透過預測細胞對藥物或環境的反應來加速癌症研究。此項開源模型的發布為生物醫療領域的AI應用提供新的工具，協助研究人員進行更精準的生物學數據分析。",
-        "id": "news:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
-        "publishedAt": "2026-12-02T16:02:43.799Z",
-        "title": "Google 發布 CellGemma 模型以加速癌症研究",
-        "type": "news",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-      },
-      {
-        "content": "Amazon 發布了名為 Ergo 的全新開源權重模型，主打速度快且具備成本效益。這款新模型為開發者在建構 AI 應用與推論時提供更具性價比的選擇。",
-        "id": "news:https://aboutamazon.com/amazon-ergo",
-        "publishedAt": "2026-12-02T16:02:43.799Z",
-        "title": "Amazon 推出高效開源權重模型 Ergo",
-        "type": "news",
-        "url": "https://www.aboutamazon.com/amazon-ergo"
-      },
-      {
-        "content": "專為 Python 設計的快速型別檢查器與語言伺服器 Ty 1.0 正式發布。它提供高效能的型別檢查與開發支援，幫助 Python 開發者在大型專案中提升程式碼品質與開發體驗。",
-        "id": "news:https://astral.sh/blog/ty-1.0",
-        "publishedAt": "2026-12-02T16:02:43.799Z",
-        "title": "Python 快速型別檢查器與語言伺服器 Ty 1.0 發布",
-        "type": "news",
-        "url": "https://astral.sh/blog/ty-1.0"
-      },
       {
         "content": "本文分享了在大規模生產環境中建構可觀測性平台的實務經驗，深入探討如何擴展 OpenTelemetry 以及如何精確測量 eBPF 所帶來的效能開銷，為分散式系統監控提供重要的架構參考。",
         "id": "news:https://cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead",
@@ -944,343 +824,346 @@
         "title": "Chrome 官方詳解 HTTPS 連線安全機制與最新防護架構演進",
         "type": "news",
         "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+      },
+      {
+        "content": "Anthropic 與 OpenAI 針對近期格密碼學（lattice cryptography）研究進展與後量子密碼學（PQC）轉移發表聯合聲明。雙方說明近期針對格問題演算法的研究成果，並評估對既有加密架構的實質影響。這項罕見的兩大 AI 巨頭聯合聲明對開發者而言至關重要，因其澄清了目前已標準化的後量子加密演算法（如 ML-KEM 等）依然具備足夠安全性，同時敦促企業與雲端架構師應依既定时程推動後量子安全移轉，避免因恐慌性過度反應或停滯影響長期資安布局。",
+        "id": "news:https://anthropic.com/news/joint-statement-cryptography",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "Anthropic 與 OpenAI 針對後量子密碼學進展發表聯合聲明",
+        "type": "news",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      {
+        "content": "Mistral 正式推出名為 Mistral Vibe 的全新 AI 程式碼編程 Agent，專為處理超大型且結構複雜的專案程式庫（chonky codebases）而設計。隨著軟體專案規模與依賴關係激增，傳統上下文窗口有限的輔助工具在大型 Repo 常出現遺漏上下文或無效推理的瓶頸。Mistral Vibe 提供強化的跨檔案上下文解析能力與程式碼導引，讓開發者在龐大舊有代碼庫中重構、除錯與添加功能時，能大幅降低上下文溢出與錯誤修改的風險。",
+        "id": "news:https://mistral.ai/products/vibe",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "Mistral 發布專為大型龐大程式庫設計的程式碼 Agent「Mistral Vibe」",
+        "type": "news",
+        "url": "https://mistral.ai/products/vibe/"
+      },
+      {
+        "content": "阿里 Qwen 團隊推出全新開源權重模型 Qwen4-35B-A3B。該模型採用混合專家（MoE）架構，總參數為 35B，在推理時僅活化 3B 參數。這項設計讓模型在維持接近大模型推理與生成品質的同時，大幅降低記憶體頻寬需求與端側運算資源消耗。對於開發者與邊緣運算應用而言，Qwen4-35B-A3B 提供極佳的效能與推論成本平衡，極適合在資源受限的本地伺服器或工作站進行低延遲部署。",
+        "id": "news:https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "阿里千問發布開源 MoE 模型 Qwen4-35B-A3B",
+        "type": "news",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      {
+        "content": "美國加州推動新法規，要求採用自動化客戶服務系統的企業，必須為消費者提供清晰且可直接轉接至真人客服的管道。這項規定直接衝擊目前企業廣泛採用純 AI 客服代理（AI Agents）自動化工作流的趨勢。對全端與 AI 產品開發者而言，未來構建客服機器人或對外溝通系統時，架構設計上必須預留無縫降級、人工介入與狀態轉移機制，以滿足法規遵循要求，避免面臨法律與合規風險。",
+        "id": "news:https://calmatters.digitaldemocracy.org/bills/b-29278",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "美國加州新規擬要求企業必須為客戶提供真人客服選項",
+        "type": "news",
+        "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
+      },
+      {
+        "content": "GitHub 發布 VS Code 中 GitHub Copilot 於 2026 年 11 月的整合更新日誌，涵蓋 v1.145 至 v1.148 的多項關鍵改進。本次更新優化了行內程式碼補全延遲、強化多檔案編輯上下文識別，並改善 Agent 模式與編輯器工作區的整合度。對於以 VS Code 為主力開發環境的工程師而言，這些更新直接提升了日常輔助編程的精確度與互動順暢度，並減少誤生無效代碼的情況。",
+        "id": "news:https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "GitHub Copilot in VS Code 發布 2026 年 11 月重大更新摘要",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+      },
+      {
+        "content": "新一代實體人工智慧（Physical AI）模型 Ash 正式發布，專注於邊緣運算設備與機器人系統的即時感知與控制。Ash 透過針對邊緣硬體深度優化的輕量架構，實現了對實體世界動態的高靈敏度理解與即時回饋。對從事邊緣運算、物聯網（IoT）以及機器人開發的工程師而言，Ash 降低了在嵌入式硬體上部署進階實體 AI 模型的門檻，加速感知決策一體化應用的落地。",
+        "id": "news:https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "實體 AI 模型 Ash 發布：主打邊緣端低延遲實體世界互動",
+        "type": "news",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      },
+      {
+        "content": "GitHub 宣布為企業與組織端的 Copilot usage metrics API 擴充使用者層級資料，在 1 天與 28 天統計報表中新增 pull_requests 物件，詳細記錄開發者在 PR 流程中的 Copilot 互動與採納數據。對 DevOps 團隊、研發效能與技術管理者而言，此 API 變更能更精確量化評估 AI 輔助工具在代碼審查與協作階段的實際效益，為工程指標追蹤提供更細緻的資料來源。",
+        "id": "news:https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "GitHub Copilot 使用量指標 API 新增使用者 Pull Request 活動資料",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/"
+      },
+      {
+        "content": "社群針對近期開源權重模型（Open-weight models）與前沿閉源商用模型進行了全方位的深入評測分析，涵蓋複雜邏輯推理、代碼生成以及長文本連貫性等維度。分析指出，雖然開源模型在基礎語言任務與通用編程上大幅縮減差距，但在高難度演算法推理與極長上下文遵循上仍落後領先模型數個世代。這項分析為架構師在評估是否以地端開源模型取代商業 API 時，提供了客觀的選型依據與效能邊界評估。",
+        "id": "news:https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "開源權重模型與閉源領先模型差距究竟有多大？深度評測解析",
+        "type": "news",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+      },
+      {
+        "content": "針對 AWS 於 re:Invent 推出的編程專用模型 AWS Ergo 與 GPT-6.2 Astra 進行了詳盡的實測評估。結果顯示，兩者在標準編程基準測試上表現接近，但 AWS Ergo 的推論成本高出約一倍，且執行速度慢了 280%。這項深度對比突顯了雲端廠商自研模型在價格與推論延遲優化上面臨的挑戰，為正在選用編程模型或建置自動化 Agent 流程的後端與架構團隊提供了關鍵的成本與效能權衡數據。",
+        "id": "news:https://thenewstack.io/amazon-ergo-vs-chatgpt-astra",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "AWS Ergo 與 GPT-6.2 Astra 深度實測：效能接近但成本高一倍且延遲多近三倍",
+        "type": "news",
+        "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/"
+      },
+      {
+        "content": "針對 Anthropic 近期發布有關格問題（Lattice problems）攻擊的新數學研究，安全專家進行了深入的技術拆解與理論驗證。分析指出，該研究所提出的攻擊方式需要尚未存在的量子硬體架構，且演算執行時間遠遠超過銀河系壽命，因此現行的後量子加密演算法在實際網路連線與資料傳輸中仍然高度安全。此技術解析幫助基礎架構與資安工程師消除對 PQC 安全性的疑慮，確保系統遷移計畫能穩健進行。",
+        "id": "news:https://blog.cloudflare.com/pq-is-still-safe",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "後量子密碼學依然安全：解析 Anthropic 格問題研究的實際影響",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+      },
+      {
+        "content": "技術社群深入剖析了 OpenAI 近期發布的矩陣乘法研究論文，探討 AI 如何突破傳統組合爆炸限制、發現更高效的矩陣相乘演算法。文章指出，這項研究不僅是解決單一數學難題，更展示了機器學習在探索基礎演算法最佳化上的新範式。對於底層系統工程師、高效能計算（HPC）與深度學習編譯器開發者而言，此進展暗示未來硬體張量核心運算與矩陣運算庫的效能將有機會迎來架構層面的根本性躍升。",
+        "id": "news:https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "深入探討 OpenAI 矩陣乘法研究論文：演算法搜尋對電腦科學的深遠意義",
+        "type": "news",
+        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+      },
+      {
+        "content": "安全研究人員發布針對 Anthropic Claude 最新版本的實測報告，發現多種歷史已知的越獄（Jailbreak）攻擊模式依然能有效繞過其內建的安全防護機制。分析詳細展示了提示詞結構、多輪對話混淆以及角色扮演等手法對安全邊界的突破。此研究對正在將 Claude 串接至生產環境的 AI 應用開發者是一記警鐘，提醒團隊切勿僅依賴模型自身的防禦，必須在系統外圍建立獨立的輸入輸出過濾與權限審查管道。",
+        "id": "news:https://spectrum.ieee.org/anthropic-ipo-security",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "實測顯示 Claude 仍受舊型越獄攻擊影響：LLM 對齊防禦的持久挑戰",
+        "type": "news",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+      },
+      {
+        "content": "OpenSSH 專案宣布調整預設產生的金鑰類型，將 ssh-keygen 預設由先前的演算法調整為 ECDSA NIST P-384。這項重大變更反映了底層密碼學標準演進與對過渡至更高安全等級金鑰的考量。由於 OpenSSH 是伺服器維運與 DevOps 基礎設施中最核心的連線工具，此項預設值的改變將影響未來所有新金鑰的部署、自動化腳本配置以及與舊版客戶端或硬體安全金鑰的相容性，維運人員需密切注意金鑰策略更新。",
+        "id": "news:https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "OpenSSH 變更預設金鑰生成類型為 ECDSA NIST P-384",
+        "type": "news",
+        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+      },
+      {
+        "content": "宣告式 Linux 發行版 NixOS 正式發布 26.11 穩定版本。新版本全面更新了核心套件庫、升級了底層編譯工具鏈與核心系統服務，並帶來多項 NixOS 模組設定與穩定性改進。對於依賴 NixOS 建構不可變基礎架構、開發環境可重現性與持續交付流程的 DevOps 與系統工程師而言，新版本提供了更穩固的套件宣告生態，建議評估升級時程並檢視既有 configuration.nix 的相容性。",
+        "id": "news:https://nixos.org/blog/announcements/2026/nixos-2611",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "NixOS 26.11 正式發布：系統套件與模組迎來全面升級",
+        "type": "news",
+        "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
+      },
+      {
+        "content": "Google Play Integrity API 加嚴裝置完整性檢查機制，導致許多運行開源或第三方 Android 作業系統（如 GrapheneOS 等自訂 ROM）的裝置無法通過驗證，進而造成依賴該 API 的第三方應用程式（特別是金融與安全類 App）無法正常運作。這項策略變更直接影響行動開發者的用戶群與資安防禦策略，開發者在採用 Play Integrity API 時需權衡合規安全與開源生態用戶的使用權益。",
+        "id": "news:https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+        "publishedAt": "2026-12-06T01:37:20.635Z",
+        "title": "Google Play Integrity 更新驗證機制，第三方開源作業系統面臨阻隔",
+        "type": "news",
+        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-05T02:23:21.321Z",
+      "generatedAt": "2026-12-06T01:37:20.635Z",
       "items": [
         {
-          "content": "GitHub 官方宣布自 2027 年 1 月 5 日起，所有新註冊的 GitHub Apps 與 OAuth apps 將強制僅支援具過期時間的使用者存取權杖（expiring user tokens），在此之前發行的權杖不受影響。這項政策大幅收緊長期憑證的暴露風險，開發者若依賴永久權杖授權服務，需提前更新認證流程與權杖自動刷新機制。",
+          "content": "Anthropic 與 OpenAI 針對近期格密碼學（lattice cryptography）研究進展與後量子密碼學（PQC）轉移發表聯合聲明。雙方說明近期針對格問題演算法的研究成果，並評估對既有加密架構的實質影響。這項罕見的兩大 AI 巨頭聯合聲明對開發者而言至關重要，因其澄清了目前已標準化的後量子加密演算法（如 ML-KEM 等）依然具備足夠安全性，同時敦促企業與雲端架構師應依既定时程推動後量子安全移轉，避免因恐慌性過度反應或停滯影響長期資安布局。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 2,
+          "sourceId": "hn",
+          "sourceTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "sources": [
+            "hn",
+            "openai-blog"
+          ],
+          "title": "Anthropic 與 OpenAI 針對後量子密碼學進展發表聯合聲明",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "weightedScore": 985
+        },
+        {
+          "content": "Mistral 正式推出名為 Mistral Vibe 的全新 AI 程式碼編程 Agent，專為處理超大型且結構複雜的專案程式庫（chonky codebases）而設計。隨著軟體專案規模與依賴關係激增，傳統上下文窗口有限的輔助工具在大型 Repo 常出現遺漏上下文或無效推理的瓶頸。Mistral Vibe 提供強化的跨檔案上下文解析能力與程式碼導引，讓開發者在龐大舊有代碼庫中重構、除錯與添加功能時，能大幅降低上下文溢出與錯誤修改的風險。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Mistral Vibe: The coding agent for chonky codebases",
+          "sources": [
+            "hn"
+          ],
+          "title": "Mistral 發布專為大型龐大程式庫設計的程式碼 Agent「Mistral Vibe」",
+          "url": "https://mistral.ai/products/vibe/",
+          "weightedScore": 324
+        },
+        {
+          "content": "阿里 Qwen 團隊推出全新開源權重模型 Qwen4-35B-A3B。該模型採用混合專家（MoE）架構，總參數為 35B，在推理時僅活化 3B 參數。這項設計讓模型在維持接近大模型推理與生成品質的同時，大幅降低記憶體頻寬需求與端側運算資源消耗。對於開發者與邊緣運算應用而言，Qwen4-35B-A3B 提供極佳的效能與推論成本平衡，極適合在資源受限的本地伺服器或工作站進行低延遲部署。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Qwen4-35B-A3B",
+          "sources": [
+            "hn"
+          ],
+          "title": "阿里千問發布開源 MoE 模型 Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "weightedScore": 1017
+        },
+        {
+          "content": "美國加州推動新法規，要求採用自動化客戶服務系統的企業，必須為消費者提供清晰且可直接轉接至真人客服的管道。這項規定直接衝擊目前企業廣泛採用純 AI 客服代理（AI Agents）自動化工作流的趨勢。對全端與 AI 產品開發者而言，未來構建客服機器人或對外溝通系統時，架構設計上必須預留無縫降級、人工介入與狀態轉移機制，以滿足法規遵循要求，避免面臨法律與合規風險。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "California to require businesses to provide customers with human support",
+          "sources": [
+            "hn"
+          ],
+          "title": "美國加州新規擬要求企業必須為客戶提供真人客服選項",
+          "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+          "weightedScore": 640
+        },
+        {
+          "content": "GitHub 發布 VS Code 中 GitHub Copilot 於 2026 年 11 月的整合更新日誌，涵蓋 v1.145 至 v1.148 的多項關鍵改進。本次更新優化了行內程式碼補全延遲、強化多檔案編輯上下文識別，並改善 Agent 模式與編輯器工作區的整合度。對於以 VS Code 為主力開發環境的工程師而言，這些更新直接提升了日常輔助編程的精確度與互動順暢度，並減少誤生無效代碼的情況。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "New GitHub Apps and OAuth apps require expiring user tokens",
+          "sourceTitle": "GitHub Copilot in VS Code, November 2026 releases",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "GitHub 宣布新註冊 GitHub Apps 與 OAuth Apps 將強制要求過期權杖",
-          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+          "title": "GitHub Copilot in VS Code 發布 2026 年 11 月重大更新摘要",
+          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
           "weightedScore": 100
         },
         {
-          "content": "CRI-O 官方宣布終止支援容器級別的還原（container-level restore）功能。CRI-O 作為 Kubernetes 節點的核心容器執行環境，原先透過該功能支援自檢查點恢復容器執行。終止支援代表依賴 checkpoint/restore 進行快速預熱、容器遷移或偵錯的架構師與 DevOps 工程師需評估替代方案，避免升級後排程與復原機制失效。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "cncf-blog",
-          "sourceTitle": "CRI-O ended support for container-level restore",
-          "sources": [
-            "cncf-blog"
-          ],
-          "title": "Kubernetes 容器執行環境 CRI-O 正式終止支援容器級還原功能",
-          "url": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/",
-          "weightedScore": 100
-        },
-        {
-          "content": "Cloudflare 宣布全平台將於 2027 年全面支援並過渡至後量子密碼學（PQC）。面對量子運算未來對現行非對稱加密技術的潛在威脅，該路線圖標誌著主流邊緣網路與 CDN 基礎設施將全面升級抗量子演算法。依賴 Cloudflare 代理的開發者與架構師需關注未來連線協議標準、TLS 握手延遲及客戶端相容性變更。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 2,
-          "sourceId": "hn",
-          "sourceTitle": "Cloudflare will be fully post-quantum in 2027",
-          "sources": [
-            "cloudflare-blog",
-            "hn"
-          ],
-          "title": "Cloudflare 宣布將於 2027 年全面轉向後量子密碼學加密",
-          "url": "https://blog.cloudflare.com/project-quantum-leap/",
-          "weightedScore": 1010
-        },
-        {
-          "content": "Tailscale 於 v1.106 版本正式加入後量子金鑰交換（post-quantum key exchange）支援。這項更新強化了基於 WireGuard 的虛擬網格網路，有效防範攻擊者採取「先攔截、後解密」以待未來量子電腦破解的威脅。開發者與維運人員升級客戶端後即可自動獲得後量子等級的安全通訊通道，無需手動調整網路拓撲。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Post-quantum key exchange in Tailscale v1.106",
-          "sources": [
-            "hn"
-          ],
-          "title": "Tailscale v1.106 正式發布，全面導入後量子金鑰交換支援",
-          "url": "https://tailscale.com/blog/pqc-key-exchange",
-          "weightedScore": 504
-        },
-        {
-          "content": "阿里正式推出新一代 Qwen 4 模型，專門強化在端側裝置（on-device）上的推論效能與邊緣智慧能力。該模型具備出色的輕量化推理速度與指令遵循能力，讓需要在本機或邊緣硬體環境運行 AI 代理、且對資料隱私與低延遲有嚴格要求的開發者擁有更高效的開源模型選擇。",
+          "content": "新一代實體人工智慧（Physical AI）模型 Ash 正式發布，專注於邊緣運算設備與機器人系統的即時感知與控制。Ash 透過針對邊緣硬體深度優化的輕量架構，實現了對實體世界動態的高靈敏度理解與即時回饋。對從事邊緣運算、物聯網（IoT）以及機器人開發的工程師而言，Ash 降低了在嵌入式硬體上部署進階實體 AI 模型的門檻，加速感知決策一體化應用的落地。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "huggingface-blog",
-          "sourceTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "sourceTitle": "Ash: a leading Physical AI model built for the edge",
           "sources": [
             "huggingface-blog"
           ],
-          "title": "阿里開源 Qwen 4 系列模型：主打端側裝置的高效邊緣智慧",
-          "url": "https://huggingface.co/blog/qwen4",
+          "title": "實體 AI 模型 Ash 發布：主打邊緣端低延遲實體世界互動",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
           "weightedScore": 100
         },
         {
-          "content": "MiniMax 發布開源權重的原生多模態混合專家架構（MoE）模型 MiniMax-M4。該模型整合多模態感知與文本推理能力，採用 MoE 架構兼顧參數規模與推論資源消耗，提供社群完整的模型權重下載，為需要私有化部署多模態理解服務的團隊提供強大的基礎模型替代方案。",
+          "content": "GitHub 宣布為企業與組織端的 Copilot usage metrics API 擴充使用者層級資料，在 1 天與 28 天統計報表中新增 pull_requests 物件，詳細記錄開發者在 PR 流程中的 Copilot 互動與採納數據。對 DevOps 團隊、研發效能與技術管理者而言，此 API 變更能更精確量化評估 AI 輔助工具在代碼審查與協作階段的實際效益，為工程指標追蹤提供更細緻的資料來源。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "Copilot usage metrics API adds user pull request activity",
           "sources": [
-            "hn"
+            "github-changelog-copilot"
           ],
-          "title": "MiniMax 正式發布 MiniMax-M4：開源權重的原生多模態 MoE 模型",
-          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-          "weightedScore": 563
-        },
-        {
-          "content": "艾倫人工智慧研究所（Ai2）發布 Molmo 3 開源視覺語言模型，首次將 3D 空間理解與物體定位能力深度整合至開源 VLM 中。不同於以往僅侷限於 2D 像素層級的分析，Molmo 3 能感知實體環境的空間維度，對實體 AI、具身智慧、機器人感測與 3D 場景開發者帶來重大的開源技術躍進。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "huggingface-blog",
-          "sourceTitle": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "sources": [
-            "huggingface-blog"
-          ],
-          "title": "Ai2 發布 Molmo 3：為開源視覺語言模型引入 3D 理解與定位能力",
-          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "title": "GitHub Copilot 使用量指標 API 新增使用者 Pull Request 活動資料",
+          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
           "weightedScore": 100
         },
         {
-          "content": "歐洲平價雲端服務商 Hetzner 宣布推出官方託管的 Hetzner Inference API，正式進軍大語言模型託管市場。開發者能以極具性價比的計費方式調用熱門開源 AI 模型，對後端架構師而言，提供了一個能顯著壓低推論成本且符合歐洲資料合規標準的新雲端供應商選擇。",
+          "content": "社群針對近期開源權重模型（Open-weight models）與前沿閉源商用模型進行了全方位的深入評測分析，涵蓋複雜邏輯推理、代碼生成以及長文本連貫性等維度。分析指出，雖然開源模型在基礎語言任務與通用編程上大幅縮減差距，但在高難度演算法推理與極長上下文遵循上仍落後領先模型數個世代。這項分析為架構師在評估是否以地端開源模型取代商業 API 時，提供了客觀的選型依據與效能邊界評估。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Hetzner Inference API",
+          "sourceTitle": "How far behind are open-weight models?",
           "sources": [
             "hn"
           ],
-          "title": "平價雲端巨頭 Hetzner 推出託管 AI 推理 API 服務",
-          "url": "https://www.hetzner.com/ai/inference-api/",
-          "weightedScore": 563
+          "title": "開源權重模型與閉源領先模型差距究竟有多大？深度評測解析",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "weightedScore": 819
         },
         {
-          "content": "Google 宣布 Genie 4 世界模型正式可用。Genie 4 能根據輸入指令生成並模擬高度動態的互動式環境，代表基礎世界模型從靜態影像合成邁向即時物理與互動邏輯的生成。此技術為遊戲引擎、虛擬環境模擬及自動化代理人的訓練環境構建開啟了全新可能性。",
+          "content": "針對 AWS 於 re:Invent 推出的編程專用模型 AWS Ergo 與 GPT-6.2 Astra 進行了詳盡的實測評估。結果顯示，兩者在標準編程基準測試上表現接近，但 AWS Ergo 的推論成本高出約一倍，且執行速度慢了 280%。這項深度對比突顯了雲端廠商自研模型在價格與推論延遲優化上面臨的挑戰，為正在選用編程模型或建置自動化 Agent 流程的後端與架構團隊提供了關鍵的成本與效能權衡數據。",
           "degraded": false,
-          "domain": "ai",
+          "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "deepmind-blog",
-          "sourceTitle": "Genie 4 is now available",
+          "sourceId": "thenewstack",
+          "sourceTitle": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
           "sources": [
-            "deepmind-blog"
+            "thenewstack"
           ],
-          "title": "Google 正式推出生成式世界模型 Genie 4",
-          "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-          "weightedScore": 100
+          "title": "AWS Ergo 與 GPT-6.2 Astra 深度實測：效能接近但成本高一倍且延遲多近三倍",
+          "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
+          "weightedScore": 50
         },
         {
-          "content": "WireGuard 作者 Jason Donenfeld 發布長文，深入探討後量子密碼學演算法在輕量級 VPN 協定中的實作挑戰、WireGuard v2 的架構設計藍圖，以及利用 AI 輔助進行密碼學分析的最新進展。文章對底層網路協定設計、抗量子金鑰協商開銷與核心架構演進提供了深入的第一手工程洞察。",
+          "content": "針對 Anthropic 近期發布有關格問題（Lattice problems）攻擊的新數學研究，安全專家進行了深入的技術拆解與理論驗證。分析指出，該研究所提出的攻擊方式需要尚未存在的量子硬體架構，且演算執行時間遠遠超過銀河系壽命，因此現行的後量子加密演算法在實際網路連線與資料傳輸中仍然高度安全。此技術解析幫助基礎架構與資安工程師消除對 PQC 安全性的疑慮，確保系統遷移計畫能穩健進行。",
           "degraded": false,
-          "domain": "ai",
+          "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "sourceId": "cloudflare-blog",
+          "sourceTitle": "Post-quantum cryptography is still safe",
           "sources": [
-            "hn"
+            "cloudflare-blog"
           ],
-          "title": "WireGuard 創辦人剖析後量子密碼整合、WireGuard v2 規劃與 AI 輔助分析",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "weightedScore": 993
+          "title": "後量子密碼學依然安全：解析 Anthropic 格問題研究的實際影響",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "weightedScore": 50
         },
         {
-          "content": "有開發者詳述其 GCP 帳號因原本標榜 20 分鐘觸發的費用警報延遲了 10 小時發送，導致 AI 服務短時間內產生高達 7.6 萬美元費用並遭催收的事故。該文剖析了雲端平台非同步監控系統的盲點，並提醒開發者在呼叫高單價 AI API 時，切勿完全依賴供應商的事後警報，必須在應用端建立即時中斷機制與硬性配額。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-          "sources": [
-            "hn"
-          ],
-          "title": "GCP 費用警報延遲 10 小時導致 7.6 萬美元帳單：雲端監控與預算中斷實務反思",
-          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-          "weightedScore": 571
-        },
-        {
-          "content": "社群深入探討 AI 模型在格密碼學（Lattice Cryptography）研究中，是否自主重現了美國 NSA 自 2015 年即已掌握的攻擊路徑。內容分析了大模型在複雜數學推導與數論漏洞挖掘中的真實實力，對於密碼學工程師與安全研究人員評估 AI 輔助威脅建模的潛力與局限具有重要參考價值。",
+          "content": "技術社群深入剖析了 OpenAI 近期發布的矩陣乘法研究論文，探討 AI 如何突破傳統組合爆炸限制、發現更高效的矩陣相乘演算法。文章指出，這項研究不僅是解決單一數學難題，更展示了機器學習在探索基礎演算法最佳化上的新範式。對於底層系統工程師、高效能計算（HPC）與深度學習編譯器開發者而言，此進展暗示未來硬體張量核心運算與矩陣運算庫的效能將有機會迎來架構層面的根本性躍升。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "sourceTitle": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
           "sources": [
             "hn"
           ],
-          "title": "AI 是否重現了 NSA 掌握十年的密碼學攻擊？深度探討模型輔助密碼分析",
-          "url": "https://an.dywa.ng/ecc.html",
-          "weightedScore": 778
+          "title": "深入探討 OpenAI 矩陣乘法研究論文：演算法搜尋對電腦科學的深遠意義",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "weightedScore": 241
         },
         {
-          "content": "資安調查揭露美國多家銀行的線上表單將包含社會安全碼（SSN）在內的使用者機敏資料進行雜湊後，意外傳送給 X 與 Reddit 的行銷追蹤像素。這起事件凸顯了前端第三方腳本的供應鏈治理危機，提醒全端與資安工程師必須嚴格審查前端資料外洩風險，並對所有行銷追蹤工具實施嚴密欄位隔離。",
+          "content": "安全研究人員發布針對 Anthropic Claude 最新版本的實測報告，發現多種歷史已知的越獄（Jailbreak）攻擊模式依然能有效繞過其內建的安全防護機制。分析詳細展示了提示詞結構、多輪對話混淆以及角色扮演等手法對安全邊界的突破。此研究對正在將 Claude 串接至生產環境的 AI 應用開發者是一記警鐘，提醒團隊切勿僅依賴模型自身的防禦，必須在系統外圍建立獨立的輸入輸出過濾與權限審查管道。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Claude still falls for old jailbreak exploits",
+          "sources": [
+            "hn"
+          ],
+          "title": "實測顯示 Claude 仍受舊型越獄攻擊影響：LLM 對齊防禦的持久挑戰",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "weightedScore": 402
+        },
+        {
+          "content": "OpenSSH 專案宣布調整預設產生的金鑰類型，將 ssh-keygen 預設由先前的演算法調整為 ECDSA NIST P-384。這項重大變更反映了底層密碼學標準演進與對過渡至更高安全等級金鑰的考量。由於 OpenSSH 是伺服器維運與 DevOps 基礎設施中最核心的連線工具，此項預設值的改變將影響未來所有新金鑰的部署、自動化腳本配置以及與舊版客戶端或硬體安全金鑰的相容性，維運人員需密切注意金鑰策略更新。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+          "sourceTitle": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
           "sources": [
             "hn"
           ],
-          "title": "美國銀行表單外洩事件：敏感個資與 SSN 遭雜湊傳送至社群追蹤代碼",
-          "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-          "weightedScore": 666
+          "title": "OpenSSH 變更預設金鑰生成類型為 ECDSA NIST P-384",
+          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+          "weightedScore": 547
         },
         {
-          "content": "Google Chrome 安全團隊深入探討現代瀏覽器維護 HTTPS 連線安全的核心架構，涵蓋憑證驗證邏輯、根憑證庫管理以及傳輸層加密攻擊的防護策略。對於負責網站基礎設施、TLS 憑證輪替與網路通訊安全的工程師而言，該文提供了理解 Chrome 安全標準演進與除錯 HTTPS 連線問題的實務指引。",
+          "content": "宣告式 Linux 發行版 NixOS 正式發布 26.11 穩定版本。新版本全面更新了核心套件庫、升級了底層編譯工具鏈與核心系統服務，並帶來多項 NixOS 模組設定與穩定性改進。對於依賴 NixOS 建構不可變基礎架構、開發環境可重現性與持續交付流程的 DevOps 與系統工程師而言，新版本提供了更穩固的套件宣告生態，建議評估升級時程並檢視既有 configuration.nix 的相容性。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Keeping HTTPS Connections Safe in Chrome",
+          "sourceTitle": "NixOS 26.11",
           "sources": [
             "hn"
           ],
-          "title": "Chrome 官方詳解 HTTPS 連線安全機制與最新防護架構演進",
-          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-          "weightedScore": 507
+          "title": "NixOS 26.11 正式發布：系統套件與模組迎來全面升級",
+          "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+          "weightedScore": 492
+        },
+        {
+          "content": "Google Play Integrity API 加嚴裝置完整性檢查機制，導致許多運行開源或第三方 Android 作業系統（如 GrapheneOS 等自訂 ROM）的裝置無法通過驗證，進而造成依賴該 API 的第三方應用程式（特別是金融與安全類 App）無法正常運作。這項策略變更直接影響行動開發者的用戶群與資安防禦策略，開發者在採用 Play Integrity API 時需權衡合規安全與開源生態用戶的使用權益。",
+          "degraded": false,
+          "domain": "general",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Google Play Integrity locks out alternative operating systems",
+          "sources": [
+            "hn"
+          ],
+          "title": "Google Play Integrity 更新驗證機制，第三方開源作業系統面臨阻隔",
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+          "weightedScore": 808
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn",
-        "openai-blog"
-      ],
-      "title": "OpenAI models are coming to Google Cloud",
-      "url": "https://openai.com/index/openai-models-google-cloud"
-    },
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "gh-nodejs",
-      "sources": [
-        "gh-nodejs"
-      ],
-      "title": "2026-10-21, Version 24.22.1 'Krypton' (LTS), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v24.22.1"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "lobsters-devops",
-      "sources": [
-        "lobsters-devops"
-      ],
-      "title": "Railway Security Disclosure: Wednesday October 21st",
-      "url": "https://blog.railway.com/p/security-disclosure-wednesday-october-21st"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Introducing full transaction detection for Cloudflare WAF",
-      "url": "https://blog.cloudflare.com/full-transaction-waf"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "ollama-blog",
-      "sources": [
-        "ollama-blog"
-      ],
-      "title": "Reflection's Beam is freely available on Ollama for a limited time",
-      "url": "https://ollama.com/blog/reflection-beam"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "NVIDIA Kumo Relational Outperforms Supervised Machine Learning on Relational Data, No Training Required",
-      "url": "https://huggingface.co/blog/nvidia/kumo-relational"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "deepmind-blog",
-      "sources": [
-        "deepmind-blog"
-      ],
-      "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
-      "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "PHP2Shell: AI uncovers critical RCE in PHP",
-      "url": "https://wiz.io/blog/php2shell-php-rce"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "lobsters-ai",
-      "sources": [
-        "lobsters-ai"
-      ],
-      "title": "How to Run Turing-Complete Malware in PyTorch's Backward Pass",
-      "url": "https://elonlit.com/scrivings/how-to-run-turing-complete-malware-in-pytorchs-backward-pass"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
-      "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
-      "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Today's PHP security release, and how we're strengthening security",
-      "url": "https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-21T23:12:31.298Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Eight Bits of Trust: eMudhra's CA keys cracked in milliseconds",
-      "url": "https://scotthelme.co.uk/eight-bits-of-trust-emudhras-ca-keys-cracked-in-milliseconds"
-    },
     {
       "domain": "devops",
       "seenAt": "2026-10-22T23:15:58.961Z",
@@ -6524,6 +6407,157 @@
       ],
       "title": "Keeping HTTPS Connections Safe in Chrome",
       "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn",
+        "openai-blog"
+      ],
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+      "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "cloudflare-blog",
+      "sources": [
+        "cloudflare-blog"
+      ],
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-06T01:37:20.635Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
     }
   ]
 }
