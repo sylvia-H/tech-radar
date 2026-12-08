@@ -550,117 +550,13 @@
     }
   },
   "lastBoardPushAt": "2026-12-07T01:49:47.854Z",
-  "lastNewsPushAt": "2026-12-07T01:49:47.854Z",
+  "lastNewsPushAt": "2026-12-08T06:43:33.000Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-12-07T01:49:47.854Z",
       "summary": "本次技術雷達榜單由 stablyai/orca 奪得綜合榜 #1，共 7 個新進項目中包含 AI 5 個與前後端 2 個，另有 3 個項目下降。"
     },
     "feed": [
-      {
-        "content": "GitHub 官方宣布自 2027 年 1 月 5 日起，所有新註冊的 GitHub Apps 與 OAuth apps 將強制僅支援具過期時間的使用者存取權杖（expiring user tokens），在此之前發行的權杖不受影響。這項政策大幅收緊長期憑證的暴露風險，開發者若依賴永久權杖授權服務，需提前更新認證流程與權杖自動刷新機制。",
-        "id": "news:https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "GitHub 宣布新註冊 GitHub Apps 與 OAuth Apps 將強制要求過期權杖",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
-      },
-      {
-        "content": "CRI-O 官方宣布終止支援容器級別的還原（container-level restore）功能。CRI-O 作為 Kubernetes 節點的核心容器執行環境，原先透過該功能支援自檢查點恢復容器執行。終止支援代表依賴 checkpoint/restore 進行快速預熱、容器遷移或偵錯的架構師與 DevOps 工程師需評估替代方案，避免升級後排程與復原機制失效。",
-        "id": "news:https://cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "Kubernetes 容器執行環境 CRI-O 正式終止支援容器級還原功能",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/"
-      },
-      {
-        "content": "Cloudflare 宣布全平台將於 2027 年全面支援並過渡至後量子密碼學（PQC）。面對量子運算未來對現行非對稱加密技術的潛在威脅，該路線圖標誌著主流邊緣網路與 CDN 基礎設施將全面升級抗量子演算法。依賴 Cloudflare 代理的開發者與架構師需關注未來連線協議標準、TLS 握手延遲及客戶端相容性變更。",
-        "id": "news:https://blog.cloudflare.com/project-quantum-leap",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "Cloudflare 宣布將於 2027 年全面轉向後量子密碼學加密",
-        "type": "news",
-        "url": "https://blog.cloudflare.com/project-quantum-leap/"
-      },
-      {
-        "content": "Tailscale 於 v1.106 版本正式加入後量子金鑰交換（post-quantum key exchange）支援。這項更新強化了基於 WireGuard 的虛擬網格網路，有效防範攻擊者採取「先攔截、後解密」以待未來量子電腦破解的威脅。開發者與維運人員升級客戶端後即可自動獲得後量子等級的安全通訊通道，無需手動調整網路拓撲。",
-        "id": "news:https://tailscale.com/blog/pqc-key-exchange",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "Tailscale v1.106 正式發布，全面導入後量子金鑰交換支援",
-        "type": "news",
-        "url": "https://tailscale.com/blog/pqc-key-exchange"
-      },
-      {
-        "content": "阿里正式推出新一代 Qwen 4 模型，專門強化在端側裝置（on-device）上的推論效能與邊緣智慧能力。該模型具備出色的輕量化推理速度與指令遵循能力，讓需要在本機或邊緣硬體環境運行 AI 代理、且對資料隱私與低延遲有嚴格要求的開發者擁有更高效的開源模型選擇。",
-        "id": "news:https://huggingface.co/blog/qwen4",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "阿里開源 Qwen 4 系列模型：主打端側裝置的高效邊緣智慧",
-        "type": "news",
-        "url": "https://huggingface.co/blog/qwen4"
-      },
-      {
-        "content": "MiniMax 發布開源權重的原生多模態混合專家架構（MoE）模型 MiniMax-M4。該模型整合多模態感知與文本推理能力，採用 MoE 架構兼顧參數規模與推論資源消耗，提供社群完整的模型權重下載，為需要私有化部署多模態理解服務的團隊提供強大的基礎模型替代方案。",
-        "id": "news:https://github.com/MiniMax-AI/MiniMax-M4",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "MiniMax 正式發布 MiniMax-M4：開源權重的原生多模態 MoE 模型",
-        "type": "news",
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4"
-      },
-      {
-        "content": "艾倫人工智慧研究所（Ai2）發布 Molmo 3 開源視覺語言模型，首次將 3D 空間理解與物體定位能力深度整合至開源 VLM 中。不同於以往僅侷限於 2D 像素層級的分析，Molmo 3 能感知實體環境的空間維度，對實體 AI、具身智慧、機器人感測與 3D 場景開發者帶來重大的開源技術躍進。",
-        "id": "news:https://huggingface.co/blog/allenai/molmo3",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "Ai2 發布 Molmo 3：為開源視覺語言模型引入 3D 理解與定位能力",
-        "type": "news",
-        "url": "https://huggingface.co/blog/allenai/molmo3"
-      },
-      {
-        "content": "歐洲平價雲端服務商 Hetzner 宣布推出官方託管的 Hetzner Inference API，正式進軍大語言模型託管市場。開發者能以極具性價比的計費方式調用熱門開源 AI 模型，對後端架構師而言，提供了一個能顯著壓低推論成本且符合歐洲資料合規標準的新雲端供應商選擇。",
-        "id": "news:https://hetzner.com/ai/inference-api",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "平價雲端巨頭 Hetzner 推出託管 AI 推理 API 服務",
-        "type": "news",
-        "url": "https://www.hetzner.com/ai/inference-api/"
-      },
-      {
-        "content": "Google 宣布 Genie 4 世界模型正式可用。Genie 4 能根據輸入指令生成並模擬高度動態的互動式環境，代表基礎世界模型從靜態影像合成邁向即時物理與互動邏輯的生成。此技術為遊戲引擎、虛擬環境模擬及自動化代理人的訓練環境構建開啟了全新可能性。",
-        "id": "news:https://deepmind.google/blog/genie-4-is-now-available",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "Google 正式推出生成式世界模型 Genie 4",
-        "type": "news",
-        "url": "https://deepmind.google/blog/genie-4-is-now-available/"
-      },
-      {
-        "content": "WireGuard 作者 Jason Donenfeld 發布長文，深入探討後量子密碼學演算法在輕量級 VPN 協定中的實作挑戰、WireGuard v2 的架構設計藍圖，以及利用 AI 輔助進行密碼學分析的最新進展。文章對底層網路協定設計、抗量子金鑰協商開銷與核心架構演進提供了深入的第一手工程洞察。",
-        "id": "news:https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "WireGuard 創辦人剖析後量子密碼整合、WireGuard v2 規劃與 AI 輔助分析",
-        "type": "news",
-        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
-      },
-      {
-        "content": "有開發者詳述其 GCP 帳號因原本標榜 20 分鐘觸發的費用警報延遲了 10 小時發送，導致 AI 服務短時間內產生高達 7.6 萬美元費用並遭催收的事故。該文剖析了雲端平台非同步監控系統的盲點，並提醒開發者在呼叫高單價 AI API 時，切勿完全依賴供應商的事後警報，必須在應用端建立即時中斷機制與硬性配額。",
-        "id": "news:https://reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "GCP 費用警報延遲 10 小時導致 7.6 萬美元帳單：雲端監控與預算中斷實務反思",
-        "type": "news",
-        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
-      },
-      {
-        "content": "社群深入探討 AI 模型在格密碼學（Lattice Cryptography）研究中，是否自主重現了美國 NSA 自 2015 年即已掌握的攻擊路徑。內容分析了大模型在複雜數學推導與數論漏洞挖掘中的真實實力，對於密碼學工程師與安全研究人員評估 AI 輔助威脅建模的潛力與局限具有重要參考價值。",
-        "id": "news:https://an.dywa.ng/ecc.html",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "AI 是否重現了 NSA 掌握十年的密碼學攻擊？深度探討模型輔助密碼分析",
-        "type": "news",
-        "url": "https://an.dywa.ng/ecc.html"
-      },
-      {
-        "content": "資安調查揭露美國多家銀行的線上表單將包含社會安全碼（SSN）在內的使用者機敏資料進行雜湊後，意外傳送給 X 與 Reddit 的行銷追蹤像素。這起事件凸顯了前端第三方腳本的供應鏈治理危機，提醒全端與資安工程師必須嚴格審查前端資料外洩風險，並對所有行銷追蹤工具實施嚴密欄位隔離。",
-        "id": "news:https://melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit",
-        "publishedAt": "2026-12-05T02:23:21.321Z",
-        "title": "美國銀行表單外洩事件：敏感個資與 SSN 遭雜湊傳送至社群追蹤代碼",
-        "type": "news",
-        "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
-      },
       {
         "content": "Google Chrome 安全團隊深入探討現代瀏覽器維護 HTTPS 連線安全的核心架構，涵蓋憑證驗證邏輯、根憑證庫管理以及傳輸層加密攻擊的防護策略。對於負責網站基礎設施、TLS 憑證輪替與網路通訊安全的工程師而言，該文提供了理解 Chrome 安全標準演進與除錯 HTTPS 連線問題的實務指引。",
         "id": "news:https://blog.google/security/keeping-https-connections-safe-in-chrome",
@@ -949,362 +845,301 @@
         "title": "OpenBridge：現代工業使用者介面新標準",
         "type": "news",
         "url": "https://www.openbridge.no"
+      },
+      {
+        "content": "GitHub 發表 Copilot Fusion 架構，能夠在編程代理任務的每個輪次中，動態選擇最適當的模型、工作流程與推理算力（reasoning effort）。根據 GitHub 公布的資訊，Copilot Fusion 在 Artificial Analysis Coding Agent Index 評測中名列首位，且成本僅需三分之一。對開發者而言，這展示了透過動態模型路由與推理控制，在不犧牲程式碼生成品質的前提下大幅降低 Agent 運作成本的架構方向。",
+        "id": "news:https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "GitHub 發布 Copilot Fusion：動態挑選模型與推理工作流，成本降至三分之一",
+        "type": "news",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      },
+      {
+        "content": "GitHub 宣布 Copilot 伺服器端對端（server-to-server）驗證正式全面開放（GA）。該功能於十月公開預覽，允許利用 Copilot SDK 開發的背景服務與代理程式使用短期憑證進行驗證。這項變更使開發者能夠將 Copilot 安全地整合進無人值的後端管線與自動化系統中，不必依賴長期個人金鑰，大幅提升了建構自主代理服務時的身分安全與維運便利性。",
+        "id": "news:https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "GitHub Copilot 正式開放伺服器端對端驗證 GA，支援 SDK 建構之代理服務",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
+      },
+      {
+        "content": "GitHub 宣布 Copilot 程式碼審查（Copilot code review）推出新功能，可在 Pull Request 引入新依賴項目時，主動標記出具風險的相依性漏洞以及開源授權合規問題，讓開發者在合併之前及早修復。目前依賴漏洞掃描與授權合規掃描兩項功能皆處於公開預覽階段。這讓開發者能在 PR 審查階段即時掌握依賴套件的安全與授權狀況，降低有問題的開源元件進入正式分支的風險。",
+        "id": "news:https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "GitHub Copilot 程式碼審查新增依賴漏洞與授權合規掃描公測",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+      },
+      {
+        "content": "Cognition 宣布推出託管滲透測試服務 Devin Red Teaming，透過自主編程代理（autonomous coding agents）集群執行軟體滲透與紅隊攻擊演練。這項發布象徵 Devin 從單純的軟體開發代理跨足至資安攻防領域。對開發與維運團隊而言，這意味著未來的自動化安全審查與漏洞挖掘將可藉由多個 AI 代理協同模擬真實駭客行為，改變傳統人工滲透測試的週期與流程。",
+        "id": "news:https://thenewstack.io/cognition-devin-red-teaming",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "Cognition 推出 Devin Red Teaming：利用自主代理集群執行軟體滲透測試",
+        "type": "news",
+        "url": "https://thenewstack.io/cognition-devin-red-teaming/"
+      },
+      {
+        "content": "消息指出美國國家安全局（NSA）正在權衡是否對利用人工智慧進行的密碼學（cryptography）研發工作施加限制。隨著 AI 具備更強大的演算法推演與模式分析能力，監管單位開始關注其對現行加密標準與資訊安全防護帶來的潛在威脅。這項動向顯示針對特定領域 AI 應用的法規審查可能逐步收緊，密碼學研究者與資安軟體開發者需持續留意未來的政策法規變化。",
+        "id": "news:https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "美國國家安全局評估對 AI 輔助密碼學研究實施管制",
+        "type": "news",
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+      },
+      {
+        "content": "開發者社群熱烈討論本地端模型（Local models）現已達到足以應付日常需求的成熟度。隨著小參數量開源模型的能力提升與本機推論工具的普及，許多日常開發、程式輔助與文字處理任務已可完全在本地硬體流暢執行。這項趨勢讓開發者能在兼顧資料隱私、降低對外部 API 依賴與節省雲端呼叫成本的同時，建立更具主控權的本地端 AI 工作流程。",
+        "id": "news:https://potluria.com/blog/local-models-are-good-enough-now",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "本地端開源 AI 模型實用性達成熟拐點，引發社群熱議日常開發足以取代 API",
+        "type": "news",
+        "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+      },
+      {
+        "content": "技術分析探討了如何為專案維護者選擇供應商中立（vendor-neutral）的 AI coding harness。隨著 AI 編程代理迅速進入維護者工具鏈，核心課題已從是否使用代理轉變為該採用哪種 harness 來串接代理與既有工具鏈。選擇中立且解耦的 harness 能避免專案架構被單一 AI 平台綁定，讓開發團隊在更換底層模型或整合不同自動化工具時，保有架構的自主性與靈活性。",
+        "id": "news:https://cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "如何選擇中立的 AI 編程框架 Harness：解構 Agent 與工具鏈的整合架構",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/"
+      },
+      {
+        "content": "研究者發表名為 ALEXNOT 的極簡純符號 AI 實驗系統，在完全不使用神經網路的情況下挑戰流動推理評測基準 ARC-AGI。ALEXNOT 是一個離散程式歸納器（discrete program inductor），其設計受到全域工作空間理論與認知科學三大原則啟發：理解即壓縮、問題解決即搜尋、直覺即模式匹配。該專案為探索目前深度學習缺失的推理能力提供了不同架構範式，對研究神經符號系統與程式合成的開發者具參考價值。",
+        "id": "news:https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "純符號 AI 實驗 ALEXNOT：不使用神經網路，探索 ARC-AGI 流動推理",
+        "type": "news",
+        "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf"
+      },
+      {
+        "content": "技術社群深入分析了 Intel Xe3 與 Apple M2 在處理 bfloat16 數值運算時的架構差距與效能特徵。bfloat16 是現代深度學習推論與訓練的主流數值格式，處理器在向量計算單元、快取配置與記憶體頻寬的設計直接影響推論效能。這項分析為在不同終端晶片架構上最佳化 AI 模型部署、評估邊緣裝置推論吞吐量的開發者提供了具體參考依據。",
+        "id": "news:https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "Intel Xe3 與 Apple M2 在 bfloat16 算力表現上的架構差距分析",
+        "type": "news",
+        "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/"
+      },
+      {
+        "content": "新發布的研究提出 VisionPsy2 視覺語言模型，致力於突破 1B（10 億）參數量以下在裝置端（on-device）執行的極限。在邊緣裝置上部署具備視覺理解與多模態推理能力的模型常面臨記憶體與算力瓶頸，VisionPsy2 展示了極低參數量模型在邊緣端運作的可行性。這對於希望在資源受限環境或行動裝置上實現低延遲、離線多模態應用的開發者而言提供了重要技術參考。",
+        "id": "news:https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "輕量級視覺語言模型 VisionPsy2 發表：將裝置端 VLM 參數量推至 1B 以下",
+        "type": "news",
+        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+      },
+      {
+        "content": "安全研究發現，自 4.11 版本以來的 Linux 核心存在一項通訊協定處理缺陷，使得非特權（unprivileged）本機使用者能夠挾持系統上的 TCP 連接埠。此漏洞對多租戶伺服器環境、共享主機以及缺乏嚴格網路命名空間隔離的容器平台帶來嚴重威脅，可能使惡意使用者攔截或干擾敏感網路流量。系統管理員與後端基礎設施工程師應關注後續安全修補釋出，並檢視本機權限與網路隔離配置。",
+        "id": "news:https://openwall.com/lists/oss-security/2026/12/07/3",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "Linux 核心 4.11 起存在安全性漏洞：非特權本機使用者可挾持 TCP 連接埠",
+        "type": "news",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+      },
+      {
+        "content": "資安社群揭露 TeamViewer 用戶端中存在嚴重的漏洞利用鏈（Critical Vulnerability Chain），攻擊者可串聯多個弱點以破壞遠端連線安全或獲取未授權存取權限。由於 TeamViewer 被廣泛應用於 IT 支援、跨環境維運與遠端開發，此類高危險漏洞可能成為滲透內部網路的突破口。仰賴遠端桌面工具的開發團隊與系統維運人員應密切留意官方安全通報，並及時套用安全性更新。",
+        "id": "news:https://teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "TeamViewer 用戶端曝出重大漏洞利用鏈，恐威脅遠端存取與主機安全",
+        "type": "news",
+        "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+      },
+      {
+        "content": "形式化證明輔助語言 Lean 社群出現一項重大突破，有匿名研究者發表了代數幾何領域著名難題「奇異點解析（resolution of singularities）」的完整機器證明。形式化驗證在編譯器驗證、關鍵系統安全與智慧合約邏輯檢查中日益受到重視，而將高度抽象且繁複的現代數學難題成功以 Lean 語言完全形式化，驗證了現代證明輔助工具在建構複雜邏輯系統上的可行性與可擴展性。",
+        "id": "news:https://math.ias.edu/~bhatt/resolutions/index.html",
+        "publishedAt": "2026-12-08T06:43:33.000Z",
+        "title": "Lean 4 形式化驗證獲重大進展：匿名作者發表代數幾何「奇異點解析」機器證明",
+        "type": "news",
+        "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-07T01:49:47.854Z",
+      "generatedAt": "2026-12-08T06:43:33.000Z",
       "items": [
         {
-          "content": "OpenSSH 現已正式加入對後量子密碼學複合演算法 ML-DSA 87 與 ECDSA p384 的支援。這項更新讓開發者與系統管理員能夠在連線驗證中提早導入抗量子密碼學，提升遠端連線與基礎設施安全性。",
+          "content": "GitHub 發表 Copilot Fusion 架構，能夠在編程代理任務的每個輪次中，動態選擇最適當的模型、工作流程與推理算力（reasoning effort）。根據 GitHub 公布的資訊，Copilot Fusion 在 Artificial Analysis Coding Agent Index 評測中名列首位，且成本僅需三分之一。對開發者而言，這展示了透過動態模型路由與推理控制，在不犧牲程式碼生成品質的前提下大幅降低 Agent 運作成本的架構方向。",
           "degraded": false,
-          "domain": "devops",
+          "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "sourceId": "github-blog-ai-ml",
+          "sourceTitle": "Copilot Fusion: #1 among coding agents, at one-third the cost",
           "sources": [
-            "hn"
+            "github-blog-ai-ml"
           ],
-          "title": "OpenSSH 增加支援複合式 ML-DSA 87 與 ECDSA p384",
-          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-          "weightedScore": 408
-        },
-        {
-          "content": "NixOS 的遠端部署工具 Colmena 釋出 0.6.0 版本。此版本帶來多項功能改進與穩定性提升，對於使用 NixOS 進行大規模分散式系統管理與宣告式部署的開發者與維運團隊提供更流暢的體驗。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "lobsters-devops",
-          "sourceTitle": "NixOS deployment tool Colmena 0.6.0 released",
-          "sources": [
-            "lobsters-devops"
-          ],
-          "title": "NixOS 部署工具 Colmena 0.6.0 正式發布",
-          "url": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
+          "title": "GitHub 發布 Copilot Fusion：動態挑選模型與推理工作流，成本降至三分之一",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
           "weightedScore": 100
         },
         {
-          "content": "GitHub 程式碼掃描引擎 CodeQL 發布 2.27.5 及 2.27.6 版本。此次更新顯著提升了弱點偵測的精確度，並更新了內嵌的 JDK 版本，幫助開發者在自動化程式碼審查中更準確找出安全漏洞。",
+          "content": "GitHub 宣布 Copilot 伺服器端對端（server-to-server）驗證正式全面開放（GA）。該功能於十月公開預覽，允許利用 Copilot SDK 開發的背景服務與代理程式使用短期憑證進行驗證。這項變更使開發者能夠將 Copilot 安全地整合進無人值的後端管線與自動化系統中，不必依賴長期個人金鑰，大幅提升了建構自主代理服務時的身分安全與維運便利性。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "sourceTitle": "GitHub Copilot server-to-server authentication is now generally available",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "CodeQL 2.27.5 與 2.27.6 版本發布",
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+          "title": "GitHub Copilot 正式開放伺服器端對端驗證 GA，支援 SDK 建構之代理服務",
+          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
           "weightedScore": 100
         },
         {
-          "content": "GitHub 程式碼品質功能現已推出各儲存庫的「程式碼涵蓋率檢視」公開預覽。開發者現在可直接在介面中檢視測試所覆蓋的原始碼行數比例，有助於評估測試完整性並維持專案品質。",
+          "content": "GitHub 宣布 Copilot 程式碼審查（Copilot code review）推出新功能，可在 Pull Request 引入新依賴項目時，主動標記出具風險的相依性漏洞以及開源授權合規問題，讓開發者在合併之前及早修復。目前依賴漏洞掃描與授權合規掃描兩項功能皆處於公開預覽階段。這讓開發者能在 PR 審查階段即時掌握依賴套件的安全與授權狀況，降低有問題的開源元件進入正式分支的風險。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Repository code coverage view is now in public preview",
+          "sourceTitle": "Copilot code review: Dependency vulnerability and license compliance scans",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "GitHub 程式碼涵蓋率檢視功能公開預覽",
-          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+          "title": "GitHub Copilot 程式碼審查新增依賴漏洞與授權合規掃描公測",
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
           "weightedScore": 100
         },
         {
-          "content": "GitHub 針對組織與企業帳戶推出計費聯絡電子郵件驗證功能，作為額外的安全防護網。此功能有助於確認計費信箱的存取權限，並讓管理者獲得更清晰的管理能見度。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Billing contact email verification is now available",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub 帳號計費聯絡電子郵件驗證功能上線",
-          "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
-          "weightedScore": 100
-        },
-        {
-          "content": "MAI Transcribe 2.5 正式發表，標誌著語音辨識技術的新突破。此版本提供更高精度的語音轉文字能力，為開發者在建構語音應用與多媒體處理時提供更強大的底層技術支援。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "sources": [
-            "hn"
-          ],
-          "title": "MAI Transcribe 2.5 語音辨識新模型發布",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-          "weightedScore": 409
-        },
-        {
-          "content": "相關機構與技術社群發表了關於過渡至後量子密碼學的聯合聲明。此外部政策與標準的推動，直接影響所有依賴現代加密技術的軟體系統與開發規範，促使業界加速因應密碼學典範轉移的合規義務。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 2,
-          "sourceId": "hn",
-          "sourceTitle": "Joint statement on transition to post-quantum cryptography",
-          "sources": [
-            "hn",
-            "openai-blog"
-          ],
-          "title": "關於過渡至後量子密碼學的聯合聲明",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-          "weightedScore": 576
-        },
-        {
-          "content": "探討如何讓開源 AI 模型成為數學研究人員可靠的助手。內容聚焦於模型在嚴謹推論與驗證上的技術挑戰與突破，對於關注 AI 在科學計算與形式化數學應用的開發者具備高度技術參考價值。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Making open-source models reliable research assistants for mathematicians",
-          "sources": [
-            "hn"
-          ],
-          "title": "打造數學家信賴的開源模型研究助手",
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-          "weightedScore": 779
-        },
-        {
-          "content": "深入剖析在開發 LLM 應用程式時常見的使用者介面設計缺陷及其成因。文章提供具體的工程實務建議，協助開發者避免不良的互動模式，打造更直覺且符合使用者預期的 AI 產品介面。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "LLM UI smells and how to avoid them",
-          "sources": [
-            "hn"
-          ],
-          "title": "大型語言模型應用的 UI 壞味道與避坑指南",
-          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-          "weightedScore": 733
-        },
-        {
-          "content": "借鏡理查·薩頓的苦澀教訓，探討 AI 代理在記憶架構設計上的根本挑戰。文章分析了為何依賴複雜手動設計的記憶系統往往不敵簡單且可擴展的通用機制，對 AI 架構師具有深遠啟發。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "The bitter lesson for agent memory",
-          "sources": [
-            "hn"
-          ],
-          "title": "AI 代理記憶機制的苦澀教訓",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-          "weightedScore": 567
-        },
-        {
-          "content": "探討如何在消費級硬體上部署與運行規模龐大的未修改模型。這項技術評測展示了模型量化與高效率推論的最新實作極限，為硬體資源有限的開發團隊提供極具價值的實測參考。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "sources": [
-            "hn"
-          ],
-          "title": "在單張 RTX 4090 上運行未修改的 748B 模型",
-          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-          "weightedScore": 408
-        },
-        {
-          "content": "探討資料平台遷移時如何降低失敗復原的隱藏成本與風險。文章提出了一種將復原過程簡化為純粹設定變更而非緊急應變演練的架構設計模式，對分散式系統與後端架構師極具實用性。",
+          "content": "Cognition 宣布推出託管滲透測試服務 Devin Red Teaming，透過自主編程代理（autonomous coding agents）集群執行軟體滲透與紅隊攻擊演練。這項發布象徵 Devin 從單純的軟體開發代理跨足至資安攻防領域。對開發與維運團隊而言，這意味著未來的自動化安全審查與漏洞挖掘將可藉由多個 AI 代理協同模擬真實駭客行為，改變傳統人工滲透測試的週期與流程。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "thenewstack",
-          "sourceTitle": "The migration pattern that turns rollback into a config change, not a fire drill",
+          "sourceTitle": "Devin is no longer just a coding agent — now it hacks software, too",
           "sources": [
             "thenewstack"
           ],
-          "title": "將資料平台遷移復原轉化為設定變更的架構模式",
-          "url": "https://thenewstack.io/compute-pointer-migration-rollback/",
+          "title": "Cognition 推出 Devin Red Teaming：利用自主代理集群執行軟體滲透測試",
+          "url": "https://thenewstack.io/cognition-devin-red-teaming/",
           "weightedScore": 50
         },
         {
-          "content": "探討數學界重大突破——四維平滑龐加萊猜想被推翻的相關研究與 AI 在其中的角色。這項頂尖學術成果對數學與高階演算法領域帶來深遠影響，展現了複雜邏輯證明的最新進展。",
+          "content": "消息指出美國國家安全局（NSA）正在權衡是否對利用人工智慧進行的密碼學（cryptography）研發工作施加限制。隨著 AI 具備更強大的演算法推演與模式分析能力，監管單位開始關注其對現行加密標準與資訊安全防護帶來的潛在威脅。這項動向顯示針對特定領域 AI 應用的法規審查可能逐步收緊，密碼學研究者與資安軟體開發者需持續留意未來的政策法規變化。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "sourceTitle": "NSA weighing restrictions on AI-powered cryptography work",
           "sources": [
             "hn"
           ],
-          "title": "四維平滑龐加萊猜想被推翻的相關研究",
-          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-          "weightedScore": 259
+          "title": "美國國家安全局評估對 AI 輔助密碼學研究實施管制",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "weightedScore": 475
         },
         {
-          "content": "OpenBridge 作為工業級使用者介面的現代標準規範，旨在統一工業控制系統的操作介面。對於從事軟體工程與系統整合的開發者而言，此標準有助於推動跨設備的介面一致性與互通性。",
+          "content": "開發者社群熱烈討論本地端模型（Local models）現已達到足以應付日常需求的成熟度。隨著小參數量開源模型的能力提升與本機推論工具的普及，許多日常開發、程式輔助與文字處理任務已可完全在本地硬體流暢執行。這項趨勢讓開發者能在兼顧資料隱私、降低對外部 API 依賴與節省雲端呼叫成本的同時，建立更具主控權的本地端 AI 工作流程。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Local models are good enough now",
+          "sources": [
+            "hn"
+          ],
+          "title": "本地端開源 AI 模型實用性達成熟拐點，引發社群熱議日常開發足以取代 API",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "weightedScore": 630
+        },
+        {
+          "content": "技術分析探討了如何為專案維護者選擇供應商中立（vendor-neutral）的 AI coding harness。隨著 AI 編程代理迅速進入維護者工具鏈，核心課題已從是否使用代理轉變為該採用哪種 harness 來串接代理與既有工具鏈。選擇中立且解耦的 harness 能避免專案架構被單一 AI 平台綁定，讓開發團隊在更換底層模型或整合不同自動化工具時，保有架構的自主性與靈活性。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "cncf-blog",
+          "sourceTitle": "Choosing a vendor-neutral AI coding harness",
+          "sources": [
+            "cncf-blog"
+          ],
+          "title": "如何選擇中立的 AI 編程框架 Harness：解構 Agent 與工具鏈的整合架構",
+          "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
+          "weightedScore": 100
+        },
+        {
+          "content": "研究者發表名為 ALEXNOT 的極簡純符號 AI 實驗系統，在完全不使用神經網路的情況下挑戰流動推理評測基準 ARC-AGI。ALEXNOT 是一個離散程式歸納器（discrete program inductor），其設計受到全域工作空間理論與認知科學三大原則啟發：理解即壓縮、問題解決即搜尋、直覺即模式匹配。該專案為探索目前深度學習缺失的推理能力提供了不同架構範式，對研究神經符號系統與程式合成的開發者具參考價值。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "lobsters-ai",
+          "sourceTitle": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+          "sources": [
+            "lobsters-ai"
+          ],
+          "title": "純符號 AI 實驗 ALEXNOT：不使用神經網路，探索 ARC-AGI 流動推理",
+          "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+          "weightedScore": 100
+        },
+        {
+          "content": "技術社群深入分析了 Intel Xe3 與 Apple M2 在處理 bfloat16 數值運算時的架構差距與效能特徵。bfloat16 是現代深度學習推論與訓練的主流數值格式，處理器在向量計算單元、快取配置與記憶體頻寬的設計直接影響推論效能。這項分析為在不同終端晶片架構上最佳化 AI 模型部署、評估邊緣裝置推論吞吐量的開發者提供了具體參考依據。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "lobsters-ai",
+          "sourceTitle": "Intel Xe3 vs Apple M2 bfloat16 gap",
+          "sources": [
+            "lobsters-ai"
+          ],
+          "title": "Intel Xe3 與 Apple M2 在 bfloat16 算力表現上的架構差距分析",
+          "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+          "weightedScore": 100
+        },
+        {
+          "content": "新發布的研究提出 VisionPsy2 視覺語言模型，致力於突破 1B（10 億）參數量以下在裝置端（on-device）執行的極限。在邊緣裝置上部署具備視覺理解與多模態推理能力的模型常面臨記憶體與算力瓶頸，VisionPsy2 展示了極低參數量模型在邊緣端運作的可行性。這對於希望在資源受限環境或行動裝置上實現低延遲、離線多模態應用的開發者而言提供了重要技術參考。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "huggingface-blog",
+          "sourceTitle": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "sources": [
+            "huggingface-blog"
+          ],
+          "title": "輕量級視覺語言模型 VisionPsy2 發表：將裝置端 VLM 參數量推至 1B 以下",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "weightedScore": 100
+        },
+        {
+          "content": "安全研究發現，自 4.11 版本以來的 Linux 核心存在一項通訊協定處理缺陷，使得非特權（unprivileged）本機使用者能夠挾持系統上的 TCP 連接埠。此漏洞對多租戶伺服器環境、共享主機以及缺乏嚴格網路命名空間隔離的容器平台帶來嚴重威脅，可能使惡意使用者攔截或干擾敏感網路流量。系統管理員與後端基礎設施工程師應關注後續安全修補釋出，並檢視本機權限與網路隔離配置。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "OpenBridge, a modern standard for industrial UIs",
+          "sourceTitle": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
           "sources": [
             "hn"
           ],
-          "title": "OpenBridge：現代工業使用者介面新標準",
-          "url": "https://www.openbridge.no",
-          "weightedScore": 507
+          "title": "Linux 核心 4.11 起存在安全性漏洞：非特權本機使用者可挾持 TCP 連接埠",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "weightedScore": 541
+        },
+        {
+          "content": "資安社群揭露 TeamViewer 用戶端中存在嚴重的漏洞利用鏈（Critical Vulnerability Chain），攻擊者可串聯多個弱點以破壞遠端連線安全或獲取未授權存取權限。由於 TeamViewer 被廣泛應用於 IT 支援、跨環境維運與遠端開發，此類高危險漏洞可能成為滲透內部網路的突破口。仰賴遠端桌面工具的開發團隊與系統維運人員應密切留意官方安全通報，並及時套用安全性更新。",
+          "degraded": false,
+          "domain": "general",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Critical Vulnerability Chain in TeamViewer Clients",
+          "sources": [
+            "hn"
+          ],
+          "title": "TeamViewer 用戶端曝出重大漏洞利用鏈，恐威脅遠端存取與主機安全",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "weightedScore": 544
+        },
+        {
+          "content": "形式化證明輔助語言 Lean 社群出現一項重大突破，有匿名研究者發表了代數幾何領域著名難題「奇異點解析（resolution of singularities）」的完整機器證明。形式化驗證在編譯器驗證、關鍵系統安全與智慧合約邏輯檢查中日益受到重視，而將高度抽象且繁複的現代數學難題成功以 Lean 語言完全形式化，驗證了現代證明輔助工具在建構複雜邏輯系統上的可行性與可擴展性。",
+          "degraded": false,
+          "domain": "general",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Anonymous Lean proof of resolution of singularities",
+          "sources": [
+            "hn"
+          ],
+          "title": "Lean 4 形式化驗證獲重大進展：匿名作者發表代數幾何「奇異點解析」機器證明",
+          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+          "weightedScore": 492
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Kimi K3.1 Pro and K3.1 Pro Highspeed",
-      "url": "https://kimi.ai/blog/kimi-k3-1-pro"
-    },
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "gh-nodejs",
-      "sources": [
-        "gh-nodejs"
-      ],
-      "title": "2026-10-21, Version 26.12.1 (Current), @aduh95 prepared by @RafaelGSS",
-      "url": "https://github.com/nodejs/node/releases/tag/v26.12.1"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Bringing post-quantum cryptography to geographically fenced key management",
-      "url": "https://blog.cloudflare.com/post-quantum-geo-key-manager"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "GitHub Copilot in Visual Studio — September update",
-      "url": "https://github.blog/changelog/2026-10-22-github-copilot-in-visual-studio-september-update-2"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "deepmind-blog",
-      "sources": [
-        "deepmind-blog"
-      ],
-      "title": "Developing Gemini 4 Argon responsibly and safely",
-      "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "openai-blog",
-      "sources": [
-        "openai-blog"
-      ],
-      "title": "Securing our frontier model training environment",
-      "url": "https://openai.com/index/securing-our-frontier-model-training-environment"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Quad9 to exit France",
-      "url": "https://quad9.net/news/blog/au-revoir-france"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Swedish government offices to ban ChatGPT and Claude",
-      "url": "https://sverigesradio.se/artikel/chat-gpt-och-claude-forbjuder-regeringskansliet"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "openai-blog",
-      "sources": [
-        "openai-blog"
-      ],
-      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Origin Range Requests: Serving large files without range-request tuning",
-      "url": "https://blog.cloudflare.com/origin-range-requests"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "cncf-blog",
-      "sources": [
-        "cncf-blog"
-      ],
-      "title": "Multi-tenant GPU Kubernetes on simulated hardware with Kamaji and HAMi",
-      "url": "https://cncf.io/blog/2026/10/23/multi-tenant-gpu-kubernetes-on-simulated-hardware-with-kamaji-and-hami"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "LLMs are making formal software verification feasible at a much larger scale",
-      "url": "https://anthropic.com/research/formal-verification"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Using LLM for confidence scoring is a bad idea",
-      "url": "https://rumple.github.io/blog/2026/10/20/asking-llm-for-confidence.html"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "lobsters-ai",
-      "sources": [
-        "lobsters-ai"
-      ],
-      "title": "Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation",
-      "url": "https://arxiv.org/abs/2610.14162"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-23T23:04:02.112Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Vercel moved to kill static credentials. Then developers spotted its own deployment token.",
-      "url": "https://thenewstack.io/vercel-oidc-static-credentials"
-    },
     {
       "domain": "frontend-backend",
       "seenAt": "2026-10-24T22:24:48.812Z",
@@ -6549,6 +6384,136 @@
       ],
       "title": "OpenBridge, a modern standard for industrial UIs",
       "url": "https://openbridge.no/"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "github-blog-ai-ml",
+      "sources": [
+        "github-blog-ai-ml"
+      ],
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "Devin is no longer just a coding agent — now it hacks software, too",
+      "url": "https://thenewstack.io/cognition-devin-red-teaming"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Local models are good enough now",
+      "url": "https://potluria.com/blog/local-models-are-good-enough-now"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "Choosing a vendor-neutral AI coding harness",
+      "url": "https://cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "lobsters-ai",
+      "sources": [
+        "lobsters-ai"
+      ],
+      "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "lobsters-ai",
+      "sources": [
+        "lobsters-ai"
+      ],
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://openwall.com/lists/oss-security/2026/12/07/3"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-08T06:43:33.000Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://math.ias.edu/~bhatt/resolutions/index.html"
     }
   ]
 }
