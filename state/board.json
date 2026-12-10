@@ -550,94 +550,13 @@
     }
   },
   "lastBoardPushAt": "2026-12-07T01:49:47.854Z",
-  "lastNewsPushAt": "2026-12-09T04:42:46.948Z",
+  "lastNewsPushAt": "2026-12-10T08:48:15.137Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-12-07T01:49:47.854Z",
       "summary": "本次技術雷達榜單由 stablyai/orca 奪得綜合榜 #1，共 7 個新進項目中包含 AI 5 個與前後端 2 個，另有 3 個項目下降。"
     },
     "feed": [
-      {
-        "content": "宣告式 Linux 發行版 NixOS 正式發布 26.11 穩定版本。新版本全面更新了核心套件庫、升級了底層編譯工具鏈與核心系統服務，並帶來多項 NixOS 模組設定與穩定性改進。對於依賴 NixOS 建構不可變基礎架構、開發環境可重現性與持續交付流程的 DevOps 與系統工程師而言，新版本提供了更穩固的套件宣告生態，建議評估升級時程並檢視既有 configuration.nix 的相容性。",
-        "id": "news:https://nixos.org/blog/announcements/2026/nixos-2611",
-        "publishedAt": "2026-12-06T01:37:20.635Z",
-        "title": "NixOS 26.11 正式發布：系統套件與模組迎來全面升級",
-        "type": "news",
-        "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
-      },
-      {
-        "content": "Google Play Integrity API 加嚴裝置完整性檢查機制，導致許多運行開源或第三方 Android 作業系統（如 GrapheneOS 等自訂 ROM）的裝置無法通過驗證，進而造成依賴該 API 的第三方應用程式（特別是金融與安全類 App）無法正常運作。這項策略變更直接影響行動開發者的用戶群與資安防禦策略，開發者在採用 Play Integrity API 時需權衡合規安全與開源生態用戶的使用權益。",
-        "id": "news:https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-        "publishedAt": "2026-12-06T01:37:20.635Z",
-        "title": "Google Play Integrity 更新驗證機制，第三方開源作業系統面臨阻隔",
-        "type": "news",
-        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
-      },
-      {
-        "id": "repo:1183888342:new:2026-12-07",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "stablyai/orca 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/stablyai/orca"
-      },
-      {
-        "id": "repo:1481116531:new:2026-12-07",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "wrong-nebula/forma 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/wrong-nebula/forma"
-      },
-      {
-        "id": "repo:787076358:new:2026-12-07",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "firecrawl/firecrawl 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/firecrawl/firecrawl"
-      },
-      {
-        "id": "repo:1266797999:new:2026-12-07",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "DietrichGebert/ponytail 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/DietrichGebert/ponytail"
-      },
-      {
-        "id": "repo:1212769188:new:2026-12-07",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "cathrynlavery/diagram-design 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/cathrynlavery/diagram-design"
-      },
-      {
-        "id": "repo:679086250:new:2026-12-07",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "XiaoYouChR/Ghost-Downloader-3 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
-      },
-      {
-        "id": "repo:1212568469:new:2026-12-07",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "ArnasDon/wacrm 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/ArnasDon/wacrm"
-      },
-      {
-        "content": "OpenSSH 現已正式加入對後量子密碼學複合演算法 ML-DSA 87 與 ECDSA p384 的支援。這項更新讓開發者與系統管理員能夠在連線驗證中提早導入抗量子密碼學，提升遠端連線與基礎設施安全性。",
-        "id": "news:https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "OpenSSH 增加支援複合式 ML-DSA 87 與 ECDSA p384",
-        "type": "news",
-        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
-      },
-      {
-        "content": "NixOS 的遠端部署工具 Colmena 釋出 0.6.0 版本。此版本帶來多項功能改進與穩定性提升，對於使用 NixOS 進行大規模分散式系統管理與宣告式部署的開發者與維運團隊提供更流暢的體驗。",
-        "id": "news:https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "NixOS 部署工具 Colmena 0.6.0 正式發布",
-        "type": "news",
-        "url": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681"
-      },
       {
         "content": "GitHub 程式碼掃描引擎 CodeQL 發布 2.27.5 及 2.27.6 版本。此次更新顯著提升了弱點偵測的精確度，並更新了內嵌的 JDK 版本，幫助開發者在自動化程式碼審查中更準確找出安全漏洞。",
         "id": "news:https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
@@ -949,352 +868,257 @@
         "title": "DoorDash 傳出 2.74 億筆帳號資料外洩事件",
         "type": "news",
         "url": "https://news.ycombinator.com/item?id=50795410"
+      },
+      {
+        "content": "HashiCorp 官方指出已識別並處理針對 HCP Terraform 平台的未授權存取事件，提醒相關團隊檢查帳號與權限安全，防範基礎設施風險。",
+        "id": "news:https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+        "publishedAt": "2026-12-10T08:48:15.137Z",
+        "title": "HashiCorp 發現 HCP Terraform 遭受未授權存取",
+        "type": "news",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+      },
+      {
+        "content": "歐盟正透過幕後管道推動俗稱 Chat Control 的通訊監控法規，對端到端加密與通訊軟體開發帶來重大合規挑戰與外部政策壓力。",
+        "id": "news:https://thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+        "publishedAt": "2026-12-10T08:48:15.137Z",
+        "title": "歐盟重啟 Chat Control 監控法案爭議",
+        "type": "news",
+        "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance"
+      },
+      {
+        "content": "GitHub Copilot 應用程式現在允許開發者直接處理 Word、Excel 和 PowerPoint 檔案，無需離開工具即可起草產品計畫或分析文件，提升日常開發效率。",
+        "id": "news:https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+        "publishedAt": "2026-12-10T08:48:15.137Z",
+        "title": "GitHub Copilot 應用程式現已支援處理 Office 文件",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
+      },
+      {
+        "content": "Node.js 釋出最新 Alpha 版本，帶來加密模組非對稱操作診斷通道、實驗性 ESM 匯入文字未加旗標支援，以及伺服器關閉逾時選項等功能更新。",
+        "id": "news:https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+        "publishedAt": "2026-12-10T08:48:15.137Z",
+        "title": "Node.js 發布 v27.0.0-alpha.0.3.0 開發版本",
+        "type": "news",
+        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0"
+      },
+      {
+        "content": "開發者現在可透過新的儲存庫設定，自由選擇 GitHub Copilot 程式碼審查在 Pull Request 中發布的評論嚴重性等級，減少干擾並聚焦關鍵問題。",
+        "id": "news:https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+        "publishedAt": "2026-12-10T08:48:15.137Z",
+        "title": "GitHub Copilot 程式碼審查新增嚴重性篩選功能",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+      },
+      {
+        "content": "Node.js 發布包含多項高風險安全修復的 LTS 版本，解決了 http2 檔案控制代碼生命週期、TLS 重新交涉驗證及公用 PEM 解析等漏洞，建議儘速升級。",
+        "id": "news:https://github.com/nodejs/node/releases/tag/v26.15.0",
+        "publishedAt": "2026-12-10T08:48:15.137Z",
+        "title": "Node.js 發布 v26.15.0 LTS 安全更新修復多項高風險漏洞",
+        "type": "news",
+        "url": "https://github.com/nodejs/node/releases/tag/v26.15.0"
+      },
+      {
+        "content": "GitHub Actions 針對工作流程日誌的密鑰掃描功能已正式全面推出，能在標準遮蔽機制之外額外偵測並標記日誌中意外暴露的機敏資訊。",
+        "id": "news:https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+        "publishedAt": "2026-12-10T08:48:15.137Z",
+        "title": "GitHub Actions 工作流程日誌密鑰掃描正式推出",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+      },
+      {
+        "content": "Cloudflare RUM 現已整合標籤管理器 Zaraz，允許在符合歐盟、英國與瑞士等法規前提下，在取得使用者同意後收集效能數據。",
+        "id": "news:https://blog.cloudflare.com/consent-aware-rum-zaraz",
+        "publishedAt": "2026-12-10T08:48:15.137Z",
+        "title": "Cloudflare Zaraz 整合具備同意機制的真實使用者監控",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/"
+      },
+      {
+        "content": "在 KubeCon 上探討了雲原生安全性中常被忽略的環節——可觀測性管線的完整性，並提出防範 AI 導向投毒攻擊的零信任遙測架構與實務。",
+        "id": "news:https://cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines",
+        "publishedAt": "2026-12-10T08:48:15.137Z",
+        "title": "零信任遙測技術：防制可觀測性管線中的 AI 導向投毒攻擊",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/"
+      },
+      {
+        "content": "MiniMax 的調查顯示，相同的 AI 模型在不同代理外掛框架下，Token 消耗量可相差近三倍，突顯出框架設計對成本與效率的巨大影響。",
+        "id": "news:https://thenewstack.io/minimax-harness-token-benchmark",
+        "publishedAt": "2026-12-10T08:48:15.137Z",
+        "title": "同樣的 AI 模型卻消耗近 3 倍 Token？關鍵在於外掛框架",
+        "type": "news",
+        "url": "https://thenewstack.io/minimax-harness-token-benchmark/"
+      },
+      {
+        "content": "Google DeepMind 資深工程師透過將編碼代理的工具與系統指令大幅精簡，在維持效能的同時將推論成本減少了一半，展示了代理架構輕量化的實際成效。",
+        "id": "news:https://thenewstack.io/bash-only-agent-harness",
+        "publishedAt": "2026-12-10T08:48:15.137Z",
+        "title": "Google DeepMind 工程師刪除 90% AI 代理框架並砍半推論成本",
+        "type": "news",
+        "url": "https://thenewstack.io/bash-only-agent-harness/"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-09T04:42:46.948Z",
+      "generatedAt": "2026-12-10T08:48:15.137Z",
       "items": [
         {
-          "content": "HashiCorp 發布了關於其 CI 系統的安全更新公告。這項更新對使用 HashiCorp CI 服務與工具進行自動化部署和持續整合的開發者至關重要，需留意相關安全性修補。",
+          "content": "HashiCorp 官方指出已識別並處理針對 HCP Terraform 平台的未授權存取事件，提醒相關團隊檢查帳號與權限安全，防範基礎設施風險。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Security Update Regarding HashiCorp CI Systems",
+          "sourceTitle": "HashiCorp has identified unauthorized access to HCP Terraform",
           "sources": [
             "hn"
           ],
-          "title": "HashiCorp CI 系統安全更新公告",
-          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-          "weightedScore": 767
+          "title": "HashiCorp 發現 HCP Terraform 遭受未授權存取",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+          "weightedScore": 459
         },
         {
-          "content": "GitHub 官方宣布，自 2027 年 2 月 1 日起，使用 Docker 的 Dependabot 自架執行器將需要 Docker Engine 23.0.0 或更新版本。這是一項重要的 breaking change，使用自架執行器的團隊需提前升級 Docker 環境。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Dependabot self-hosted runners will require Docker 23+",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "Dependabot 自架執行器將強制要求 Docker 23 以上版本",
-          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
-          "weightedScore": 100
-        },
-        {
-          "content": "GitHub 推出名為 gh secure 的免費命令列擴充功能，讓開發者能夠在一個指令內為公開儲存庫啟用核心安全設定，簡化倉庫資安防護流程。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-blog-ai-ml",
-          "sourceTitle": "Secure your repository in two minutes with gh secure",
-          "sources": [
-            "github-blog-ai-ml"
-          ],
-          "title": "GitHub CLI 推出全新擴充功能 gh secure",
-          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-          "weightedScore": 100
-        },
-        {
-          "content": "Nano Banana 3 正式發布，為開發者與使用者在圖像生成與編輯中提供更精確的創作控制能力，提升多模態應用的輸出品質。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "deepmind-blog",
-          "sourceTitle": "Nano Banana 3 brings precise creative control to your images",
-          "sources": [
-            "deepmind-blog"
-          ],
-          "title": "Nano Banana 3 帶來更精確的圖像創作控制能力",
-          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-          "weightedScore": 100
-        },
-        {
-          "content": "Kubernetes 批次工作負載管理工具 Kueue v0.21 正式推出 CapacityBuffer 入口檢查（Alpha 功能），解決了以往 Kueue 在 Karpenter 自動擴容節點尚未就緒前就先分派工作的痛點，對運行 AI 與批次工作負載的平台工程師至關重要。",
+          "content": "歐盟正透過幕後管道推動俗稱 Chat Control 的通訊監控法規，對端到端加密與通訊軟體開發帶來重大合規挑戰與外部政策壓力。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "kubernetes-blog",
-          "sourceTitle": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+          "sourceId": "hn",
+          "sourceTitle": "The EU is sneaking Chat Control through the backdoor",
           "sources": [
-            "kubernetes-blog"
+            "hn"
           ],
-          "title": "Kubernetes Kueue v0.21 支援 Karpenter 容量感知調度",
-          "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
-          "weightedScore": 100
+          "title": "歐盟重啟 Chat Control 監控法案爭議",
+          "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+          "weightedScore": 1056
         },
         {
-          "content": "GitHub 宣布將對過去一年內無活動的儲存庫自動暫停 Dependabot 警報。現有警報會被歸檔而非刪除，開發者可隨時手動恢復，以減少通知雜訊。",
+          "content": "GitHub Copilot 應用程式現在允許開發者直接處理 Word、Excel 和 PowerPoint 檔案，無需離開工具即可起草產品計畫或分析文件，提升日常開發效率。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Dependabot alerts now pause on inactive repositories",
+          "sourceTitle": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "GitHub Dependabot 警報將自動暫停不活躍的儲存庫",
-          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+          "title": "GitHub Copilot 應用程式現已支援處理 Office 文件",
+          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
           "weightedScore": 100
         },
         {
-          "content": "Hugging Face Hub 現在支援後量子 SSH 連線，讓開發者在存取與管理儲存庫時能採用抗量子攻擊的加密通訊協定，迎合資安升級趨勢。",
+          "content": "Node.js 釋出最新 Alpha 版本，帶來加密模組非對稱操作診斷通道、實驗性 ESM 匯入文字未加旗標支援，以及伺服器關閉逾時選項等功能更新。",
           "degraded": false,
-          "domain": "ai",
+          "domain": "frontend-backend",
           "sourceCount": 1,
-          "sourceId": "huggingface-blog",
-          "sourceTitle": "Post-quantum SSH on the Hub",
+          "sourceId": "gh-nodejs",
+          "sourceTitle": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
           "sources": [
-            "huggingface-blog"
+            "gh-nodejs"
           ],
-          "title": "Hugging Face Hub 支援後量子密碼學 SSH 連線",
-          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "title": "Node.js 發布 v27.0.0-alpha.0.3.0 開發版本",
+          "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
           "weightedScore": 100
         },
         {
-          "content": "GitHub 現已支援透過 REST API 啟動、監控與請求取消機密掃描自訂模式的 dry runs，方便自動化整合與工作流程管理。",
+          "content": "開發者現在可透過新的儲存庫設定，自由選擇 GitHub Copilot 程式碼審查在 Pull Request 中發布的評論嚴重性等級，減少干擾並聚焦關鍵問題。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Manage custom pattern dry runs via REST API",
+          "sourceTitle": "Severity filters for GitHub Copilot code review",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "透過 REST API 管理密碼掃描自訂模式預先測試",
-          "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+          "title": "GitHub Copilot 程式碼審查新增嚴重性篩選功能",
+          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
           "weightedScore": 100
         },
         {
-          "content": "Anthropic 提出新機制，旨在消除多個 AI 代理共用同一組憑證的做法，改為賦予每個 AI 代理獨立的身分識別。這能避免單一金鑰外洩導致整個代理集群癱瘓的安全風險，對開發 AI 代理系統的團隊具重大影響。",
+          "content": "Node.js 發布包含多項高風險安全修復的 LTS 版本，解決了 http2 檔案控制代碼生命週期、TLS 重新交涉驗證及公用 PEM 解析等漏洞，建議儘速升級。",
+          "degraded": false,
+          "domain": "frontend-backend",
+          "sourceCount": 1,
+          "sourceId": "gh-nodejs",
+          "sourceTitle": "2026-12-09, Version 26.15.0 'Lithium' (LTS), @aduh95",
+          "sources": [
+            "gh-nodejs"
+          ],
+          "title": "Node.js 發布 v26.15.0 LTS 安全更新修復多項高風險漏洞",
+          "url": "https://github.com/nodejs/node/releases/tag/v26.15.0",
+          "weightedScore": 100
+        },
+        {
+          "content": "GitHub Actions 針對工作流程日誌的密鑰掃描功能已正式全面推出，能在標準遮蔽機制之外額外偵測並標記日誌中意外暴露的機敏資訊。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "Secret scanning for GitHub Actions workflow logs is generally available",
+          "sources": [
+            "github-changelog-copilot"
+          ],
+          "title": "GitHub Actions 工作流程日誌密鑰掃描正式推出",
+          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+          "weightedScore": 100
+        },
+        {
+          "content": "Cloudflare RUM 現已整合標籤管理器 Zaraz，允許在符合歐盟、英國與瑞士等法規前提下，在取得使用者同意後收集效能數據。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "Anthropic wants to kill shared API keys — and give AI agents their own identities",
+          "sourceId": "cloudflare-blog",
+          "sourceTitle": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
           "sources": [
-            "thenewstack"
+            "cloudflare-blog"
           ],
-          "title": "Anthropic 計畫取消共享 API 金鑰並賦予 AI 代理獨立身分",
-          "url": "https://thenewstack.io/anthropic-agent-identity-wag/",
+          "title": "Cloudflare Zaraz 整合具備同意機制的真實使用者監控",
+          "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
           "weightedScore": 50
         },
         {
-          "content": "本文深入探討人工智慧與數學交會處的最新進展，剖析 sub-n-log-n 乘法演算法的運作原理與技術細節，展現底層運算與模型架構的優化方向。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 2,
-          "sourceId": "hn",
-          "sourceTitle": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "sources": [
-            "hn",
-            "lobsters-ai"
-          ],
-          "title": "探索 AI 數學：深入了解 sub-n-log-n 乘法演算法",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "weightedScore": 363
-        },
-        {
-          "content": "從 Dockerfile 的基礎映像檔出發，探討誰該擁有執行環境、修補更新的速度與責任歸屬，對容器化架構與平台工程師深具啟發性。",
+          "content": "在 KubeCon 上探討了雲原生安全性中常被忽略的環節——可觀測性管線的完整性，並提出防範 AI 導向投毒攻擊的零信任遙測架構與實務。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "cncf-blog",
-          "sourceTitle": "Is your language runtime part of the app or part of the platform?",
+          "sourceTitle": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
           "sources": [
             "cncf-blog"
           ],
-          "title": "語言執行環境究竟屬於應用程式還是平台？",
-          "url": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/",
+          "title": "零信任遙測技術：防制可觀測性管線中的 AI 導向投毒攻擊",
+          "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
           "weightedScore": 100
         },
         {
-          "content": "OpenAI 分享了他們如何使用 Codex 來協調漏洞回應、評估跨軟體產品的風險，以及在修補程式發布前測試防禦機制的實踐經驗，為軟體安全團隊提供良好參考。",
+          "content": "MiniMax 的調查顯示，相同的 AI 模型在不同代理外掛框架下，Token 消耗量可相差近三倍，突顯出框架設計對成本與效率的巨大影響。",
           "degraded": false,
-          "domain": "ai",
+          "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "openai-blog",
-          "sourceTitle": "Scaling a coordinated response to critical vulnerabilities",
+          "sourceId": "thenewstack",
+          "sourceTitle": "The same AI model used nearly 3x more tokens — and the model wasn’t the reason",
           "sources": [
-            "openai-blog"
+            "thenewstack"
           ],
-          "title": "OpenAI 如何利用 Codex 規模化協調重大漏洞回應",
-          "url": "https://openai.com/index/vulnerability-response-with-ai",
-          "weightedScore": 100
+          "title": "同樣的 AI 模型卻消耗近 3 倍 Token？關鍵在於外掛框架",
+          "url": "https://thenewstack.io/minimax-harness-token-benchmark/",
+          "weightedScore": 50
         },
         {
-          "content": "作為多年來加密領域主力應用的 P-256 橢圓曲線，在最新技術與後量子安全威脅下正逐漸走向淘汰。這對依賴傳統密碼學與憑證機制的軟體工程與資安領域具有深遠的影響。",
+          "content": "Google DeepMind 資深工程師透過將編碼代理的工具與系統指令大幅精簡，在維持效能的同時將推論成本減少了一半，展示了代理架構輕量化的實際成效。",
           "degraded": false,
-          "domain": "general",
+          "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "P-256, Workhorse Elliptic Curve, Dies at 29",
+          "sourceId": "thenewstack",
+          "sourceTitle": "A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half",
           "sources": [
-            "hn"
+            "thenewstack"
           ],
-          "title": "橢圓曲線 P-256 在歷經 29 年後面臨淘汰",
-          "url": "https://www.int08h.com/post/p-256-obituary/",
-          "weightedScore": 490
-        },
-        {
-          "content": "社群討論指出 DoorDash 發生大規模資料外洩，波及 2.74 億筆帳號。這類重大資安事件提醒開發者與企業需嚴加防範供應鏈與資料庫安全防護。",
-          "degraded": false,
-          "domain": "general",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
-          "sources": [
-            "hn"
-          ],
-          "title": "DoorDash 傳出 2.74 億筆帳號資料外洩事件",
-          "url": "https://news.ycombinator.com/item?id=50795410",
-          "weightedScore": 583
+          "title": "Google DeepMind 工程師刪除 90% AI 代理框架並砍半推論成本",
+          "url": "https://thenewstack.io/bash-only-agent-harness/",
+          "weightedScore": 50
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Broccoli2Shell: Brotli decoder RCE in Node.js, Python and more",
-      "url": "https://broccoli2shell.com/"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "ollama-blog",
-      "sources": [
-        "ollama-blog"
-      ],
-      "title": "Speech models in Ollama",
-      "url": "https://ollama.com/blog/speech-models"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Cerebras Deploys Trillion-Parameter AI Models",
-      "url": "https://cerebras.ai/blog/how-we-deploy-trillion-parameter-frontier-models-on-cerebras"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Dessa: Conversation Model trained only on speech",
-      "url": "https://block.xyz/dessa"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "Nanbeige/Nanbeige4.3-33B · Hugging Face",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1xf0kz4/nanbeigenanbeige4333b_hugging_face"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "openai-blog",
-      "sources": [
-        "openai-blog"
-      ],
-      "title": "Build more responsive apps with the Decisions API",
-      "url": "https://openai.com/index/decisions-api"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Turn notifications into code with GitHub Copilot in Teams",
-      "url": "https://github.blog/changelog/2026-10-23-turn-notifications-into-code-with-github-copilot-in-teams"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
-      "url": "https://lynchlab.net/llm-skin-cancer"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Why Kubernetes autoscalers keep fighting each other (and why the solution must be autonomous)",
-      "url": "https://thenewstack.io/why-kubernetes-autoscalers-fight"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "Ensemble forecasting with IBM Granite time-series models",
-      "url": "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Around a dozen banking apps began specifically permitting GrapheneOS",
-      "url": "https://grapheneos.social/@GrapheneOS/117492375462459244"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Run full iOS 16.5 firmware on Android Devices",
-      "url": "https://github.com/oosexgang/hackios-xnu-kernel"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "The Goose Programming Language",
-      "url": "https://aardappel.github.io/goose"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-25T22:29:10.259Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "OBS Studio 33",
-      "url": "https://github.com/obsproject/obs-studio/releases/tag/33.0.0"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-10-26T23:46:30.600Z",
@@ -6529,6 +6353,116 @@
       ],
       "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
       "url": "https://news.ycombinator.com/item?id=50795410"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-10T08:48:15.137Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-10T08:48:15.137Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "url": "https://thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-10T08:48:15.137Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app"
+    },
+    {
+      "domain": "frontend-backend",
+      "seenAt": "2026-12-10T08:48:15.137Z",
+      "sourceId": "gh-nodejs",
+      "sources": [
+        "gh-nodejs"
+      ],
+      "title": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-10T08:48:15.137Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Severity filters for GitHub Copilot code review",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga"
+    },
+    {
+      "domain": "frontend-backend",
+      "seenAt": "2026-12-10T08:48:15.137Z",
+      "sourceId": "gh-nodejs",
+      "sources": [
+        "gh-nodejs"
+      ],
+      "title": "2026-12-09, Version 26.15.0 'Lithium' (LTS), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v26.15.0"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-10T08:48:15.137Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-10T08:48:15.137Z",
+      "sourceId": "cloudflare-blog",
+      "sources": [
+        "cloudflare-blog"
+      ],
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-10T08:48:15.137Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
+      "url": "https://cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-10T08:48:15.137Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "The same AI model used nearly 3x more tokens — and the model wasn’t the reason",
+      "url": "https://thenewstack.io/minimax-harness-token-benchmark"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-10T08:48:15.137Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half",
+      "url": "https://thenewstack.io/bash-only-agent-harness"
     }
   ]
 }
