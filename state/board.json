@@ -550,125 +550,13 @@
     }
   },
   "lastBoardPushAt": "2026-12-07T01:49:47.854Z",
-  "lastNewsPushAt": "2026-12-10T08:48:15.137Z",
+  "lastNewsPushAt": "2026-12-11T10:07:50.888Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-12-07T01:49:47.854Z",
       "summary": "本次技術雷達榜單由 stablyai/orca 奪得綜合榜 #1，共 7 個新進項目中包含 AI 5 個與前後端 2 個，另有 3 個項目下降。"
     },
     "feed": [
-      {
-        "content": "GitHub 程式碼掃描引擎 CodeQL 發布 2.27.5 及 2.27.6 版本。此次更新顯著提升了弱點偵測的精確度，並更新了內嵌的 JDK 版本，幫助開發者在自動化程式碼審查中更準確找出安全漏洞。",
-        "id": "news:https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "CodeQL 2.27.5 與 2.27.6 版本發布",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
-      },
-      {
-        "content": "GitHub 程式碼品質功能現已推出各儲存庫的「程式碼涵蓋率檢視」公開預覽。開發者現在可直接在介面中檢視測試所覆蓋的原始碼行數比例，有助於評估測試完整性並維持專案品質。",
-        "id": "news:https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "GitHub 程式碼涵蓋率檢視功能公開預覽",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/"
-      },
-      {
-        "content": "GitHub 針對組織與企業帳戶推出計費聯絡電子郵件驗證功能，作為額外的安全防護網。此功能有助於確認計費信箱的存取權限，並讓管理者獲得更清晰的管理能見度。",
-        "id": "news:https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "GitHub 帳號計費聯絡電子郵件驗證功能上線",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/"
-      },
-      {
-        "content": "MAI Transcribe 2.5 正式發表，標誌著語音辨識技術的新突破。此版本提供更高精度的語音轉文字能力，為開發者在建構語音應用與多媒體處理時提供更強大的底層技術支援。",
-        "id": "news:https://microsoft.ai/news/mai-transcribe-2-5",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "MAI Transcribe 2.5 語音辨識新模型發布",
-        "type": "news",
-        "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
-      },
-      {
-        "content": "相關機構與技術社群發表了關於過渡至後量子密碼學的聯合聲明。此外部政策與標準的推動，直接影響所有依賴現代加密技術的軟體系統與開發規範，促使業界加速因應密碼學典範轉移的合規義務。",
-        "id": "news:https://openai.com/index/joint-statement-post-quantum-cryptography",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "關於過渡至後量子密碼學的聯合聲明",
-        "type": "news",
-        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-      },
-      {
-        "content": "探討如何讓開源 AI 模型成為數學研究人員可靠的助手。內容聚焦於模型在嚴謹推論與驗證上的技術挑戰與突破，對於關注 AI 在科學計算與形式化數學應用的開發者具備高度技術參考價值。",
-        "id": "news:https://hy.tencent.ai/research/hymath?langVersion=en",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "打造數學家信賴的開源模型研究助手",
-        "type": "news",
-        "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
-      },
-      {
-        "content": "深入剖析在開發 LLM 應用程式時常見的使用者介面設計缺陷及其成因。文章提供具體的工程實務建議，協助開發者避免不良的互動模式，打造更直覺且符合使用者預期的 AI 產品介面。",
-        "id": "news:https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "大型語言模型應用的 UI 壞味道與避坑指南",
-        "type": "news",
-        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
-      },
-      {
-        "content": "借鏡理查·薩頓的苦澀教訓，探討 AI 代理在記憶架構設計上的根本挑戰。文章分析了為何依賴複雜手動設計的記憶系統往往不敵簡單且可擴展的通用機制，對 AI 架構師具有深遠啟發。",
-        "id": "news:https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "AI 代理記憶機制的苦澀教訓",
-        "type": "news",
-        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
-      },
-      {
-        "content": "探討如何在消費級硬體上部署與運行規模龐大的未修改模型。這項技術評測展示了模型量化與高效率推論的最新實作極限，為硬體資源有限的開發團隊提供極具價值的實測參考。",
-        "id": "news:https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "在單張 RTX 4090 上運行未修改的 748B 模型",
-        "type": "news",
-        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
-      },
-      {
-        "content": "探討資料平台遷移時如何降低失敗復原的隱藏成本與風險。文章提出了一種將復原過程簡化為純粹設定變更而非緊急應變演練的架構設計模式，對分散式系統與後端架構師極具實用性。",
-        "id": "news:https://thenewstack.io/compute-pointer-migration-rollback",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "將資料平台遷移復原轉化為設定變更的架構模式",
-        "type": "news",
-        "url": "https://thenewstack.io/compute-pointer-migration-rollback/"
-      },
-      {
-        "content": "探討數學界重大突破——四維平滑龐加萊猜想被推翻的相關研究與 AI 在其中的角色。這項頂尖學術成果對數學與高階演算法領域帶來深遠影響，展現了複雜邏輯證明的最新進展。",
-        "id": "news:https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "四維平滑龐加萊猜想被推翻的相關研究",
-        "type": "news",
-        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
-      },
-      {
-        "content": "OpenBridge 作為工業級使用者介面的現代標準規範，旨在統一工業控制系統的操作介面。對於從事軟體工程與系統整合的開發者而言，此標準有助於推動跨設備的介面一致性與互通性。",
-        "id": "news:https://openbridge.no/",
-        "publishedAt": "2026-12-07T01:49:47.854Z",
-        "title": "OpenBridge：現代工業使用者介面新標準",
-        "type": "news",
-        "url": "https://www.openbridge.no"
-      },
-      {
-        "content": "GitHub 發表 Copilot Fusion 架構，能夠在編程代理任務的每個輪次中，動態選擇最適當的模型、工作流程與推理算力（reasoning effort）。根據 GitHub 公布的資訊，Copilot Fusion 在 Artificial Analysis Coding Agent Index 評測中名列首位，且成本僅需三分之一。對開發者而言，這展示了透過動態模型路由與推理控制，在不犧牲程式碼生成品質的前提下大幅降低 Agent 運作成本的架構方向。",
-        "id": "news:https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "GitHub 發布 Copilot Fusion：動態挑選模型與推理工作流，成本降至三分之一",
-        "type": "news",
-        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-      },
-      {
-        "content": "GitHub 宣布 Copilot 伺服器端對端（server-to-server）驗證正式全面開放（GA）。該功能於十月公開預覽，允許利用 Copilot SDK 開發的背景服務與代理程式使用短期憑證進行驗證。這項變更使開發者能夠將 Copilot 安全地整合進無人值的後端管線與自動化系統中，不必依賴長期個人金鑰，大幅提升了建構自主代理服務時的身分安全與維運便利性。",
-        "id": "news:https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "GitHub Copilot 正式開放伺服器端對端驗證 GA，支援 SDK 建構之代理服務",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
-      },
       {
         "content": "GitHub 宣布 Copilot 程式碼審查（Copilot code review）推出新功能，可在 Pull Request 引入新依賴項目時，主動標記出具風險的相依性漏洞以及開源授權合規問題，讓開發者在合併之前及早修復。目前依賴漏洞掃描與授權合規掃描兩項功能皆處於公開預覽階段。這讓開發者能在 PR 審查階段即時掌握依賴套件的安全與授權狀況，降低有問題的開源元件進入正式分支的風險。",
         "id": "news:https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
@@ -956,231 +844,324 @@
         "title": "Google DeepMind 工程師刪除 90% AI 代理框架並砍半推論成本",
         "type": "news",
         "url": "https://thenewstack.io/bash-only-agent-harness/"
+      },
+      {
+        "content": "Node.js 發布 v22.24.0 (Jod) LTS 版本，修復多項高風險安全性漏洞（包含 HTTP/2 與 TLS 相關的 CVE）。建議開發者與維運人員儘速升級，以確保應用程式與伺服器的資安防護。",
+        "id": "news:https://github.com/nodejs/node/releases/tag/v22.24.0",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "Node.js 發布 v22.24.0 'Jod' LTS 安全更新",
+        "type": "news",
+        "url": "https://github.com/nodejs/node/releases/tag/v22.24.0"
+      },
+      {
+        "content": "GitHub 發布 2026 年 5 月安全事件的完整審查結果，詳細說明根本原因、實際影響範圍以及官方所採取的改進與防範措施，有助於開發者了解相關基礎設施的安全性變化。",
+        "id": "news:https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "GitHub 公布 2026 年 5 月安全事件調查報告",
+        "type": "news",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+      },
+      {
+        "content": "Grafana 官方宣布推出專為系統觀測（Observability）設計的開源權重模型，協助開發者與維運團隊在日誌分析與效能監控中導入 AI 能力。",
+        "id": "news:https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "Grafana 推出用於系統觀測的開源權重模型",
+        "type": "news",
+        "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+      },
+      {
+        "content": "Anthropic 官方宣布新措施，嘗試阻止旗下 AI 模型 Claude 被用於自動化漏洞挖掘與破解資安系統，以防範模型遭到惡意濫用。",
+        "id": "news:https://bbc.com/news/articles/cmg46px4gee7o",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "Anthropic 採取措施防止 Claude 用於破解安全系統",
+        "type": "news",
+        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
+      },
+      {
+        "content": "美國國會提出針對前沿 AI 發展的聯邦監督法案（PDF 文件），未來可能對大型 AI 模型的開發、部署與合規義務帶來直接影響。",
+        "id": "news:https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "美國提出前沿 AI 聯邦監督法案",
+        "type": "news",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+      },
+      {
+        "content": "Cloudflare 官方公告因外部政策或合規要求，被迫自比利時撤回 1.1.1.1 公共 DNS 服務，影響當地開發者與用戶的網路連線設定。",
+        "id": "news:https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "Cloudflare 強制撤回比利時的 1.1.1.1 服務",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+      },
+      {
+        "content": "GitHub 宣布在 Copilot CLI、Copilot App、VS Code 及 Copilot SDK 中推出「程式化工具呼叫」（Programmatic tool calling）公開預覽，讓開發者能更彈性地整合 AI 輔助工作流程。",
+        "id": "news:https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "GitHub Copilot 推出程式化工具呼叫預覽",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+      },
+      {
+        "content": "GitHub 宣布 Issue 產出物（Issue artifacts）功能正式推出（GA），提供開發者直接在 Issue 中附加 AI 代理產出的成果、研究紀錄及視覺化內容的空間。",
+        "id": "news:https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "GitHub Issue 產出物功能正式發布 (GA)",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/"
+      },
+      {
+        "content": "Cloudflare 分享其 Artifacts 服務擴展至超過 4000 萬個 Git 儲存庫的技術挑戰與架構學習，探討 AI 程式碼代理如何驅動巨量儲存庫的成長。",
+        "id": "news:https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "Cloudflare 擴展 Git 至 4000 萬儲存庫經驗",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/"
+      },
+      {
+        "content": "針對 19 款大語言模型進行 AGENTS.md 相容性測試，評估其在減少 AI 產生冗長無用程式碼（AI-slop）方面的表現與實際效果。",
+        "id": "news:https://blog.goose.love/posts/agents-md-benchmarks",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "測試 19 款 LLM 對 AGENTS.md 相容性",
+        "type": "news",
+        "url": "https://blog.goose.love/posts/agents-md-benchmarks/"
+      },
+      {
+        "content": "Adobe 資深軟體工程師在 KubeCon 發表關於 KWOK（Kubernetes WithOut Kubelet）的深入應用與 CI 測試模式，探討如何利用虛擬節點進行高效能的叢集測試。",
+        "id": "news:https://cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "深入解析 KWOK 虛擬節點與 CI 測試模式",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/"
+      },
+      {
+        "content": "Linkerd 推出 federated anchors 功能，旨在簡化微服務架構下的多叢集信任建立與憑證輪替流程，提升服務網格的安全韌性。",
+        "id": "news:https://cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "Linkerd 簡化多叢集信任與憑證輪替機制",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/"
+      },
+      {
+        "content": "這是一項來自社群的創新技術發表，介紹名為 Theta 的基礎模型，其訓練方式跳過傳統文本，直接對神經網路權重進行訓練與分析，具備高技術探索價值。",
+        "id": "news:https://weightspacelabs.ai/theta",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "Theta：直接以神經網路權重訓練的基礎模型",
+        "type": "news",
+        "url": "https://weightspacelabs.ai/theta/"
+      },
+      {
+        "content": "報導指出 GitLab 發生了將提示詞注入（prompt injection）推送到各個執行個體的資安事件，引發社群對 AI 整合安全性的高度關注與討論。",
+        "id": "news:https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+        "publishedAt": "2026-12-11T10:07:50.888Z",
+        "title": "GitLab 發生提示詞注入並推送到各實例事件",
+        "type": "news",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-10T08:48:15.137Z",
+      "generatedAt": "2026-12-11T10:07:50.888Z",
       "items": [
         {
-          "content": "HashiCorp 官方指出已識別並處理針對 HCP Terraform 平台的未授權存取事件，提醒相關團隊檢查帳號與權限安全，防範基礎設施風險。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "HashiCorp has identified unauthorized access to HCP Terraform",
-          "sources": [
-            "hn"
-          ],
-          "title": "HashiCorp 發現 HCP Terraform 遭受未授權存取",
-          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-          "weightedScore": 459
-        },
-        {
-          "content": "歐盟正透過幕後管道推動俗稱 Chat Control 的通訊監控法規，對端到端加密與通訊軟體開發帶來重大合規挑戰與外部政策壓力。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "The EU is sneaking Chat Control through the backdoor",
-          "sources": [
-            "hn"
-          ],
-          "title": "歐盟重啟 Chat Control 監控法案爭議",
-          "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-          "weightedScore": 1056
-        },
-        {
-          "content": "GitHub Copilot 應用程式現在允許開發者直接處理 Word、Excel 和 PowerPoint 檔案，無需離開工具即可起草產品計畫或分析文件，提升日常開發效率。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub Copilot 應用程式現已支援處理 Office 文件",
-          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-          "weightedScore": 100
-        },
-        {
-          "content": "Node.js 釋出最新 Alpha 版本，帶來加密模組非對稱操作診斷通道、實驗性 ESM 匯入文字未加旗標支援，以及伺服器關閉逾時選項等功能更新。",
+          "content": "Node.js 發布 v22.24.0 (Jod) LTS 版本，修復多項高風險安全性漏洞（包含 HTTP/2 與 TLS 相關的 CVE）。建議開發者與維運人員儘速升級，以確保應用程式與伺服器的資安防護。",
           "degraded": false,
           "domain": "frontend-backend",
           "sourceCount": 1,
           "sourceId": "gh-nodejs",
-          "sourceTitle": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
+          "sourceTitle": "2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95",
           "sources": [
             "gh-nodejs"
           ],
-          "title": "Node.js 發布 v27.0.0-alpha.0.3.0 開發版本",
-          "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+          "title": "Node.js 發布 v22.24.0 'Jod' LTS 安全更新",
+          "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
           "weightedScore": 100
         },
         {
-          "content": "開發者現在可透過新的儲存庫設定，自由選擇 GitHub Copilot 程式碼審查在 Pull Request 中發布的評論嚴重性等級，減少干擾並聚焦關鍵問題。",
+          "content": "GitHub 發布 2026 年 5 月安全事件的完整審查結果，詳細說明根本原因、實際影響範圍以及官方所採取的改進與防範措施，有助於開發者了解相關基礎設施的安全性變化。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-blog-ai-ml",
+          "sourceTitle": "Update on the May 2026 GitHub security incident",
+          "sources": [
+            "github-blog-ai-ml"
+          ],
+          "title": "GitHub 公布 2026 年 5 月安全事件調查報告",
+          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "weightedScore": 100
+        },
+        {
+          "content": "Grafana 官方宣布推出專為系統觀測（Observability）設計的開源權重模型，協助開發者與維運團隊在日誌分析與效能監控中導入 AI 能力。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Grafana introduces open-weight models for Observability",
+          "sources": [
+            "hn"
+          ],
+          "title": "Grafana 推出用於系統觀測的開源權重模型",
+          "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+          "weightedScore": 288
+        },
+        {
+          "content": "Anthropic 官方宣布新措施，嘗試阻止旗下 AI 模型 Claude 被用於自動化漏洞挖掘與破解資安系統，以防範模型遭到惡意濫用。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Anthropic tries to block Claude from being used to crack security systems",
+          "sources": [
+            "hn"
+          ],
+          "title": "Anthropic 採取措施防止 Claude 用於破解安全系統",
+          "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+          "weightedScore": 235
+        },
+        {
+          "content": "美國國會提出針對前沿 AI 發展的聯邦監督法案（PDF 文件），未來可能對大型 AI 模型的開發、部署與合規義務帶來直接影響。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "sources": [
+            "hn"
+          ],
+          "title": "美國提出前沿 AI 聯邦監督法案",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "weightedScore": 438
+        },
+        {
+          "content": "Cloudflare 官方公告因外部政策或合規要求，被迫自比利時撤回 1.1.1.1 公共 DNS 服務，影響當地開發者與用戶的網路連線設定。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 2,
+          "sourceId": "hn",
+          "sourceTitle": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+          "sources": [
+            "cloudflare-blog",
+            "hn"
+          ],
+          "title": "Cloudflare 強制撤回比利時的 1.1.1.1 服務",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+          "weightedScore": 1252
+        },
+        {
+          "content": "GitHub 宣布在 Copilot CLI、Copilot App、VS Code 及 Copilot SDK 中推出「程式化工具呼叫」（Programmatic tool calling）公開預覽，讓開發者能更彈性地整合 AI 輔助工作流程。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Severity filters for GitHub Copilot code review",
+          "sourceTitle": "Programmatic tool calling in GitHub Copilot",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "GitHub Copilot 程式碼審查新增嚴重性篩選功能",
-          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+          "title": "GitHub Copilot 推出程式化工具呼叫預覽",
+          "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
           "weightedScore": 100
         },
         {
-          "content": "Node.js 發布包含多項高風險安全修復的 LTS 版本，解決了 http2 檔案控制代碼生命週期、TLS 重新交涉驗證及公用 PEM 解析等漏洞，建議儘速升級。",
-          "degraded": false,
-          "domain": "frontend-backend",
-          "sourceCount": 1,
-          "sourceId": "gh-nodejs",
-          "sourceTitle": "2026-12-09, Version 26.15.0 'Lithium' (LTS), @aduh95",
-          "sources": [
-            "gh-nodejs"
-          ],
-          "title": "Node.js 發布 v26.15.0 LTS 安全更新修復多項高風險漏洞",
-          "url": "https://github.com/nodejs/node/releases/tag/v26.15.0",
-          "weightedScore": 100
-        },
-        {
-          "content": "GitHub Actions 針對工作流程日誌的密鑰掃描功能已正式全面推出，能在標準遮蔽機制之外額外偵測並標記日誌中意外暴露的機敏資訊。",
+          "content": "GitHub 宣布 Issue 產出物（Issue artifacts）功能正式推出（GA），提供開發者直接在 Issue 中附加 AI 代理產出的成果、研究紀錄及視覺化內容的空間。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Secret scanning for GitHub Actions workflow logs is generally available",
+          "sourceTitle": "Issue artifacts are now generally available",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "GitHub Actions 工作流程日誌密鑰掃描正式推出",
-          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+          "title": "GitHub Issue 產出物功能正式發布 (GA)",
+          "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
           "weightedScore": 100
         },
         {
-          "content": "Cloudflare RUM 現已整合標籤管理器 Zaraz，允許在符合歐盟、英國與瑞士等法規前提下，在取得使用者同意後收集效能數據。",
+          "content": "Cloudflare 分享其 Artifacts 服務擴展至超過 4000 萬個 Git 儲存庫的技術挑戰與架構學習，探討 AI 程式碼代理如何驅動巨量儲存庫的成長。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "cloudflare-blog",
-          "sourceTitle": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+          "sourceTitle": "What we learned from scaling Git to 40 million repos in 3 months",
           "sources": [
             "cloudflare-blog"
           ],
-          "title": "Cloudflare Zaraz 整合具備同意機制的真實使用者監控",
-          "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+          "title": "Cloudflare 擴展 Git 至 4000 萬儲存庫經驗",
+          "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
           "weightedScore": 50
         },
         {
-          "content": "在 KubeCon 上探討了雲原生安全性中常被忽略的環節——可觀測性管線的完整性，並提出防範 AI 導向投毒攻擊的零信任遙測架構與實務。",
+          "content": "針對 19 款大語言模型進行 AGENTS.md 相容性測試，評估其在減少 AI 產生冗長無用程式碼（AI-slop）方面的表現與實際效果。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "lobsters-ai",
+          "sourceTitle": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+          "sources": [
+            "lobsters-ai"
+          ],
+          "title": "測試 19 款 LLM 對 AGENTS.md 相容性",
+          "url": "https://blog.goose.love/posts/agents-md-benchmarks/",
+          "weightedScore": 100
+        },
+        {
+          "content": "Adobe 資深軟體工程師在 KubeCon 發表關於 KWOK（Kubernetes WithOut Kubelet）的深入應用與 CI 測試模式，探討如何利用虛擬節點進行高效能的叢集測試。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "cncf-blog",
-          "sourceTitle": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
+          "sourceTitle": "More than fake nodes: Who uses KWOK and how",
           "sources": [
             "cncf-blog"
           ],
-          "title": "零信任遙測技術：防制可觀測性管線中的 AI 導向投毒攻擊",
-          "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
+          "title": "深入解析 KWOK 虛擬節點與 CI 測試模式",
+          "url": "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/",
           "weightedScore": 100
         },
         {
-          "content": "MiniMax 的調查顯示，相同的 AI 模型在不同代理外掛框架下，Token 消耗量可相差近三倍，突顯出框架設計對成本與效率的巨大影響。",
+          "content": "Linkerd 推出 federated anchors 功能，旨在簡化微服務架構下的多叢集信任建立與憑證輪替流程，提升服務網格的安全韌性。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "The same AI model used nearly 3x more tokens — and the model wasn’t the reason",
+          "sourceId": "cncf-blog",
+          "sourceTitle": "Federated anchors: Simplifying Linkerd multicluster trust and certificate rotation",
           "sources": [
-            "thenewstack"
+            "cncf-blog"
           ],
-          "title": "同樣的 AI 模型卻消耗近 3 倍 Token？關鍵在於外掛框架",
-          "url": "https://thenewstack.io/minimax-harness-token-benchmark/",
-          "weightedScore": 50
+          "title": "Linkerd 簡化多叢集信任與憑證輪替機制",
+          "url": "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/",
+          "weightedScore": 100
         },
         {
-          "content": "Google DeepMind 資深工程師透過將編碼代理的工具與系統指令大幅精簡，在維持效能的同時將推論成本減少了一半，展示了代理架構輕量化的實際成效。",
+          "content": "這是一項來自社群的創新技術發表，介紹名為 Theta 的基礎模型，其訓練方式跳過傳統文本，直接對神經網路權重進行訓練與分析，具備高技術探索價值。",
           "degraded": false,
-          "domain": "devops",
+          "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half",
+          "sourceId": "hn",
+          "sourceTitle": "Theta – A foundation model trained on neural network weights directly",
           "sources": [
-            "thenewstack"
+            "hn"
           ],
-          "title": "Google DeepMind 工程師刪除 90% AI 代理框架並砍半推論成本",
-          "url": "https://thenewstack.io/bash-only-agent-harness/",
-          "weightedScore": 50
+          "title": "Theta：直接以神經網路權重訓練的基礎模型",
+          "url": "https://weightspacelabs.ai/theta/",
+          "weightedScore": 600
+        },
+        {
+          "content": "報導指出 GitLab 發生了將提示詞注入（prompt injection）推送到各個執行個體的資安事件，引發社群對 AI 整合安全性的高度關注與討論。",
+          "degraded": false,
+          "domain": "general",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "GitLab pushes a prompt injection to every instance",
+          "sources": [
+            "hn"
+          ],
+          "title": "GitLab 發生提示詞注入並推送到各實例事件",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+          "weightedScore": 629
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-26T23:46:30.600Z",
-      "sourceId": "hn",
-      "sources": [
-        "github-changelog-copilot",
-        "hn",
-        "openai-blog"
-      ],
-      "title": "GPT-6.1 Terra",
-      "url": "https://openai.com/index/introducing-gpt-6-1-terra"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-26T23:46:30.600Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Cross-request KV cache exposure in the GLM-5.3 Workers AI model, and our remediation with SGLang",
-      "url": "https://blog.cloudflare.com/kv-cache-exposure-remediation"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-26T23:46:30.600Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Cloudflare deploys protections against php2shell vulnerability",
-      "url": "https://blog.cloudflare.com/php-vulnerabilities-waf-protection"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-26T23:46:30.600Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "Granite Speech 5.0: Transcribe, Translate, and Attribute more Accurately and Faster",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-speech-5"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-26T23:46:30.600Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "Have 8 GB of VRAM and 32 GB of RAM? You can run Qwen 3.8 Flash Next at up to 900 t/s PP and 30 t/s TG!",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1xft2ae/have_8_gb_of_vram_and_32_gb_of_ram_you_can_run"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-26T23:46:30.600Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Twelve years of distributed SQLite",
-      "url": "https://philipotoole.com/twelve-years-of-distributed-sqlite"
-    },
     {
       "domain": "frontend-backend",
       "seenAt": "2026-10-27T23:43:50.988Z",
@@ -6463,6 +6444,147 @@
       ],
       "title": "A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half",
       "url": "https://thenewstack.io/bash-only-agent-harness"
+    },
+    {
+      "domain": "frontend-backend",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "gh-nodejs",
+      "sources": [
+        "gh-nodejs"
+      ],
+      "title": "2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v22.24.0"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "github-blog-ai-ml",
+      "sources": [
+        "github-blog-ai-ml"
+      ],
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://bbc.com/news/articles/cmg46px4gee7o"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "hn",
+      "sources": [
+        "cloudflare-blog",
+        "hn"
+      ],
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Issue artifacts are now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "cloudflare-blog",
+      "sources": [
+        "cloudflare-blog"
+      ],
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "lobsters-ai",
+      "sources": [
+        "lobsters-ai"
+      ],
+      "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+      "url": "https://blog.goose.love/posts/agents-md-benchmarks"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "More than fake nodes: Who uses KWOK and how",
+      "url": "https://cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "Federated anchors: Simplifying Linkerd multicluster trust and certificate rotation",
+      "url": "https://cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-11T10:07:50.888Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance"
     }
   ]
 }
