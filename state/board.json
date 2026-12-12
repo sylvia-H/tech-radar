@@ -550,125 +550,13 @@
     }
   },
   "lastBoardPushAt": "2026-12-07T01:49:47.854Z",
-  "lastNewsPushAt": "2026-12-11T10:07:50.888Z",
+  "lastNewsPushAt": "2026-12-12T10:29:21.467Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-12-07T01:49:47.854Z",
       "summary": "本次技術雷達榜單由 stablyai/orca 奪得綜合榜 #1，共 7 個新進項目中包含 AI 5 個與前後端 2 個，另有 3 個項目下降。"
     },
     "feed": [
-      {
-        "content": "GitHub 宣布 Copilot 程式碼審查（Copilot code review）推出新功能，可在 Pull Request 引入新依賴項目時，主動標記出具風險的相依性漏洞以及開源授權合規問題，讓開發者在合併之前及早修復。目前依賴漏洞掃描與授權合規掃描兩項功能皆處於公開預覽階段。這讓開發者能在 PR 審查階段即時掌握依賴套件的安全與授權狀況，降低有問題的開源元件進入正式分支的風險。",
-        "id": "news:https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "GitHub Copilot 程式碼審查新增依賴漏洞與授權合規掃描公測",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"
-      },
-      {
-        "content": "Cognition 宣布推出託管滲透測試服務 Devin Red Teaming，透過自主編程代理（autonomous coding agents）集群執行軟體滲透與紅隊攻擊演練。這項發布象徵 Devin 從單純的軟體開發代理跨足至資安攻防領域。對開發與維運團隊而言，這意味著未來的自動化安全審查與漏洞挖掘將可藉由多個 AI 代理協同模擬真實駭客行為，改變傳統人工滲透測試的週期與流程。",
-        "id": "news:https://thenewstack.io/cognition-devin-red-teaming",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "Cognition 推出 Devin Red Teaming：利用自主代理集群執行軟體滲透測試",
-        "type": "news",
-        "url": "https://thenewstack.io/cognition-devin-red-teaming/"
-      },
-      {
-        "content": "消息指出美國國家安全局（NSA）正在權衡是否對利用人工智慧進行的密碼學（cryptography）研發工作施加限制。隨著 AI 具備更強大的演算法推演與模式分析能力，監管單位開始關注其對現行加密標準與資訊安全防護帶來的潛在威脅。這項動向顯示針對特定領域 AI 應用的法規審查可能逐步收緊，密碼學研究者與資安軟體開發者需持續留意未來的政策法規變化。",
-        "id": "news:https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "美國國家安全局評估對 AI 輔助密碼學研究實施管制",
-        "type": "news",
-        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-      },
-      {
-        "content": "開發者社群熱烈討論本地端模型（Local models）現已達到足以應付日常需求的成熟度。隨著小參數量開源模型的能力提升與本機推論工具的普及，許多日常開發、程式輔助與文字處理任務已可完全在本地硬體流暢執行。這項趨勢讓開發者能在兼顧資料隱私、降低對外部 API 依賴與節省雲端呼叫成本的同時，建立更具主控權的本地端 AI 工作流程。",
-        "id": "news:https://potluria.com/blog/local-models-are-good-enough-now",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "本地端開源 AI 模型實用性達成熟拐點，引發社群熱議日常開發足以取代 API",
-        "type": "news",
-        "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
-      },
-      {
-        "content": "技術分析探討了如何為專案維護者選擇供應商中立（vendor-neutral）的 AI coding harness。隨著 AI 編程代理迅速進入維護者工具鏈，核心課題已從是否使用代理轉變為該採用哪種 harness 來串接代理與既有工具鏈。選擇中立且解耦的 harness 能避免專案架構被單一 AI 平台綁定，讓開發團隊在更換底層模型或整合不同自動化工具時，保有架構的自主性與靈活性。",
-        "id": "news:https://cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "如何選擇中立的 AI 編程框架 Harness：解構 Agent 與工具鏈的整合架構",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/"
-      },
-      {
-        "content": "研究者發表名為 ALEXNOT 的極簡純符號 AI 實驗系統，在完全不使用神經網路的情況下挑戰流動推理評測基準 ARC-AGI。ALEXNOT 是一個離散程式歸納器（discrete program inductor），其設計受到全域工作空間理論與認知科學三大原則啟發：理解即壓縮、問題解決即搜尋、直覺即模式匹配。該專案為探索目前深度學習缺失的推理能力提供了不同架構範式，對研究神經符號系統與程式合成的開發者具參考價值。",
-        "id": "news:https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "純符號 AI 實驗 ALEXNOT：不使用神經網路，探索 ARC-AGI 流動推理",
-        "type": "news",
-        "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf"
-      },
-      {
-        "content": "技術社群深入分析了 Intel Xe3 與 Apple M2 在處理 bfloat16 數值運算時的架構差距與效能特徵。bfloat16 是現代深度學習推論與訓練的主流數值格式，處理器在向量計算單元、快取配置與記憶體頻寬的設計直接影響推論效能。這項分析為在不同終端晶片架構上最佳化 AI 模型部署、評估邊緣裝置推論吞吐量的開發者提供了具體參考依據。",
-        "id": "news:https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "Intel Xe3 與 Apple M2 在 bfloat16 算力表現上的架構差距分析",
-        "type": "news",
-        "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/"
-      },
-      {
-        "content": "新發布的研究提出 VisionPsy2 視覺語言模型，致力於突破 1B（10 億）參數量以下在裝置端（on-device）執行的極限。在邊緣裝置上部署具備視覺理解與多模態推理能力的模型常面臨記憶體與算力瓶頸，VisionPsy2 展示了極低參數量模型在邊緣端運作的可行性。這對於希望在資源受限環境或行動裝置上實現低延遲、離線多模態應用的開發者而言提供了重要技術參考。",
-        "id": "news:https://huggingface.co/blog/qvac/visionpsy2-blog",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "輕量級視覺語言模型 VisionPsy2 發表：將裝置端 VLM 參數量推至 1B 以下",
-        "type": "news",
-        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
-      },
-      {
-        "content": "安全研究發現，自 4.11 版本以來的 Linux 核心存在一項通訊協定處理缺陷，使得非特權（unprivileged）本機使用者能夠挾持系統上的 TCP 連接埠。此漏洞對多租戶伺服器環境、共享主機以及缺乏嚴格網路命名空間隔離的容器平台帶來嚴重威脅，可能使惡意使用者攔截或干擾敏感網路流量。系統管理員與後端基礎設施工程師應關注後續安全修補釋出，並檢視本機權限與網路隔離配置。",
-        "id": "news:https://openwall.com/lists/oss-security/2026/12/07/3",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "Linux 核心 4.11 起存在安全性漏洞：非特權本機使用者可挾持 TCP 連接埠",
-        "type": "news",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
-      },
-      {
-        "content": "資安社群揭露 TeamViewer 用戶端中存在嚴重的漏洞利用鏈（Critical Vulnerability Chain），攻擊者可串聯多個弱點以破壞遠端連線安全或獲取未授權存取權限。由於 TeamViewer 被廣泛應用於 IT 支援、跨環境維運與遠端開發，此類高危險漏洞可能成為滲透內部網路的突破口。仰賴遠端桌面工具的開發團隊與系統維運人員應密切留意官方安全通報，並及時套用安全性更新。",
-        "id": "news:https://teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "TeamViewer 用戶端曝出重大漏洞利用鏈，恐威脅遠端存取與主機安全",
-        "type": "news",
-        "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
-      },
-      {
-        "content": "形式化證明輔助語言 Lean 社群出現一項重大突破，有匿名研究者發表了代數幾何領域著名難題「奇異點解析（resolution of singularities）」的完整機器證明。形式化驗證在編譯器驗證、關鍵系統安全與智慧合約邏輯檢查中日益受到重視，而將高度抽象且繁複的現代數學難題成功以 Lean 語言完全形式化，驗證了現代證明輔助工具在建構複雜邏輯系統上的可行性與可擴展性。",
-        "id": "news:https://math.ias.edu/~bhatt/resolutions/index.html",
-        "publishedAt": "2026-12-08T06:43:33.000Z",
-        "title": "Lean 4 形式化驗證獲重大進展：匿名作者發表代數幾何「奇異點解析」機器證明",
-        "type": "news",
-        "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
-      },
-      {
-        "content": "HashiCorp 發布了關於其 CI 系統的安全更新公告。這項更新對使用 HashiCorp CI 服務與工具進行自動化部署和持續整合的開發者至關重要，需留意相關安全性修補。",
-        "id": "news:https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-        "publishedAt": "2026-12-09T04:42:46.948Z",
-        "title": "HashiCorp CI 系統安全更新公告",
-        "type": "news",
-        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
-      },
-      {
-        "content": "GitHub 官方宣布，自 2027 年 2 月 1 日起，使用 Docker 的 Dependabot 自架執行器將需要 Docker Engine 23.0.0 或更新版本。這是一項重要的 breaking change，使用自架執行器的團隊需提前升級 Docker 環境。",
-        "id": "news:https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
-        "publishedAt": "2026-12-09T04:42:46.948Z",
-        "title": "Dependabot 自架執行器將強制要求 Docker 23 以上版本",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/"
-      },
-      {
-        "content": "GitHub 推出名為 gh secure 的免費命令列擴充功能，讓開發者能夠在一個指令內為公開儲存庫啟用核心安全設定，簡化倉庫資安防護流程。",
-        "id": "news:https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-        "publishedAt": "2026-12-09T04:42:46.948Z",
-        "title": "GitHub CLI 推出全新擴充功能 gh secure",
-        "type": "news",
-        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
-      },
       {
         "content": "Nano Banana 3 正式發布，為開發者與使用者在圖像生成與編輯中提供更精確的創作控制能力，提升多模態應用的輸出品質。",
         "id": "news:https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
@@ -956,303 +844,325 @@
         "title": "GitLab 發生提示詞注入並推送到各實例事件",
         "type": "news",
         "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+      },
+      {
+        "content": "OpenAI 正式推出旗艦模型 GPT-6.3 Astra。該模型專注於長時間自主軟體工程代理任務，具備連續一整天自主編程的能力，並在多項基準評測中維持頂級效能的同時，將任務執行成本降低至約原本的四分之一。對開發者而言，這代表構建大規模程式碼遷移、自動化架構重構與持續自主除錯系統的經濟效益大幅提升，能實質降低執行長程複雜開發任務的門檻與開銷。",
+        "id": "news:https://openai.com/index/introducing-gpt-6-3-astra",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "OpenAI 發布旗艦模型 GPT-6.3 Astra：主打全天候自主編程並降低四倍成本",
+        "type": "news",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      {
+        "content": "美國國會最新提出「TRACE 法案」，旨在防範網路威脅，但其條款引發開發社群強烈擔憂。該法案擬要求任何下載特定開源權重（Open-weight）大型語言模型的人員必須提供真實姓名等身分資訊。若該法案通過，將打破開源軟體與 AI 模型長期以來的自由分發慣例，大幅增加全球開發者、開源專案維護者與研究團隊取得開源模型的合規負擔與門檻。",
+        "id": "news:https://thenewstack.io/trace-act-chinese-open-weight",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "美國國會提出 TRACE 法案：擬規定下載開源權重 AI 模型需實名登記",
+        "type": "news",
+        "url": "https://thenewstack.io/trace-act-chinese-open-weight/"
+      },
+      {
+        "content": "Google 正式推出語音識別模型 Gemini Transcribe 1。該模型專注於提升真實世界音訊的轉錄準確度與穩健性，特別針對嘈雜背景、多人語音交疊與多語系混雜情境進行了架構優化。對於需要構建語音助理、音訊檢索以及自動化會議摘要管線的開發者來說，新模型提供了更高精準度且低錯誤率的底層語音基礎設施支援。",
+        "id": "news:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "Google 發布 Gemini Transcribe 1：專為複雜環境打造的語音轉錄模型",
+        "type": "news",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      },
+      {
+        "content": "隨著密碼學弱點披露與抗量子加密趨勢，主流瀏覽器預計自 2027 年 3 月起全面停止信任採用 P-256 演算法的憑證機構（CA）金鑰。Cloudflare 公布其網域防護與密碼學升級方案，將自動為託管網域過渡至更安全的憑證鏈。這項變更提醒所有維運工程師與架構師及早檢視內部系統與相依憑證，避免在瀏覽器強制淘汰時遭遇連線中斷。",
+        "id": "news:https://blog.cloudflare.com/pq-your-domain",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "應對 2027 年瀏覽器淘汰 P-256 憑證：Cloudflare 展開自動化密碼學升級",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/pq-your-domain/"
+      },
+      {
+        "content": "多數雲端安全檢測工具僅能在錯誤配置上線後告警，Cloudflare 推出全新 Cloud Workload Security 服務，主打事前預防機制。該工具能在 AWS、Google Cloud 與 Cloudflare 的 API 呼叫生效前進行原則審查（Policy check），主動阻斷包含高風險權限配置或錯誤暴露在外的 API 呼叫，協助 DevOps 與 SRE 團隊從源頭杜絕雲端架構的安全隱患。",
+        "id": "news:https://blog.cloudflare.com/introducing-cloud-workload-security",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "Cloudflare 推出 Cloud Workload Security：在雲端變更生效前攔截危險操作",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/"
+      },
+      {
+        "content": "GitHub 公開 11 月的系統可用性報告，詳述該月份內發生的五起造成平台服務效能降級的事故原因與復原流程。作為全球軟體專案託管、Actions 自動化與 Copilot 服務的核心平台，其底層系統的故障原因分析能協助仰賴 GitHub 作為主要 CI/CD 生產環境的工程團隊，更精確地規劃備援機制與自動重試容錯策略。",
+        "id": "news:https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "GitHub 發布 2026 年 11 月可用性報告：剖析五起重大效能降級事件",
+        "type": "news",
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"
+      },
+      {
+        "content": "GitHub 旗下 npmjs.com 於套件設定頁面新增「Organizations」管理專區。套件維護者現在可以直接檢視當前擁有該套件存取權限的所有組織，並具備隨時移除特定組織權限的能力。這項更新解決了開源套件在跨團隊協作或維護者交接時容易遺留過期權限的痛點，強化了 JavaScript/Node.js 生態系的供應鏈安全防禦能力。",
+        "id": "news:https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "npm 新增組織權限管理專區：套件維護者可隨時檢視並撤銷組織授權",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/"
+      },
+      {
+        "content": "GitHub 修正了 Copilot 使用量回報系統的計算邏輯。先前系統存在將 Copilot 代碼審查誤計為 Copilot 雲端代理活動的錯誤，此次更新同時修正了審查工作階段的計數規則，使每次審查僅計入一次。修正後團隊可能會看到雲端代理的使用量統計下降，這直接影響企業與開發團隊在分配 Copilot 預算與代理額度時的資源評估精準度。",
+        "id": "news:https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "GitHub 修正 Copilot 用量計算方式：明確拆分代碼審查與雲端代理統計",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
+      },
+      {
+        "content": "在自動化編程等複雜任務中，AI 代理常因測試未過或審查反饋而陷入重複修改與執行的迴圈，傳統日誌難以呈現這種多階段演進。本文深入探討如何結合 OpenTelemetry 分散式追蹤標準，追蹤代理在規劃、程式碼編輯、測試執行與反饋各階段的狀態變遷與 Token 消耗，協助工程團隊快速找出代理執行路徑中的效能瓶頸與非必要循環。",
+        "id": "news:https://cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "使用 OpenTelemetry 追蹤多階段 AI 代理工作流：定位重複執行與無效開銷",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/"
+      },
+      {
+        "content": "Mozilla 分享將安全導向大模型 GPT-6 Cyber 應用於 Firefox 瀏覽器代碼審查的實踐成果。在為期約三週的自動化分析中，該模型協助發現了 146 個潛在缺陷與安全漏洞，並由內部工程師逐一評估與審核修復方案。該案例展示了 AI 模型在龐大 C++/Rust 系統程式碼中進行輔助安全審計的具體工程流程，具有極高的自動化除錯借鑑價值。",
+        "id": "news:https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "Mozilla 實踐：藉助 GPT-6 Cyber 在三週內發現 146 個 Firefox 缺陷",
+        "type": "news",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      },
+      {
+        "content": "NextLM 團隊分享了一次替換排序模型的實戰經驗。團隊原本嘗試將現有排序器升級為參數量更大的 Nvidia Nemotron 3.5 Super VL，卻在生產測試中發現整體排名準確率與商業效能顯著惡化。文章深度分析了通用模型多模態特徵對專用任務的稀釋效應，以及單純依賴公開基準評測可能帶來的認知陷阱，強調針對特定業務建置專屬驗證集的不可替代性。",
+        "id": "news:https://thenewstack.io/nextlm-restricts-nemotron-ranking",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "模型越大不一定越好：NextLM 升級 Nvidia 模型的效能負優化踩坑記",
+        "type": "news",
+        "url": "https://thenewstack.io/nextlm-restricts-nemotron-ranking/"
+      },
+      {
+        "content": "針對當前大語言模型在 RLHF 階段常見的獎勵作弊（Reward Hacking）與訓練震盪等難題，研究團隊提出利用大規模演化策略（Evolution Strategies）進行模型微調的工程方法。該技術利用高並行計算進行黑箱參數探索，繞過傳統基於梯度的強化學習演算法限制。這項研究為從事模型訓練與對齊優化的 AI 工程師提供了一條更穩定且易於大規模擴展的新思路。",
+        "id": "news:https://arxiv.org/abs/2509.24372",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "大規模演化策略微調：跳脫強化學習框架的 LLM 後訓練新方向",
+        "type": "news",
+        "url": "https://arxiv.org/abs/2509.24372"
+      },
+      {
+        "content": "在處理超大規模 AI 資料集時，傳統透過磁碟中轉的拷貝方式往往面臨儲存容量與傳輸效率的雙重限制。技術團隊介紹了如何建構直接串流傳輸架構，實現由 Amazon S3 至 Hugging Face Buckets 的 PB 級資料高速同步。該文剖析了多段平行傳輸、記憶體緩衝區管控以及跨雲傳輸中應對頻寬限制的技術細節，是 MLOps 與資料基礎設施團隊的寶貴指南。",
+        "id": "news:https://huggingface.co/blog/hf-s3ream",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "PB 級資料跨雲串流遷移：從 Amazon S3 高效同步至 Hugging Face",
+        "type": "news",
+        "url": "https://huggingface.co/blog/hf-s3ream"
+      },
+      {
+        "content": "開源專案 Anneal 將現代互動式定理證明器 Lean 4 引入 Rust 程式驗證領域。藉由將 Rust 程式碼的語意對應至 Lean 4 的嚴謹數學框架中，開發者能夠針對關鍵函式、邊界條件與潛在 unsafe 操作撰寫數學證明，確保程式在邏輯與記憶體安全性上完全符合規範。這項工具為高安全性系統軟體、密碼學實作與核心基礎設施開發帶來了更強大的驗證手段。",
+        "id": "news:https://github.com/google/anneal",
+        "publishedAt": "2026-12-12T10:29:21.467Z",
+        "title": "Anneal：使用 Lean 4 對 Rust 程式進行形式化驗證的開源工具",
+        "type": "news",
+        "url": "https://github.com/google/anneal"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-11T10:07:50.888Z",
+      "generatedAt": "2026-12-12T10:29:21.467Z",
       "items": [
         {
-          "content": "Node.js 發布 v22.24.0 (Jod) LTS 版本，修復多項高風險安全性漏洞（包含 HTTP/2 與 TLS 相關的 CVE）。建議開發者與維運人員儘速升級，以確保應用程式與伺服器的資安防護。",
-          "degraded": false,
-          "domain": "frontend-backend",
-          "sourceCount": 1,
-          "sourceId": "gh-nodejs",
-          "sourceTitle": "2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95",
-          "sources": [
-            "gh-nodejs"
-          ],
-          "title": "Node.js 發布 v22.24.0 'Jod' LTS 安全更新",
-          "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
-          "weightedScore": 100
-        },
-        {
-          "content": "GitHub 發布 2026 年 5 月安全事件的完整審查結果，詳細說明根本原因、實際影響範圍以及官方所採取的改進與防範措施，有助於開發者了解相關基礎設施的安全性變化。",
+          "content": "OpenAI 正式推出旗艦模型 GPT-6.3 Astra。該模型專注於長時間自主軟體工程代理任務，具備連續一整天自主編程的能力，並在多項基準評測中維持頂級效能的同時，將任務執行成本降低至約原本的四分之一。對開發者而言，這代表構建大規模程式碼遷移、自動化架構重構與持續自主除錯系統的經濟效益大幅提升，能實質降低執行長程複雜開發任務的門檻與開銷。",
           "degraded": false,
           "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-blog-ai-ml",
-          "sourceTitle": "Update on the May 2026 GitHub security incident",
+          "sourceCount": 3,
+          "sourceId": "hn",
+          "sourceTitle": "GPT-6.3 Astra",
           "sources": [
-            "github-blog-ai-ml"
+            "github-changelog-copilot",
+            "hn",
+            "openai-blog"
           ],
-          "title": "GitHub 公布 2026 年 5 月安全事件調查報告",
-          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-          "weightedScore": 100
+          "title": "OpenAI 發布旗艦模型 GPT-6.3 Astra：主打全天候自主編程並降低四倍成本",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "weightedScore": 1553
         },
         {
-          "content": "Grafana 官方宣布推出專為系統觀測（Observability）設計的開源權重模型，協助開發者與維運團隊在日誌分析與效能監控中導入 AI 能力。",
+          "content": "美國國會最新提出「TRACE 法案」，旨在防範網路威脅，但其條款引發開發社群強烈擔憂。該法案擬要求任何下載特定開源權重（Open-weight）大型語言模型的人員必須提供真實姓名等身分資訊。若該法案通過，將打破開源軟體與 AI 模型長期以來的自由分發慣例，大幅增加全球開發者、開源專案維護者與研究團隊取得開源模型的合規負擔與門檻。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Grafana introduces open-weight models for Observability",
+          "sourceId": "thenewstack",
+          "sourceTitle": "The TRACE Act aims at Chinese hackers. It would hit cheap open-weight AI.",
           "sources": [
-            "hn"
+            "thenewstack"
           ],
-          "title": "Grafana 推出用於系統觀測的開源權重模型",
-          "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-          "weightedScore": 288
+          "title": "美國國會提出 TRACE 法案：擬規定下載開源權重 AI 模型需實名登記",
+          "url": "https://thenewstack.io/trace-act-chinese-open-weight/",
+          "weightedScore": 50
         },
         {
-          "content": "Anthropic 官方宣布新措施，嘗試阻止旗下 AI 模型 Claude 被用於自動化漏洞挖掘與破解資安系統，以防範模型遭到惡意濫用。",
+          "content": "Google 正式推出語音識別模型 Gemini Transcribe 1。該模型專注於提升真實世界音訊的轉錄準確度與穩健性，特別針對嘈雜背景、多人語音交疊與多語系混雜情境進行了架構優化。對於需要構建語音助理、音訊檢索以及自動化會議摘要管線的開發者來說，新模型提供了更高精準度且低錯誤率的底層語音基礎設施支援。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Anthropic tries to block Claude from being used to crack security systems",
+          "sourceTitle": "Gemini Transcribe 1",
           "sources": [
             "hn"
           ],
-          "title": "Anthropic 採取措施防止 Claude 用於破解安全系統",
-          "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-          "weightedScore": 235
+          "title": "Google 發布 Gemini Transcribe 1：專為複雜環境打造的語音轉錄模型",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "weightedScore": 583
         },
         {
-          "content": "美國國會提出針對前沿 AI 發展的聯邦監督法案（PDF 文件），未來可能對大型 AI 模型的開發、部署與合規義務帶來直接影響。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "sources": [
-            "hn"
-          ],
-          "title": "美國提出前沿 AI 聯邦監督法案",
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "weightedScore": 438
-        },
-        {
-          "content": "Cloudflare 官方公告因外部政策或合規要求，被迫自比利時撤回 1.1.1.1 公共 DNS 服務，影響當地開發者與用戶的網路連線設定。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 2,
-          "sourceId": "hn",
-          "sourceTitle": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-          "sources": [
-            "cloudflare-blog",
-            "hn"
-          ],
-          "title": "Cloudflare 強制撤回比利時的 1.1.1.1 服務",
-          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-          "weightedScore": 1252
-        },
-        {
-          "content": "GitHub 宣布在 Copilot CLI、Copilot App、VS Code 及 Copilot SDK 中推出「程式化工具呼叫」（Programmatic tool calling）公開預覽，讓開發者能更彈性地整合 AI 輔助工作流程。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Programmatic tool calling in GitHub Copilot",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub Copilot 推出程式化工具呼叫預覽",
-          "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-          "weightedScore": 100
-        },
-        {
-          "content": "GitHub 宣布 Issue 產出物（Issue artifacts）功能正式推出（GA），提供開發者直接在 Issue 中附加 AI 代理產出的成果、研究紀錄及視覺化內容的空間。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Issue artifacts are now generally available",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub Issue 產出物功能正式發布 (GA)",
-          "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
-          "weightedScore": 100
-        },
-        {
-          "content": "Cloudflare 分享其 Artifacts 服務擴展至超過 4000 萬個 Git 儲存庫的技術挑戰與架構學習，探討 AI 程式碼代理如何驅動巨量儲存庫的成長。",
+          "content": "隨著密碼學弱點披露與抗量子加密趨勢，主流瀏覽器預計自 2027 年 3 月起全面停止信任採用 P-256 演算法的憑證機構（CA）金鑰。Cloudflare 公布其網域防護與密碼學升級方案，將自動為託管網域過渡至更安全的憑證鏈。這項變更提醒所有維運工程師與架構師及早檢視內部系統與相依憑證，避免在瀏覽器強制淘汰時遭遇連線中斷。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "cloudflare-blog",
-          "sourceTitle": "What we learned from scaling Git to 40 million repos in 3 months",
+          "sourceTitle": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
           "sources": [
             "cloudflare-blog"
           ],
-          "title": "Cloudflare 擴展 Git 至 4000 萬儲存庫經驗",
-          "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+          "title": "應對 2027 年瀏覽器淘汰 P-256 憑證：Cloudflare 展開自動化密碼學升級",
+          "url": "https://blog.cloudflare.com/pq-your-domain/",
           "weightedScore": 50
         },
         {
-          "content": "針對 19 款大語言模型進行 AGENTS.md 相容性測試，評估其在減少 AI 產生冗長無用程式碼（AI-slop）方面的表現與實際效果。",
+          "content": "多數雲端安全檢測工具僅能在錯誤配置上線後告警，Cloudflare 推出全新 Cloud Workload Security 服務，主打事前預防機制。該工具能在 AWS、Google Cloud 與 Cloudflare 的 API 呼叫生效前進行原則審查（Policy check），主動阻斷包含高風險權限配置或錯誤暴露在外的 API 呼叫，協助 DevOps 與 SRE 團隊從源頭杜絕雲端架構的安全隱患。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "cloudflare-blog",
+          "sourceTitle": "Introducing Cloud Workload Security: A policy check before cloud changes",
+          "sources": [
+            "cloudflare-blog"
+          ],
+          "title": "Cloudflare 推出 Cloud Workload Security：在雲端變更生效前攔截危險操作",
+          "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+          "weightedScore": 50
+        },
+        {
+          "content": "GitHub 公開 11 月的系統可用性報告，詳述該月份內發生的五起造成平台服務效能降級的事故原因與復原流程。作為全球軟體專案託管、Actions 自動化與 Copilot 服務的核心平台，其底層系統的故障原因分析能協助仰賴 GitHub 作為主要 CI/CD 生產環境的工程團隊，更精確地規劃備援機制與自動重試容錯策略。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-blog-ai-ml",
+          "sourceTitle": "GitHub availability report: November 2026",
+          "sources": [
+            "github-blog-ai-ml"
+          ],
+          "title": "GitHub 發布 2026 年 11 月可用性報告：剖析五起重大效能降級事件",
+          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+          "weightedScore": 100
+        },
+        {
+          "content": "GitHub 旗下 npmjs.com 於套件設定頁面新增「Organizations」管理專區。套件維護者現在可以直接檢視當前擁有該套件存取權限的所有組織，並具備隨時移除特定組織權限的能力。這項更新解決了開源套件在跨團隊協作或維護者交接時容易遺留過期權限的痛點，強化了 JavaScript/Node.js 生態系的供應鏈安全防禦能力。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "View and remove organization access to your npm packages",
+          "sources": [
+            "github-changelog-copilot"
+          ],
+          "title": "npm 新增組織權限管理專區：套件維護者可隨時檢視並撤銷組織授權",
+          "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+          "weightedScore": 100
+        },
+        {
+          "content": "GitHub 修正了 Copilot 使用量回報系統的計算邏輯。先前系統存在將 Copilot 代碼審查誤計為 Copilot 雲端代理活動的錯誤，此次更新同時修正了審查工作階段的計數規則，使每次審查僅計入一次。修正後團隊可能會看到雲端代理的使用量統計下降，這直接影響企業與開發團隊在分配 Copilot 預算與代理額度時的資源評估精準度。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "Improvements to GitHub Copilot usage reporting",
+          "sources": [
+            "github-changelog-copilot"
+          ],
+          "title": "GitHub 修正 Copilot 用量計算方式：明確拆分代碼審查與雲端代理統計",
+          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+          "weightedScore": 100
+        },
+        {
+          "content": "在自動化編程等複雜任務中，AI 代理常因測試未過或審查反饋而陷入重複修改與執行的迴圈，傳統日誌難以呈現這種多階段演進。本文深入探討如何結合 OpenTelemetry 分散式追蹤標準，追蹤代理在規劃、程式碼編輯、測試執行與反饋各階段的狀態變遷與 Token 消耗，協助工程團隊快速找出代理執行路徑中的效能瓶頸與非必要循環。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "cncf-blog",
+          "sourceTitle": "How to trace multi-stage AI agent workflows with OpenTelemetry",
+          "sources": [
+            "cncf-blog"
+          ],
+          "title": "使用 OpenTelemetry 追蹤多階段 AI 代理工作流：定位重複執行與無效開銷",
+          "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
+          "weightedScore": 100
+        },
+        {
+          "content": "Mozilla 分享將安全導向大模型 GPT-6 Cyber 應用於 Firefox 瀏覽器代碼審查的實踐成果。在為期約三週的自動化分析中，該模型協助發現了 146 個潛在缺陷與安全漏洞，並由內部工程師逐一評估與審核修復方案。該案例展示了 AI 模型在龐大 C++/Rust 系統程式碼中進行輔助安全審計的具體工程流程，具有極高的自動化除錯借鑑價值。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "openai-blog",
+          "sourceTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "sources": [
+            "openai-blog"
+          ],
+          "title": "Mozilla 實踐：藉助 GPT-6 Cyber 在三週內發現 146 個 Firefox 缺陷",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "weightedScore": 100
+        },
+        {
+          "content": "NextLM 團隊分享了一次替換排序模型的實戰經驗。團隊原本嘗試將現有排序器升級為參數量更大的 Nvidia Nemotron 3.5 Super VL，卻在生產測試中發現整體排名準確率與商業效能顯著惡化。文章深度分析了通用模型多模態特徵對專用任務的稀釋效應，以及單純依賴公開基準評測可能帶來的認知陷阱，強調針對特定業務建置專屬驗證集的不可替代性。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "thenewstack",
+          "sourceTitle": "NextLM switched to a bigger Nvidia AI model — and performance got worse",
+          "sources": [
+            "thenewstack"
+          ],
+          "title": "模型越大不一定越好：NextLM 升級 Nvidia 模型的效能負優化踩坑記",
+          "url": "https://thenewstack.io/nextlm-restricts-nemotron-ranking/",
+          "weightedScore": 50
+        },
+        {
+          "content": "針對當前大語言模型在 RLHF 階段常見的獎勵作弊（Reward Hacking）與訓練震盪等難題，研究團隊提出利用大規模演化策略（Evolution Strategies）進行模型微調的工程方法。該技術利用高並行計算進行黑箱參數探索，繞過傳統基於梯度的強化學習演算法限制。這項研究為從事模型訓練與對齊優化的 AI 工程師提供了一條更穩定且易於大規模擴展的新思路。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "lobsters-ai",
-          "sourceTitle": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+          "sourceTitle": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
           "sources": [
             "lobsters-ai"
           ],
-          "title": "測試 19 款 LLM 對 AGENTS.md 相容性",
-          "url": "https://blog.goose.love/posts/agents-md-benchmarks/",
+          "title": "大規模演化策略微調：跳脫強化學習框架的 LLM 後訓練新方向",
+          "url": "https://arxiv.org/abs/2509.24372",
           "weightedScore": 100
         },
         {
-          "content": "Adobe 資深軟體工程師在 KubeCon 發表關於 KWOK（Kubernetes WithOut Kubelet）的深入應用與 CI 測試模式，探討如何利用虛擬節點進行高效能的叢集測試。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "cncf-blog",
-          "sourceTitle": "More than fake nodes: Who uses KWOK and how",
-          "sources": [
-            "cncf-blog"
-          ],
-          "title": "深入解析 KWOK 虛擬節點與 CI 測試模式",
-          "url": "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/",
-          "weightedScore": 100
-        },
-        {
-          "content": "Linkerd 推出 federated anchors 功能，旨在簡化微服務架構下的多叢集信任建立與憑證輪替流程，提升服務網格的安全韌性。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "cncf-blog",
-          "sourceTitle": "Federated anchors: Simplifying Linkerd multicluster trust and certificate rotation",
-          "sources": [
-            "cncf-blog"
-          ],
-          "title": "Linkerd 簡化多叢集信任與憑證輪替機制",
-          "url": "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/",
-          "weightedScore": 100
-        },
-        {
-          "content": "這是一項來自社群的創新技術發表，介紹名為 Theta 的基礎模型，其訓練方式跳過傳統文本，直接對神經網路權重進行訓練與分析，具備高技術探索價值。",
+          "content": "在處理超大規模 AI 資料集時，傳統透過磁碟中轉的拷貝方式往往面臨儲存容量與傳輸效率的雙重限制。技術團隊介紹了如何建構直接串流傳輸架構，實現由 Amazon S3 至 Hugging Face Buckets 的 PB 級資料高速同步。該文剖析了多段平行傳輸、記憶體緩衝區管控以及跨雲傳輸中應對頻寬限制的技術細節，是 MLOps 與資料基礎設施團隊的寶貴指南。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Theta – A foundation model trained on neural network weights directly",
+          "sourceId": "huggingface-blog",
+          "sourceTitle": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "sources": [
-            "hn"
+            "huggingface-blog"
           ],
-          "title": "Theta：直接以神經網路權重訓練的基礎模型",
-          "url": "https://weightspacelabs.ai/theta/",
-          "weightedScore": 600
+          "title": "PB 級資料跨雲串流遷移：從 Amazon S3 高效同步至 Hugging Face",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "weightedScore": 100
         },
         {
-          "content": "報導指出 GitLab 發生了將提示詞注入（prompt injection）推送到各個執行個體的資安事件，引發社群對 AI 整合安全性的高度關注與討論。",
+          "content": "開源專案 Anneal 將現代互動式定理證明器 Lean 4 引入 Rust 程式驗證領域。藉由將 Rust 程式碼的語意對應至 Lean 4 的嚴謹數學框架中，開發者能夠針對關鍵函式、邊界條件與潛在 unsafe 操作撰寫數學證明，確保程式在邏輯與記憶體安全性上完全符合規範。這項工具為高安全性系統軟體、密碼學實作與核心基礎設施開發帶來了更強大的驗證手段。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "GitLab pushes a prompt injection to every instance",
+          "sourceTitle": "Anneal – Formal verification for Rust programs in Lean 4",
           "sources": [
             "hn"
           ],
-          "title": "GitLab 發生提示詞注入並推送到各實例事件",
-          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-          "weightedScore": 629
+          "title": "Anneal：使用 Lean 4 對 Rust 程式進行形式化驗證的開源工具",
+          "url": "https://github.com/google/anneal",
+          "weightedScore": 772
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-10-27T23:43:50.988Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Python's experimental JIT to be removed",
-      "url": "https://lwn.net/SubscriberLink/1102102/0c00e4d550f25f8c"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-27T23:43:50.988Z",
-      "sourceId": "hn",
-      "sources": [
-        "deepmind-blog",
-        "hn"
-      ],
-      "title": "Genie 4",
-      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-27T23:43:50.988Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "GitHub Copilot supports server-to-server authentication",
-      "url": "https://github.blog/changelog/2026-10-27-github-copilot-supports-server-to-server-authentication"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-27T23:43:50.988Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "GitHub Copilot assisted permissions generally available",
-      "url": "https://github.blog/changelog/2026-10-26-github-copilot-assisted-permissions-generally-available"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-27T23:43:50.988Z",
-      "sourceId": "kubernetes-blog",
-      "sources": [
-        "kubernetes-blog"
-      ],
-      "title": "Announcing the Workload Conformance Working Group",
-      "url": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-27T23:43:50.988Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "Build specialized multimodal models with LFM3",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-27T23:43:50.988Z",
-      "sourceId": "lobsters-ai",
-      "sources": [
-        "lobsters-ai"
-      ],
-      "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
-      "url": "https://projectzero.google/2026/10/fuzzing-v-AI.html"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-27T23:43:50.988Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "Debunking Cohere's claim of Qwen 3.8 Flash Next uploading to Alibaba remote URL",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1xgopmj/debunking_coheres_claim_of_qwen_38_flash_next"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-10-27T23:43:50.988Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Ghostty 1.4",
-      "url": "https://ghostty.org/docs/install/release-notes/1-4-0"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-10-28T23:58:45.944Z",
@@ -6585,6 +6495,148 @@
       ],
       "title": "GitLab pushes a prompt injection to every instance",
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "hn",
+      "sources": [
+        "github-changelog-copilot",
+        "hn",
+        "openai-blog"
+      ],
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "The TRACE Act aims at Chinese hackers. It would hit cheap open-weight AI.",
+      "url": "https://thenewstack.io/trace-act-chinese-open-weight"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "cloudflare-blog",
+      "sources": [
+        "cloudflare-blog"
+      ],
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "url": "https://blog.cloudflare.com/pq-your-domain"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "cloudflare-blog",
+      "sources": [
+        "cloudflare-blog"
+      ],
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "github-blog-ai-ml",
+      "sources": [
+        "github-blog-ai-ml"
+      ],
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "View and remove organization access to your npm packages",
+      "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
+      "url": "https://cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "openai-blog",
+      "sources": [
+        "openai-blog"
+      ],
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "NextLM switched to a bigger Nvidia AI model — and performance got worse",
+      "url": "https://thenewstack.io/nextlm-restricts-nemotron-ranking"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "lobsters-ai",
+      "sources": [
+        "lobsters-ai"
+      ],
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2509.24372"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-12T10:29:21.467Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal"
     }
   ]
 }
