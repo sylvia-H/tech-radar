@@ -558,101 +558,13 @@
     }
   },
   "lastBoardPushAt": "2026-12-14T08:57:51.445Z",
-  "lastNewsPushAt": "2026-12-14T08:57:51.445Z",
+  "lastNewsPushAt": "2026-12-15T14:57:36.669Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-12-14T08:57:51.445Z",
       "summary": "本次綜合榜首為 stablyai/orca，共有 6 個新進、2 個竄升與 1 個下降，其中新進與竄升集中於 AI 6 個及前後端 2 個領域。"
     },
     "feed": [
-      {
-        "content": "Google 正式推出語音識別模型 Gemini Transcribe 1。該模型專注於提升真實世界音訊的轉錄準確度與穩健性，特別針對嘈雜背景、多人語音交疊與多語系混雜情境進行了架構優化。對於需要構建語音助理、音訊檢索以及自動化會議摘要管線的開發者來說，新模型提供了更高精準度且低錯誤率的底層語音基礎設施支援。",
-        "id": "news:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-        "publishedAt": "2026-12-12T10:29:21.467Z",
-        "title": "Google 發布 Gemini Transcribe 1：專為複雜環境打造的語音轉錄模型",
-        "type": "news",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
-      },
-      {
-        "content": "隨著密碼學弱點披露與抗量子加密趨勢，主流瀏覽器預計自 2027 年 3 月起全面停止信任採用 P-256 演算法的憑證機構（CA）金鑰。Cloudflare 公布其網域防護與密碼學升級方案，將自動為託管網域過渡至更安全的憑證鏈。這項變更提醒所有維運工程師與架構師及早檢視內部系統與相依憑證，避免在瀏覽器強制淘汰時遭遇連線中斷。",
-        "id": "news:https://blog.cloudflare.com/pq-your-domain",
-        "publishedAt": "2026-12-12T10:29:21.467Z",
-        "title": "應對 2027 年瀏覽器淘汰 P-256 憑證：Cloudflare 展開自動化密碼學升級",
-        "type": "news",
-        "url": "https://blog.cloudflare.com/pq-your-domain/"
-      },
-      {
-        "content": "多數雲端安全檢測工具僅能在錯誤配置上線後告警，Cloudflare 推出全新 Cloud Workload Security 服務，主打事前預防機制。該工具能在 AWS、Google Cloud 與 Cloudflare 的 API 呼叫生效前進行原則審查（Policy check），主動阻斷包含高風險權限配置或錯誤暴露在外的 API 呼叫，協助 DevOps 與 SRE 團隊從源頭杜絕雲端架構的安全隱患。",
-        "id": "news:https://blog.cloudflare.com/introducing-cloud-workload-security",
-        "publishedAt": "2026-12-12T10:29:21.467Z",
-        "title": "Cloudflare 推出 Cloud Workload Security：在雲端變更生效前攔截危險操作",
-        "type": "news",
-        "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/"
-      },
-      {
-        "content": "GitHub 公開 11 月的系統可用性報告，詳述該月份內發生的五起造成平台服務效能降級的事故原因與復原流程。作為全球軟體專案託管、Actions 自動化與 Copilot 服務的核心平台，其底層系統的故障原因分析能協助仰賴 GitHub 作為主要 CI/CD 生產環境的工程團隊，更精確地規劃備援機制與自動重試容錯策略。",
-        "id": "news:https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
-        "publishedAt": "2026-12-12T10:29:21.467Z",
-        "title": "GitHub 發布 2026 年 11 月可用性報告：剖析五起重大效能降級事件",
-        "type": "news",
-        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"
-      },
-      {
-        "content": "GitHub 旗下 npmjs.com 於套件設定頁面新增「Organizations」管理專區。套件維護者現在可以直接檢視當前擁有該套件存取權限的所有組織，並具備隨時移除特定組織權限的能力。這項更新解決了開源套件在跨團隊協作或維護者交接時容易遺留過期權限的痛點，強化了 JavaScript/Node.js 生態系的供應鏈安全防禦能力。",
-        "id": "news:https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages",
-        "publishedAt": "2026-12-12T10:29:21.467Z",
-        "title": "npm 新增組織權限管理專區：套件維護者可隨時檢視並撤銷組織授權",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/"
-      },
-      {
-        "content": "GitHub 修正了 Copilot 使用量回報系統的計算邏輯。先前系統存在將 Copilot 代碼審查誤計為 Copilot 雲端代理活動的錯誤，此次更新同時修正了審查工作階段的計數規則，使每次審查僅計入一次。修正後團隊可能會看到雲端代理的使用量統計下降，這直接影響企業與開發團隊在分配 Copilot 預算與代理額度時的資源評估精準度。",
-        "id": "news:https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-        "publishedAt": "2026-12-12T10:29:21.467Z",
-        "title": "GitHub 修正 Copilot 用量計算方式：明確拆分代碼審查與雲端代理統計",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
-      },
-      {
-        "content": "在自動化編程等複雜任務中，AI 代理常因測試未過或審查反饋而陷入重複修改與執行的迴圈，傳統日誌難以呈現這種多階段演進。本文深入探討如何結合 OpenTelemetry 分散式追蹤標準，追蹤代理在規劃、程式碼編輯、測試執行與反饋各階段的狀態變遷與 Token 消耗，協助工程團隊快速找出代理執行路徑中的效能瓶頸與非必要循環。",
-        "id": "news:https://cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry",
-        "publishedAt": "2026-12-12T10:29:21.467Z",
-        "title": "使用 OpenTelemetry 追蹤多階段 AI 代理工作流：定位重複執行與無效開銷",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/"
-      },
-      {
-        "content": "Mozilla 分享將安全導向大模型 GPT-6 Cyber 應用於 Firefox 瀏覽器代碼審查的實踐成果。在為期約三週的自動化分析中，該模型協助發現了 146 個潛在缺陷與安全漏洞，並由內部工程師逐一評估與審核修復方案。該案例展示了 AI 模型在龐大 C++/Rust 系統程式碼中進行輔助安全審計的具體工程流程，具有極高的自動化除錯借鑑價值。",
-        "id": "news:https://openai.com/business/customer-stories/mozilla-firefox-security",
-        "publishedAt": "2026-12-12T10:29:21.467Z",
-        "title": "Mozilla 實踐：藉助 GPT-6 Cyber 在三週內發現 146 個 Firefox 缺陷",
-        "type": "news",
-        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-      },
-      {
-        "content": "NextLM 團隊分享了一次替換排序模型的實戰經驗。團隊原本嘗試將現有排序器升級為參數量更大的 Nvidia Nemotron 3.5 Super VL，卻在生產測試中發現整體排名準確率與商業效能顯著惡化。文章深度分析了通用模型多模態特徵對專用任務的稀釋效應，以及單純依賴公開基準評測可能帶來的認知陷阱，強調針對特定業務建置專屬驗證集的不可替代性。",
-        "id": "news:https://thenewstack.io/nextlm-restricts-nemotron-ranking",
-        "publishedAt": "2026-12-12T10:29:21.467Z",
-        "title": "模型越大不一定越好：NextLM 升級 Nvidia 模型的效能負優化踩坑記",
-        "type": "news",
-        "url": "https://thenewstack.io/nextlm-restricts-nemotron-ranking/"
-      },
-      {
-        "content": "針對當前大語言模型在 RLHF 階段常見的獎勵作弊（Reward Hacking）與訓練震盪等難題，研究團隊提出利用大規模演化策略（Evolution Strategies）進行模型微調的工程方法。該技術利用高並行計算進行黑箱參數探索，繞過傳統基於梯度的強化學習演算法限制。這項研究為從事模型訓練與對齊優化的 AI 工程師提供了一條更穩定且易於大規模擴展的新思路。",
-        "id": "news:https://arxiv.org/abs/2509.24372",
-        "publishedAt": "2026-12-12T10:29:21.467Z",
-        "title": "大規模演化策略微調：跳脫強化學習框架的 LLM 後訓練新方向",
-        "type": "news",
-        "url": "https://arxiv.org/abs/2509.24372"
-      },
-      {
-        "content": "在處理超大規模 AI 資料集時，傳統透過磁碟中轉的拷貝方式往往面臨儲存容量與傳輸效率的雙重限制。技術團隊介紹了如何建構直接串流傳輸架構，實現由 Amazon S3 至 Hugging Face Buckets 的 PB 級資料高速同步。該文剖析了多段平行傳輸、記憶體緩衝區管控以及跨雲傳輸中應對頻寬限制的技術細節，是 MLOps 與資料基礎設施團隊的寶貴指南。",
-        "id": "news:https://huggingface.co/blog/hf-s3ream",
-        "publishedAt": "2026-12-12T10:29:21.467Z",
-        "title": "PB 級資料跨雲串流遷移：從 Amazon S3 高效同步至 Hugging Face",
-        "type": "news",
-        "url": "https://huggingface.co/blog/hf-s3ream"
-      },
       {
         "content": "開源專案 Anneal 將現代互動式定理證明器 Lean 4 引入 Rust 程式驗證領域。藉由將 Rust 程式碼的語意對應至 Lean 4 的嚴謹數學框架中，開發者能夠針對關鍵函式、邊界條件與潛在 unsafe 操作撰寫數學證明，確保程式在邏輯與記憶體安全性上完全符合規範。這項工具為高安全性系統軟體、密碼學實作與核心基礎設施開發帶來了更強大的驗證手段。",
         "id": "news:https://github.com/google/anneal",
@@ -956,366 +868,257 @@
         "title": "Apple Silicon Linux 進展：M4 晶片支援 Vulkan 1.4 與 Gravity Linux 發布",
         "type": "news",
         "url": "https://gravitylinux.org/blog/m4-release/"
+      },
+      {
+        "content": "DeepSeek 發布了全新版本 DeepSeek-v4.1-Flash-1214 模型，為開發者帶來更高效能與更快的推論速度，適合各種 AI 應用場景。",
+        "id": "news:https://api-docs.deepseek.com/zh-cn/updates",
+        "publishedAt": "2026-12-15T14:57:36.669Z",
+        "title": "DeepSeek-v4.1-Flash-1214 模型正式發布",
+        "type": "news",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+      },
+      {
+        "content": "HashiCorp 的 HCP Terraform 服務在週末發生故障後，至今仍處於停機狀態，影響依賴該平台進行雲端基礎設施管理的開發團隊。",
+        "id": "news:https://status.hashicorp.com/",
+        "publishedAt": "2026-12-15T14:57:36.669Z",
+        "title": "HashiCorp HCP Terraform 經歷週末後仍持續當機",
+        "type": "news",
+        "url": "https://status.hashicorp.com"
+      },
+      {
+        "content": "Google 正式推出 Gemini Agent，讓開發者能夠建構更具自主性與複雜工作流程的 AI 應用程式，提升自動化處理能力。",
+        "id": "news:https://gemini.google/overview/agent",
+        "publishedAt": "2026-12-15T14:57:36.669Z",
+        "title": "Google 發布 Gemini Agent 智慧代理服務",
+        "type": "news",
+        "url": "https://gemini.google/overview/agent/"
+      },
+      {
+        "content": "針對影響開源 AI 模型取得與部署的監管政策，社群發起連署呼籲，反對強制要求開源模型進行身分檢查，以維護開發者生態自由。",
+        "id": "news:https://osaidefense.org/campaigns/stop-the-trace-act",
+        "publishedAt": "2026-12-15T14:57:36.669Z",
+        "title": "呼籲美國國會反對開源模型身分驗證審查",
+        "type": "news",
+        "url": "https://osaidefense.org/campaigns/stop-the-trace-act/"
+      },
+      {
+        "content": "GitHub 現已支援開發者透過 REST API 直接觸發 Dependabot 版本更新，方便整合至自動化工作流程與 CI/CD 管線中。",
+        "id": "news:https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga",
+        "publishedAt": "2026-12-15T14:57:36.669Z",
+        "title": "GitHub 支援透過 REST API 觸發 Dependabot 版本更新",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/"
+      },
+      {
+        "content": "npm 預定於 2027 年 2 月 28 日終止支援以略過雙重認證的細粒度存取權杖進行直接發布，屆時此類權杖將自動過期，開發者需配合調整發布流程。",
+        "id": "news:https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
+        "publishedAt": "2026-12-15T14:57:36.669Z",
+        "title": "npm 將終止使用略過 2FA 的授權權杖進行直接發布",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+      },
+      {
+        "content": "GitHub 套件防火牆功能擴展，現在除了 npm 套件外，也能針對從 PyPI 拉取的 Python 套件進行企業安全政策檢查。",
+        "id": "news:https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
+        "publishedAt": "2026-12-15T14:57:36.669Z",
+        "title": "GitHub 套件防火牆現已支援 Python 套件",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/"
+      },
+      {
+        "content": "Cloudflare Magic Transit 的可程式化流量防護現已正式全面上市，允許開發者透過經驗證的 C 程式過濾自訂 UDP 流量，安全地將規則部署至各類應用中。",
+        "id": "news:https://blog.cloudflare.com/programmable-flow-protection-ga",
+        "publishedAt": "2026-12-15T14:57:36.669Z",
+        "title": "Cloudflare 可程式化流量防護功能正式全面上市",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+      },
+      {
+        "content": "探討在雲原生技術中實作安全營運模型的理念，指出隨著代理型 AI 的邊界問題浮現，平台必須對 AI 代理所執行的操作負起監督與約束責任。",
+        "id": "news:https://cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do",
+        "publishedAt": "2026-12-15T14:57:36.669Z",
+        "title": "平台架構必須納入 AI 代理行為的安全考量",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/"
+      },
+      {
+        "content": "針對許多長期將 NGINX 作為 Kubernetes 入口網站的團隊，探討遵照 CNCF 建議從 Ingress API 轉移至 Gateway API 時可延續的設定與未來的架構演進。",
+        "id": "news:https://cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next",
+        "publishedAt": "2026-12-15T14:57:36.669Z",
+        "title": "從 NGINX 轉換至 Kubernetes Gateway API 的實務指南",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/"
+      },
+      {
+        "content": "深入探討訂票平台 tiket.com 如何因應龐大的飯店與機票動態資料處理需求，將資料層從 Postgres 替換為 ScyllaDB，實現數百倍的寫入效能提升。",
+        "id": "news:https://thenewstack.io/tiket-postgres-scylladb-migration",
+        "publishedAt": "2026-12-15T14:57:36.669Z",
+        "title": "寫入延遲降低 200 倍：tiket.com 換用 ScyllaDB",
+        "type": "news",
+        "url": "https://thenewstack.io/tiket-postgres-scylladb-migration/"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-14T08:57:51.445Z",
+      "generatedAt": "2026-12-15T14:57:36.669Z",
       "items": [
         {
-          "content": "GitHub 宣布 Copilot 內的圖像生成功能正式全面推出（GA）。開發者現在可以直接在 Copilot Chat 對話框中以自然語言描述所需圖片，系統將直接生成可應用於專案中的圖檔，進一步將視覺資源產製工作流無縫整合至日常開發環境中。",
+          "content": "DeepSeek 發布了全新版本 DeepSeek-v4.1-Flash-1214 模型，為開發者帶來更高效能與更快的推論速度，適合各種 AI 應用場景。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "DeepSeek-v4.1-Flash-1214",
+          "sources": [
+            "hn"
+          ],
+          "title": "DeepSeek-v4.1-Flash-1214 模型正式發布",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "weightedScore": 2267
+        },
+        {
+          "content": "HashiCorp 的 HCP Terraform 服務在週末發生故障後，至今仍處於停機狀態，影響依賴該平台進行雲端基礎設施管理的開發團隊。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "HashiCorp HCP Terraform is still down after the weekend",
+          "sources": [
+            "hn"
+          ],
+          "title": "HashiCorp HCP Terraform 經歷週末後仍持續當機",
+          "url": "https://status.hashicorp.com",
+          "weightedScore": 679
+        },
+        {
+          "content": "Google 正式推出 Gemini Agent，讓開發者能夠建構更具自主性與複雜工作流程的 AI 應用程式，提升自動化處理能力。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Gemini Agent",
+          "sources": [
+            "hn"
+          ],
+          "title": "Google 發布 Gemini Agent 智慧代理服務",
+          "url": "https://gemini.google/overview/agent/",
+          "weightedScore": 587
+        },
+        {
+          "content": "針對影響開源 AI 模型取得與部署的監管政策，社群發起連署呼籲，反對強制要求開源模型進行身分檢查，以維護開發者生態自由。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Tell Congress: No ID Checks for Open Models",
+          "sources": [
+            "hn"
+          ],
+          "title": "呼籲美國國會反對開源模型身分驗證審查",
+          "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+          "weightedScore": 516
+        },
+        {
+          "content": "GitHub 現已支援開發者透過 REST API 直接觸發 Dependabot 版本更新，方便整合至自動化工作流程與 CI/CD 管線中。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Image generation in GitHub Copilot is generally available",
+          "sourceTitle": "Trigger Dependabot version updates with the REST API",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "GitHub Copilot 正式支援圖像生成功能，可在聊天介面直接生成專案圖片",
-          "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+          "title": "GitHub 支援透過 REST API 觸發 Dependabot 版本更新",
+          "url": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/",
           "weightedScore": 100
         },
         {
-          "content": "DeepMind 發布 AlphaFold Kinome，致力於繪製細胞內部激酶（Kinome）的結構與傳遞網絡。該成果透過蛋白質結構預測技術解析細胞複雜的生化信號迴路，為生物計算、疾病機轉理解以及後續標靶藥物研發提供了高精度的計算結構資料集。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 2,
-          "sourceId": "hn",
-          "sourceTitle": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-          "sources": [
-            "deepmind-blog",
-            "hn"
-          ],
-          "title": "DeepMind 推出 AlphaFold Kinome，全面繪製細胞激酶網絡結構",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-          "weightedScore": 422
-        },
-        {
-          "content": "Allen Institute for AI（Ai2）宣布將利用 Google Cloud TPU 算力集群來訓練下一代完全開源的大型語言模型 OLMo。這項合作展示了開源基礎架構在跨硬體生態系（非 GPU 架構）的大規模訓練實踐，有助於推動模型訓練開源技術與算力多元化。",
+          "content": "npm 預定於 2027 年 2 月 28 日終止支援以略過雙重認證的細粒度存取權杖進行直接發布，屆時此類權杖將自動過期，開發者需配合調整發布流程。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "huggingface-blog",
-          "sourceTitle": "Training the next Olmo with Google Cloud TPUs",
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "npm to end direct publishing with bypass-2FA tokens",
           "sources": [
-            "huggingface-blog"
+            "github-changelog-copilot"
           ],
-          "title": "Ai2 宣布採用 Google Cloud TPU 訓練下一代開源模型 OLMo",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "title": "npm 將終止使用略過 2FA 的授權權杖進行直接發布",
+          "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
           "weightedScore": 100
         },
         {
-          "content": "Cloudflare 宣布將其網頁探索與索引加速功能正式推廣至所有使用 Cloudflare 的站點。先前測試階段僅藉由 1% 的網路流量即協助爬蟲發現數億個新網頁，此次全面普及可協助所有託管站點更有效率地被搜尋引擎爬取與索引，大幅改善網站內容的被發現性。",
+          "content": "GitHub 套件防火牆功能擴展，現在除了 npm 套件外，也能針對從 PyPI 拉取的 Python 套件進行企業安全政策檢查。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "Package firewall now supports Python packages",
+          "sources": [
+            "github-changelog-copilot"
+          ],
+          "title": "GitHub 套件防火牆現已支援 Python 套件",
+          "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+          "weightedScore": 100
+        },
+        {
+          "content": "Cloudflare Magic Transit 的可程式化流量防護現已正式全面上市，允許開發者透過經驗證的 C 程式過濾自訂 UDP 流量，安全地將規則部署至各類應用中。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "cloudflare-blog",
-          "sourceTitle": "Making sites using Cloudflare easier to find",
+          "sourceTitle": "Programmable Flow Protection is now generally available",
           "sources": [
             "cloudflare-blog"
           ],
-          "title": "Cloudflare 全面開放網站搜尋索引發現功能，提升全網爬取與能見度",
-          "url": "https://blog.cloudflare.com/ai-discovery/",
+          "title": "Cloudflare 可程式化流量防護功能正式全面上市",
+          "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
           "weightedScore": 50
         },
         {
-          "content": "官方發布專為真實世界音訊場景設計的高精準語音轉錄方案。該技術著眼於解決現實環境中各類背景雜訊與複雜聲學條件下的識別難題，顯著提升了語音辨識的準確度與強健性，便於開發者打造更可靠的即時轉錄與語音分析應用。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "deepmind-blog",
-          "sourceTitle": "Accurate, robust transcription for real-world audio",
-          "sources": [
-            "deepmind-blog"
-          ],
-          "title": "針對真實環境音訊的新一代高精準度語音轉錄技術發布",
-          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-          "weightedScore": 100
-        },
-        {
-          "content": "QVAC 正式釋出新一代 TranscribePsy2 多語言語音識別模型，強調在維持高精準度語音轉錄的同時，提供兼顧從智慧型手機端邊緣推論到伺服器端 GPU 的完整跨平台部署能力，大幅降低多語言語音模型的部署門檻與推論延遲。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "huggingface-blog",
-          "sourceTitle": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "sources": [
-            "huggingface-blog"
-          ],
-          "title": "QVAC 推出 TranscribePsy2 語音辨識模型，支援手機端至 GPU 部署",
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "weightedScore": 100
-        },
-        {
-          "content": "社群深度討論重新審視了「Attention Is All You Need」經典論文的核心主張，深入解析注意力機制（Attention）在現代基礎模型中的運作邊界與本質。內容針對拔除或簡化非注意力模組後的架構表現進行嚴謹技術分析，為探討神經網路基礎結構的工程師提供了扎實的理論見解。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Attention really is all you need",
-          "sources": [
-            "hn"
-          ],
-          "title": "深度架構分析：Transformer 架構中注意力機制的核心地位探討",
-          "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-          "weightedScore": 841
-        },
-        {
-          "content": "Qwen-SVG 探索了利用 Qwen 系列模型直接生成與解析可縮放向量圖形（SVG）的能力。相較於常見的點陣像素圖生成，直接產出結構化向量代碼便於前端開發者進行 DOM 樣式調整、無損放大與動畫綁定，開闢了代碼生成與向量設計結合的新工作流程。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Qwen-SVG",
-          "sources": [
-            "hn"
-          ],
-          "title": "Qwen-SVG：利用開源模型自動生成與編輯向量圖形（SVG）",
-          "url": "https://github.com/QwenLM/Qwen-SVG",
-          "weightedScore": 765
-        },
-        {
-          "content": "資安研究展示了一套自主 AI 代理如何藉由提取並聚合來自 303 台顯示設備的密鑰，成功破解 HDMI HDCP 2.x 數位內容保護協議。該案例展示了自主 AI 系統在自動化逆向工程與密碼分析上的破壞力，提醒硬體防護與加密系統開發者需重新評估端點密鑰洩漏對整體系統架構的衝擊。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-          "sources": [
-            "hn"
-          ],
-          "title": "AI 智慧體透過匯總 303 台螢幕密鑰成功攻破 HDMI HDCP 2.x 加密",
-          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-          "weightedScore": 584
-        },
-        {
-          "content": "針對剛上線的全新裸機或雲端主機，本文系統化梳理了初始化配置的最佳實務，包括 SSH 強化連線、UFW 防火牆設置、非 root 使用者許可權隔離以及自動化安全更新等核心步驟，為 DevOps 與後端工程師提供了一套防範初期未授權攻擊的基礎設施基線手冊。",
+          "content": "探討在雲原生技術中實作安全營運模型的理念，指出隨著代理型 AI 的邊界問題浮現，平台必須對 AI 代理所執行的操作負起監督與約束責任。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "First steps on a new server",
+          "sourceId": "cncf-blog",
+          "sourceTitle": "The platform must account for what its agents do",
           "sources": [
-            "hn"
+            "cncf-blog"
           ],
-          "title": "全新 Linux 伺服器初始化配置與資安防護指南",
-          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-          "weightedScore": 511
-        },
-        {
-          "content": "Artex 是一個自主運作的 AI 滲透測試系統，旨在透過大模型代理自主規劃並執行資安探測、目標枚舉與弱點利用。系統展示了如何將繁複且高度依賴人工經驗的紅隊攻擊流程自動化，為 DevSecOps 流程中的持續安全評估提供了具實用價值的自主驗證工具。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Artex: AI autonomous penetration testing system",
-          "sources": [
-            "hn"
-          ],
-          "title": "Artex：基於自主 AI 代理的自動化滲透測試系統",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "weightedScore": 213
-        },
-        {
-          "content": "dbshare.town 提出了一種基於 AT Protocol 與 Bluesky 社群協議發布與同步 SQLite 資料庫的新方案。該專案將去中心化社交協議轉化為通用結構化資料的廣播管道，展示了微型資料庫在去中心化傳輸與共享場景下的全新架構可能性。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "simonwillison",
-          "sourceTitle": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-          "sources": [
-            "simonwillison"
-          ],
-          "title": "dbshare.town 實現透過 AT Protocol 與 Bluesky 共享 SQLite 資料庫",
-          "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+          "title": "平台架構必須納入 AI 代理行為的安全考量",
+          "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
           "weightedScore": 100
         },
         {
-          "content": "本文詳細介紹如何將亞馬遜開源的 Chronos-2 預訓練時序模型與時序資料庫 InfluxDB 3 進行架構整合，實現即時時序指標的零樣本（Zero-shot）異常預測。文章提供了完整的工程串接思維，協助 SRE 與維運團隊在無需自行訓練模型的情況下建立容量預測管線。",
+          "content": "針對許多長期將 NGINX 作為 Kubernetes 入口網站的團隊，探討遵照 CNCF 建議從 Ingress API 轉移至 Gateway API 時可延續的設定與未來的架構演進。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "cncf-blog",
+          "sourceTitle": "What carries over from NGINX to Gateway API, and what comes next",
+          "sources": [
+            "cncf-blog"
+          ],
+          "title": "從 NGINX 轉換至 Kubernetes Gateway API 的實務指南",
+          "url": "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/",
+          "weightedScore": 100
+        },
+        {
+          "content": "深入探討訂票平台 tiket.com 如何因應龐大的飯店與機票動態資料處理需求，將資料層從 Postgres 替換為 ScyllaDB，實現數百倍的寫入效能提升。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "thenewstack",
-          "sourceTitle": "Build a zero-shot time series forecast with Chronos-2 and InfluxDB 3",
+          "sourceTitle": "200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB",
           "sources": [
             "thenewstack"
           ],
-          "title": "結合 Chronos-2 與 InfluxDB 3 構建零樣本時間序列預測架構",
-          "url": "https://thenewstack.io/zero-shot-forecast-chronos-influxdb/",
+          "title": "寫入延遲降低 200 倍：tiket.com 換用 ScyllaDB",
+          "url": "https://thenewstack.io/tiket-postgres-scylladb-migration/",
           "weightedScore": 50
-        },
-        {
-          "content": "開發者介紹了直接在終端機輸入自然語言指令並自動轉換為瀏覽器端對端（E2E）測試動作的工作流。此方法簡化了撰寫與維護脆弱測試腳本的高昂成本，展示了自然語言驅動在日常前端品質保證與自動化迴歸測試中的工程落地潛力。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "I’m running browser tests from my terminal in natural language",
-          "sources": [
-            "thenewstack"
-          ],
-          "title": "從終端機以自然語言驅動瀏覽器端對端測試的實務探索",
-          "url": "https://thenewstack.io/natural-language-browser-testing/",
-          "weightedScore": 50
-        },
-        {
-          "content": "Linux 在 Apple Silicon 晶片架構的適配取得突破，M4 晶片已成功獲得 Vulkan 1.4 現代圖形 API 支援，同時專屬發行版 Gravity Linux 亦正式釋出。該成果顯著提升了在 ARM 架構 Mac 上運行 Linux 原生 3D 與遊戲工作負載的效能，對非 x86 作業系統與開源驅動生態極具工程參考價值。",
-          "degraded": false,
-          "domain": "general",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-          "sources": [
-            "hn"
-          ],
-          "title": "Apple Silicon Linux 進展：M4 晶片支援 Vulkan 1.4 與 Gravity Linux 發布",
-          "url": "https://gravitylinux.org/blog/m4-release/",
-          "weightedScore": 517
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
-      "url": "https://phorion.io/blog/offical-claude-code-vsx-compromise"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Tailscale SSH: Investigation and remediation update",
-      "url": "https://tailscale.com/ssh-investigation-update"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Cloudflare services for private origins is now generally available",
-      "url": "https://blog.cloudflare.com/private-origins-public-to-private"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "GitHub Enterprise now includes access to GitHub Copilot",
-      "url": "https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Anthropic just removed one of Claude’s biggest usage limits — but not for everyone",
-      "url": "https://thenewstack.io/claude-ultra-session-limit"
-    },
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "gh-nodejs",
-      "sources": [
-        "gh-nodejs"
-      ],
-      "title": "2026-10-29, Version 27.0.0-alpha.0.0.0 (Alpha), @RafaelGSS",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.0.0"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Security extension for the GitHub Copilot app",
-      "url": "https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "openai-blog",
-      "sources": [
-        "openai-blog"
-      ],
-      "title": "Making it easier for websites to express AI training preferences",
-      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "Reddit will force everyone to log in",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1xj2pnp/reddit_will_force_everyone_to_log_in"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Busy GPUs can hide slow AI inference on Kubernetes",
-      "url": "https://thenewstack.io/ai-inference-kubernetes-observability"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
-      "url": "https://blog.cloudflare.com/emudhra-patching"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Zombie stats: Where the numbers AI quotes come from",
-      "url": "https://trakkr.ai/trakkr-research/zombie-stats"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "We ran AI agent swarms in Minecraft and Mindustry",
-      "url": "https://labs.ycombinator.com/projects/games/index.html"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-10-30T23:39:06.883Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments",
-      "url": "https://surgehq.ai/blog/dayjob-tax"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-10-31T23:18:32.518Z",
@@ -6658,6 +6461,116 @@
       ],
       "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
       "url": "https://gravitylinux.org/blog/m4-release"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-15T14:57:36.669Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-15T14:57:36.669Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com/"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-15T14:57:36.669Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-15T14:57:36.669Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-15T14:57:36.669Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Trigger Dependabot version updates with the REST API",
+      "url": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-15T14:57:36.669Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "npm to end direct publishing with bypass-2FA tokens",
+      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-15T14:57:36.669Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Package firewall now supports Python packages",
+      "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-15T14:57:36.669Z",
+      "sourceId": "cloudflare-blog",
+      "sources": [
+        "cloudflare-blog"
+      ],
+      "title": "Programmable Flow Protection is now generally available",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-15T14:57:36.669Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "The platform must account for what its agents do",
+      "url": "https://cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-15T14:57:36.669Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "What carries over from NGINX to Gateway API, and what comes next",
+      "url": "https://cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-15T14:57:36.669Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB",
+      "url": "https://thenewstack.io/tiket-postgres-scylladb-migration"
     }
   ]
 }
