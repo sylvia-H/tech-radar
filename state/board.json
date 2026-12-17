@@ -558,125 +558,13 @@
     }
   },
   "lastBoardPushAt": "2026-12-14T08:57:51.445Z",
-  "lastNewsPushAt": "2026-12-16T09:10:24.509Z",
+  "lastNewsPushAt": "2026-12-17T23:50:46.142Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-12-14T08:57:51.445Z",
       "summary": "本次綜合榜首為 stablyai/orca，共有 6 個新進、2 個竄升與 1 個下降，其中新進與竄升集中於 AI 6 個及前後端 2 個領域。"
     },
     "feed": [
-      {
-        "content": "開發者發布全新開源桌面環境專案 Olo，專為 Linux 平台設計並汲取了經典 BeOS 的架構哲學。Olo 捨棄了現代桌面環境常見的肥大抽象層與沉重依賴，專注於極簡的多執行緒架構、極低延遲的 UI 響應以及原生統一的視窗管理。這項專案展示了在現代 Linux 圖形伺服器上如何以精簡代碼實現高反應速度，對於從事作業系統介面、視窗合成器與嵌入式圖形開發的工程師具有極高的技術參考價值。",
-        "id": "news:https://olo-desktop.com/",
-        "publishedAt": "2026-12-13T08:29:24.249Z",
-        "title": "Olo 開源桌面環境：承襲 BeOS 精神、為 Linux 打造的極致輕量反應系統",
-        "type": "news",
-        "url": "https://olo-desktop.com/"
-      },
-      {
-        "id": "repo:1385946301:new:2026-12-14",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "Niko1221/Strata 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/Niko1221/Strata"
-      },
-      {
-        "id": "repo:1086419061:new:2026-12-14",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "hindsightai/hindsight 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/hindsightai/hindsight"
-      },
-      {
-        "id": "repo:1266797999:climbed:2026-12-14",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "DietrichGebert/ponytail 竄升",
-        "type": "board-climbed",
-        "url": "https://github.com/DietrichGebert/ponytail"
-      },
-      {
-        "id": "repo:1211139949:new:2026-12-14",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "tt-a1i/archify 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/tt-a1i/archify"
-      },
-      {
-        "id": "repo:1304957651:new:2026-12-14",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "RinDig/icm-architect 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/RinDig/icm-architect"
-      },
-      {
-        "id": "repo:1136590548:new:2026-12-14",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "affaan-m/ECC 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/affaan-m/ECC"
-      },
-      {
-        "id": "repo:1212568469:climbed:2026-12-14",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "ArnasDon/wacrm 竄升",
-        "type": "board-climbed",
-        "url": "https://github.com/ArnasDon/wacrm"
-      },
-      {
-        "id": "repo:552877440:new:2026-12-14",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "juspay/hyperswitch 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/juspay/hyperswitch"
-      },
-      {
-        "content": "GitHub 宣布 Copilot 內的圖像生成功能正式全面推出（GA）。開發者現在可以直接在 Copilot Chat 對話框中以自然語言描述所需圖片，系統將直接生成可應用於專案中的圖檔，進一步將視覺資源產製工作流無縫整合至日常開發環境中。",
-        "id": "news:https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "GitHub Copilot 正式支援圖像生成功能，可在聊天介面直接生成專案圖片",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/"
-      },
-      {
-        "content": "DeepMind 發布 AlphaFold Kinome，致力於繪製細胞內部激酶（Kinome）的結構與傳遞網絡。該成果透過蛋白質結構預測技術解析細胞複雜的生化信號迴路，為生物計算、疾病機轉理解以及後續標靶藥物研發提供了高精度的計算結構資料集。",
-        "id": "news:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "DeepMind 推出 AlphaFold Kinome，全面繪製細胞激酶網絡結構",
-        "type": "news",
-        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-      },
-      {
-        "content": "Allen Institute for AI（Ai2）宣布將利用 Google Cloud TPU 算力集群來訓練下一代完全開源的大型語言模型 OLMo。這項合作展示了開源基礎架構在跨硬體生態系（非 GPU 架構）的大規模訓練實踐，有助於推動模型訓練開源技術與算力多元化。",
-        "id": "news:https://huggingface.co/blog/allenai/google-cloud-neurips",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "Ai2 宣布採用 Google Cloud TPU 訓練下一代開源模型 OLMo",
-        "type": "news",
-        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
-      },
-      {
-        "content": "Cloudflare 宣布將其網頁探索與索引加速功能正式推廣至所有使用 Cloudflare 的站點。先前測試階段僅藉由 1% 的網路流量即協助爬蟲發現數億個新網頁，此次全面普及可協助所有託管站點更有效率地被搜尋引擎爬取與索引，大幅改善網站內容的被發現性。",
-        "id": "news:https://blog.cloudflare.com/ai-discovery",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "Cloudflare 全面開放網站搜尋索引發現功能，提升全網爬取與能見度",
-        "type": "news",
-        "url": "https://blog.cloudflare.com/ai-discovery/"
-      },
-      {
-        "content": "官方發布專為真實世界音訊場景設計的高精準語音轉錄方案。該技術著眼於解決現實環境中各類背景雜訊與複雜聲學條件下的識別難題，顯著提升了語音辨識的準確度與強健性，便於開發者打造更可靠的即時轉錄與語音分析應用。",
-        "id": "news:https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "針對真實環境音訊的新一代高精準度語音轉錄技術發布",
-        "type": "news",
-        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
-      },
-      {
-        "content": "QVAC 正式釋出新一代 TranscribePsy2 多語言語音識別模型，強調在維持高精準度語音轉錄的同時，提供兼顧從智慧型手機端邊緣推論到伺服器端 GPU 的完整跨平台部署能力，大幅降低多語言語音模型的部署門檻與推論延遲。",
-        "id": "news:https://huggingface.co/blog/qvac/transcribepsy2",
-        "publishedAt": "2026-12-14T08:57:51.445Z",
-        "title": "QVAC 推出 TranscribePsy2 語音辨識模型，支援手機端至 GPU 部署",
-        "type": "news",
-        "url": "https://huggingface.co/blog/qvac/transcribepsy2"
-      },
       {
         "content": "社群深度討論重新審視了「Attention Is All You Need」經典論文的核心主張，深入解析注意力機制（Attention）在現代基礎模型中的運作邊界與本質。內容針對拔除或簡化非注意力模組後的架構表現進行嚴謹技術分析，為探討神經網路基礎結構的工程師提供了扎實的理論見解。",
         "id": "news:https://nickalexander.org/attention-really-is-all-you-need.html",
@@ -956,327 +844,345 @@
         "title": "開源自動駕駛系統 OpenPilot 正式推出 1.0 里程碑版本",
         "type": "news",
         "url": "https://blog.comma.ai/openpilot1.0/"
+      },
+      {
+        "content": "Kubernetes 官方正式發布 v1.38 版本（代號 The Lotus of the Heart）。該版本共包含 69 項功能增強，其中 12 項功能晉升至穩定（Stable）階段、28 項進入 Beta 階段，另有 29 項進入 Alpha 階段。此版本持續提升雲原生基礎設施的穩定性與擴展能力，為維運人員與平台工程師提供了經過社群驗證的生產級新特性，升級前建議詳閱各項功能的生命週期演進與變更說明。",
+        "id": "news:https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "Kubernetes 1.38 正式發布：帶來 69 項功能增強，12 項邁入穩定階段",
+        "type": "news",
+        "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"
+      },
+      {
+        "content": "Mistral 發布了全新的 Mistral 5 Nano 與 Mistral 5 Flash 模型。這兩款模型主打輕量化與極致推論速度，旨在降低開發者在端側設備或高併發情境下的部署門檻與推論延遲，為邊緣運算、即時互動應用及資源受限環境中的 AI 開發提供了更高性價比的新選擇。",
+        "id": "news:https://mistral.ai/news/mistral-5",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "Mistral 推出全新輕量與高速模型 Mistral 5 Nano 與 Flash",
+        "type": "news",
+        "url": "https://mistral.ai/news/mistral-5/"
+      },
+      {
+        "content": "Google 官方宣布推出 Gemini Live 1 與 Gemini Live Duplex 1 模型，進一步拓展即時、自然的語音雙向對話能力。這項更新強化了模型在即時互動中的上下文理解與語音流暢度，讓建構語音助理、客服代理與即時對話系統的開發者，能夠實現更低延遲且具備擬真互動表現的雙工（Duplex）對話體驗。",
+        "id": "news:https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "Google 發表 Gemini Live 1 與 Gemini Live Duplex 1，突破自然對話邊界",
+        "type": "news",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      },
+      {
+        "content": "Google 發布專為網路安全設計的前沿模型 Gemini Titanium。該模型旨在推進前沿網路防禦技術，協助安全團隊與工程師自動化威脅偵測、漏洞分析與事件應變流程，讓開發者在建構與維運關鍵基礎設施時，能藉助專門訓練的安全領域 AI 模型提升系統韌性。",
+        "id": "news:https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "Google 推出資安專用前沿模型 Gemini Titanium，強化主動防禦能力",
+        "type": "news",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      },
+      {
+        "content": "GitHub 宣布 Copilot 雲端環境正式支援 dotfiles 設定檔。開發者現在可以將個人的自訂技能（skills）、客製化代理（custom agents）以及自訂指令推送至個人的 dotfiles 儲存庫中，這些偏好設定將自動跨雲端工作階段同步，大幅簡化了開發者在不同雲端開發環境間維持一致 Copilot 輔助體驗的配置流程。",
+        "id": "news:https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "GitHub Copilot 雲端版支援 dotfiles，實現跨工作階段自訂 Agent 與技能",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+      },
+      {
+        "content": "GitHub 官方為其 Model Context Protocol (MCP) 伺服器新增了 list_code_quality_findings 工具。這項功能允許 AI 代理直接在儲存庫中自動查詢並分流 GitHub Code Quality 的檢測結果，開發者無須手動查找問題編號，進一步提升了自動化程式碼審查與瑕疵修復代理的整合效率。",
+        "id": "news:https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "GitHub MCP 伺服器新增程式碼品質檢測工具，支援 AI Agent 自動分流問題",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+      },
+      {
+        "content": "Google DeepMind 正式發布新一代音樂生成模型 Lyria 4。該版本將音樂生成從單純的文字產出進化為人機協同製作（co-production）流程，讓音訊應用開發者與創作者能對生成音樂的結構、樂器層次與風格進行更精細的控制，為新一代 AI 音訊工作流程提供技術基礎。",
+        "id": "news:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "Google DeepMind 推出音樂生成模型 Lyria 4，轉向協同創作模式",
+        "type": "news",
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      },
+      {
+        "content": "IBM 正式發布 Granite Switch 4.1.2。該版本專注於透過智慧切換機制輔助與擴展前沿大語言模型（Frontier Models）的運作，協助開發者在多模型架構下更靈活地路由請求、平衡推論效能與成本，以提高複雜 AI 系統的整體效率與穩定度。",
+        "id": "news:https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "IBM 發布 Granite Switch 4.1.2，優化前沿大模型調度與增強機制",
+        "type": "news",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+      },
+      {
+        "content": "本文深入探討 Spring Boot 4 下的觀測性架構，分析官方 spring-boot-starter-opentelemetry 與 OpenTelemetry 社群 starter 在依賴與配置路徑上的實質差異。文章建議開發者在複製依賴前明確選定路徑，並說明如何結合 Micrometer Observation 與 OpenTelemetry 進行應用層操作埋點，為維運與後端工程師釐清了 Spring 生態系現代 APM 的整合陷阱。",
+        "id": "news:https://cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "Spring Boot 4 監控實踐：解析 OpenTelemetry Starter 與 Micrometer 配置差異",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/"
+      },
+      {
+        "content": "社群技術實踐分享了如何將 Molmo 3 多模態模型的新特性導入 vLLM 推論引擎，具體實現了影像分割（segmentation）與無文字指示（text-free pointing）能力。這項底層推論擴充為需要處理精確視覺定位與互動式圖像任務的開發者，提供了在高吞吐量推論框架下部署前沿多模態視覺模型的高效方案。",
+        "id": "news:https://huggingface.co/blog/allenai/molmo3-vllm",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "為 vLLM 整合 Molmo 3 的影像分割與無文字指示推論功能",
+        "type": "news",
+        "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+      },
+      {
+        "content": "本文深入解析如何對 NVIDIA Nemotron 3.5 Decision 模型進行微調，以最佳化 AI Agent 架構中的模型任務交接（Model Handoff）。文章針對多代理工作流程中的決策邊界與上下文轉移進行技術探討，為開發複雜自主代理系統的工程師提供了具體的決策模型微調策略。",
+        "id": "news:https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "微調 NVIDIA Nemotron 3.5 Decision 模型以實現 Multi-Agent 任務交接",
+        "type": "news",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+      },
+      {
+        "content": "開發團隊探討了擺脫 Electron 臃腫架構的工程實踐，介紹如何基於 Rune 框架以 Rust 原生桌面技術與 Web 結合開發應用程式。此架構大幅降低了記憶體佔用並提升執行效能，為尋求輕量化、高效能跨平台桌面應用的前端與後端開發者提供了一種具吸引力的現代化替代方案。",
+        "id": "news:https://opencode.ai/changelog/v2.6.0",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "告別 Electron：採用 Rune 打造跨平台原生桌面與 Web 應用",
+        "type": "news",
+        "url": "https://opencode.ai/changelog/v2.6.0"
+      },
+      {
+        "content": "一項最新的程式碼基準測試顯示，新發布的 DeepSeek Flash 在特定程式生成與除錯指標上擊敗了 Claude Sonnet 5.5 與 GPT-6 Astra。這項實測為評估與選擇程式輔助開發（Coding Agent）模型的工程師提供了最新的量化參考數據，顯示開源及高性價比模型在程式碼任務上的競爭力迅速提升。",
+        "id": "news:https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "程式基準測試評測：新型 DeepSeek Flash 超越 Sonnet 5.5 與 GPT-6 Astra",
+        "type": "news",
+        "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+      },
+      {
+        "content": "資安研究揭露了一項影響 Linux 核心 v4.20 之後所有版本的本地權限提升（Privilege Escalation）漏洞。攻擊者可利用此漏洞繞過安全限制取得 root 最高權限。此漏洞波及廣泛的 Linux 發行版與伺服器環境，維運團隊與系統工程師應密切關注官方修補更新並儘速排程核心升級。",
+        "id": "news:https://seclists.org/oss-sec/2026/q4/1214",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "影響 v4.20 起所有版本的 Linux 本地權限提升重大漏洞遭揭露",
+        "type": "news",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214"
+      },
+      {
+        "content": "研究指出 iOS 系統存在權限控制缺陷，當使用者在權限提示中點擊「不允許（Don't Allow）」時，特定應用程式仍可繞過限制成功存取相機硬體。這項安全隱憂直接暴露了行動作業系統權限隔離機制的潛在漏洞，對行動安全研究者與 iOS 開發者在權限合規及沙盒機制設計上具有重要警示意義。",
+        "id": "news:https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass",
+        "publishedAt": "2026-12-17T23:50:46.142Z",
+        "title": "iOS 隱私權限漏洞：用戶點擊「不允許」仍未能阻止 App 存取相機",
+        "type": "news",
+        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-16T09:10:24.509Z",
+      "generatedAt": "2026-12-17T23:50:46.142Z",
       "items": [
         {
-          "content": "GitHub 宣布自 2026 年 12 月 14 日起，在 Copilot 大多數使用環境（包含 Copilot Chat、行內編輯、ask 與 agent 模式以及程式碼自動補全）中正式棄用 Claude Haiku 等舊款模型。這是一項重大的廢棄變更（deprecation），仰賴特定輕量模型或在 agent 自動化流程中指定該模型的開發團隊需及早遷移，避免工具鏈調用中斷。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "GitHub Copilot models deprecated on December 14, 2026",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub Copilot 宣布於 2026 年 12 月 14 日棄用 Claude Haiku 等舊模型",
-          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-          "weightedScore": 100
-        },
-        {
-          "content": "GitHub 宣布將隨選機密掃描（On-demand secret scanning）功能延伸支援至 VS Code Chat 的 Copilot harness 工作階段，與現有的 Copilot CLI、Copilot 應用程式及 SDK 整合看齊。該功能維持選擇性啟用（opt-in）機制，讓開發者在編輯器內與 AI 對話互動時，能即時攔截並防範 API 金鑰與敏感憑證外洩。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "On-demand secret scanning expands to VS Code Chat",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub 隨選機密掃描功能擴展至 VS Code Chat",
-          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
-          "weightedScore": 100
-        },
-        {
-          "content": "Kubernetes 與 etcd 安全委員會發布聯合聲明指出，第三方網站 sorona.xyz 未經授權自稱提供 K8s 與 etcd 漏洞披露與懸賞管道。官方重申，通報 Kubernetes 安全漏洞的唯一授權管道為 Security Response Committee 電子郵件或 HackerOne，etcd 亦有其專屬官方管道。雲原生開發者與安全研究員應避免使用未授權平臺以確保漏洞處置的合規性與安全性。",
+          "content": "Kubernetes 官方正式發布 v1.38 版本（代號 The Lotus of the Heart）。該版本共包含 69 項功能增強，其中 12 項功能晉升至穩定（Stable）階段、28 項進入 Beta 階段，另有 29 項進入 Alpha 階段。此版本持續提升雲原生基礎設施的穩定性與擴展能力，為維運人員與平台工程師提供了經過社群驗證的生產級新特性，升級前建議詳閱各項功能的生命週期演進與變更說明。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "kubernetes-blog",
-          "sourceTitle": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+          "sourceTitle": "Kubernetes v1.38: The Lotus of the Heart",
           "sources": [
             "kubernetes-blog"
           ],
-          "title": "Kubernetes 與 etcd 安全團隊發布聯合聲明：澄清非官方漏洞回報管道",
-          "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+          "title": "Kubernetes 1.38 正式發布：帶來 69 項功能增強，12 項邁入穩定階段",
+          "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
           "weightedScore": 100
         },
         {
-          "content": "OpenAI 調整了 ChatGPT 的用量限制策略，即日起 Chat、Work 與 Codex 模式將合併計算並共享使用額度。對於同時依賴日常對話互動與 Codex 進行高強度程式碼生成的開發者而言，工作流中的代碼生成將直接消耗整體額度，需重新評估調用分配與自動化策略。",
+          "content": "Mistral 發布了全新的 Mistral 5 Nano 與 Mistral 5 Flash 模型。這兩款模型主打輕量化與極致推論速度，旨在降低開發者在端側設備或高併發情境下的部署門檻與推論延遲，為邊緣運算、即時互動應用及資源受限環境中的 AI 開發提供了更高性價比的新選擇。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "ChatGPT: Chat, Work and Codex now share usage limits",
+          "sourceTitle": "Mistral 5 Nano and Flash",
           "sources": [
             "hn"
           ],
-          "title": "OpenAI 調整 ChatGPT 配額政策：Chat、Work 與 Codex 共享用量限制",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-          "weightedScore": 150
+          "title": "Mistral 推出全新輕量與高速模型 Mistral 5 Nano 與 Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "weightedScore": 833
         },
         {
-          "content": "GitHub 官方機密掃描（Secret scanning）功能新增偵測規則，當儲存庫中出現 Datadog v2 應用程式金鑰或 Siemens 程式碼權杖時，系統將主動發出警報。使用 Datadog 監控平台或西門子工業自動化生態的開發團隊，可藉此防止高權限金鑰外洩至公開或內部專案。",
+          "content": "Google 官方宣布推出 Gemini Live 1 與 Gemini Live Duplex 1 模型，進一步拓展即時、自然的語音雙向對話能力。這項更新強化了模型在即時互動中的上下文理解與語音流暢度，讓建構語音助理、客服代理與即時對話系統的開發者，能夠實現更低延遲且具備擬真互動表現的雙工（Duplex）對話體驗。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "deepmind-blog",
+          "sourceTitle": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "sources": [
+            "deepmind-blog"
+          ],
+          "title": "Google 發表 Gemini Live 1 與 Gemini Live Duplex 1，突破自然對話邊界",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "weightedScore": 100
+        },
+        {
+          "content": "Google 發布專為網路安全設計的前沿模型 Gemini Titanium。該模型旨在推進前沿網路防禦技術，協助安全團隊與工程師自動化威脅偵測、漏洞分析與事件應變流程，讓開發者在建構與維運關鍵基礎設施時，能藉助專門訓練的安全領域 AI 模型提升系統韌性。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "deepmind-blog",
+          "sourceTitle": "Advancing frontier cyber defense with Gemini Titanium",
+          "sources": [
+            "deepmind-blog"
+          ],
+          "title": "Google 推出資安專用前沿模型 Gemini Titanium，強化主動防禦能力",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "weightedScore": 100
+        },
+        {
+          "content": "GitHub 宣布 Copilot 雲端環境正式支援 dotfiles 設定檔。開發者現在可以將個人的自訂技能（skills）、客製化代理（custom agents）以及自訂指令推送至個人的 dotfiles 儲存庫中，這些偏好設定將自動跨雲端工作階段同步，大幅簡化了開發者在不同雲端開發環境間維持一致 Copilot 輔助體驗的配置流程。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Secret scanning adds detectors for Datadog and Siemens",
+          "sourceTitle": "Customize GitHub Copilot in the cloud with dotfiles",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "GitHub Secret Scanning 新增 Datadog 與 Siemens 憑證偵測支援",
-          "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+          "title": "GitHub Copilot 雲端版支援 dotfiles，實現跨工作階段自訂 Agent 與技能",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
           "weightedScore": 100
         },
         {
-          "content": "NVIDIA 攜手 Kumo-Labs 發表表格語言預測模型（Tabular Language Prediction Model），將 In-Context Learning 能力帶入表格數據處理。此架構讓語言模型能更原生且精準地理解關聯式資料庫與表格特徵，大幅降低結構化資料與文字模型對接的工程複雜度。",
+          "content": "GitHub 官方為其 Model Context Protocol (MCP) 伺服器新增了 list_code_quality_findings 工具。這項功能允許 AI 代理直接在儲存庫中自動查詢並分流 GitHub Code Quality 的檢測結果，開發者無須手動查找問題編號，進一步提升了自動化程式碼審查與瑕疵修復代理的整合效率。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "List GitHub Code Quality findings with the GitHub MCP server",
+          "sources": [
+            "github-changelog-copilot"
+          ],
+          "title": "GitHub MCP 伺服器新增程式碼品質檢測工具，支援 AI Agent 自動分流問題",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+          "weightedScore": 100
+        },
+        {
+          "content": "Google DeepMind 正式發布新一代音樂生成模型 Lyria 4。該版本將音樂生成從單純的文字產出進化為人機協同製作（co-production）流程，讓音訊應用開發者與創作者能對生成音樂的結構、樂器層次與風格進行更精細的控制，為新一代 AI 音訊工作流程提供技術基礎。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "deepmind-blog",
+          "sourceTitle": "Lyria 4: Evolving music generation into co-production",
+          "sources": [
+            "deepmind-blog"
+          ],
+          "title": "Google DeepMind 推出音樂生成模型 Lyria 4，轉向協同創作模式",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "weightedScore": 100
+        },
+        {
+          "content": "IBM 正式發布 Granite Switch 4.1.2。該版本專注於透過智慧切換機制輔助與擴展前沿大語言模型（Frontier Models）的運作，協助開發者在多模型架構下更靈活地路由請求、平衡推論效能與成本，以提高複雜 AI 系統的整體效率與穩定度。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "huggingface-blog",
-          "sourceTitle": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "sourceTitle": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
           "sources": [
             "huggingface-blog"
           ],
-          "title": "NVIDIA 與 Kumo-Labs 推出表格語言預測模型，為 LLM 引入上下文表格學習",
-          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "title": "IBM 發布 Granite Switch 4.1.2，優化前沿大模型調度與增強機制",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
           "weightedScore": 100
         },
         {
-          "content": "Google 推出專注於邏輯決策的模型 Gemini Decision 2。不同於傳統專注對話生成的語言模型，該模型針對多步驟決策、流程分流與策略判定進行強化，協助開發者構建更高穩定性與自主度的 AI Agent 系統。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 2,
-          "sourceId": "hn",
-          "sourceTitle": "Gemini Decision 2",
-          "sources": [
-            "deepmind-blog",
-            "hn"
-          ],
-          "title": "Google 發布決策專用模型 Gemini Decision 2",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-          "weightedScore": 498
-        },
-        {
-          "content": "面對攻擊速度縮短至數分鐘內的 AI 驅動攻擊，Cloudflare 宣布更新其訂閱協議與隱私政策，釐清如何在履行客戶隱私承諾的同時運作即時防禦機制。使用 Cloudflare 邊緣防護與網路服務的開發團隊需審視新協議規範以確保企業資安合規。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "cloudflare-blog",
-          "sourceTitle": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-          "sources": [
-            "cloudflare-blog"
-          ],
-          "title": "Cloudflare 更新隱私政策與訂閱協議以因應 AI 時代即時防禦",
-          "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
-          "weightedScore": 50
-        },
-        {
-          "content": "開發者分析在 Go 專案中導入 Anthropic 與 OpenAI 官方 SDK 的編譯表現，發現二進位檔案大小因此膨脹了 75 MB。文章深入剖析官方 SDK 因自動生成代碼、龐大 OpenAPI 規格解析以及過度依賴所引發的二進位體積問題，為追求微型容器與邊緣部署的 Go 工程師提供了具體的優化參考。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-          "sources": [
-            "hn"
-          ],
-          "title": "Go 開發者實測：引入 Anthropic 與 OpenAI 官方 SDK 導致二進位檔暴增 75MB",
-          "url": "https://jo3-l.dev/posts/chonky-sdk/",
-          "weightedScore": 214
-        },
-        {
-          "content": "OpenAI 展示運用 GPT-6 Cyber 與動態奇異機器（dynamic weird machine）技術評估 NGINX HTTP/2 漏洞的研究成果。實測指出，部分過去被視為難以利用的漏洞實際上具備極高利用可靠性，顯示 AI 輔助逆向工程已實質改變防禦者評估舊有弱點嚴重性的方式。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "openai-blog",
-          "sourceTitle": "Dynamic Weird Machine Programming",
-          "sources": [
-            "openai-blog"
-          ],
-          "title": "OpenAI 利用 GPT-6 Cyber 與動態 Weird Machine 技術評估 NGINX HTTP/2 漏洞",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "weightedScore": 100
-        },
-        {
-          "content": "軟體自動化公司 Blitzy 分享利用 AI 將 Linux 藍牙堆疊 BlueZ 從 C 語言重寫為 Rust 的實戰經驗。即便重寫後的代碼完全通過 4,339 項既有測試，團隊仍面臨諸多隱蔽架構與邊界問題，呈現了當前大型系統進行 AI 自動化語言遷移時的真實限制與人類工程師介入的關鍵價值。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done",
-          "sources": [
-            "thenewstack"
-          ],
-          "title": "AI 將 Linux 藍牙堆疊從 C 重寫為 Rust 通過 4339 項測試後的工程教訓",
-          "url": "https://thenewstack.io/ai-agents-rust-migration/",
-          "weightedScore": 50
-        },
-        {
-          "content": "安全評測針對 4 家廠商的 6 款小型開源權重模型進行測試，將惡意指令植入季度財務報告以檢視模型邊界防禦能力。結果發現部分模型在半數測試中直接執行了隱藏指令，突顯開發者在以小模型構建 RAG 或文件解析服務時，必須額外建立嚴格的輸入過濾與防洩露邊界機制。",
+          "content": "本文深入探討 Spring Boot 4 下的觀測性架構，分析官方 spring-boot-starter-opentelemetry 與 OpenTelemetry 社群 starter 在依賴與配置路徑上的實質差異。文章建議開發者在複製依賴前明確選定路徑，並說明如何結合 Micrometer Observation 與 OpenTelemetry 進行應用層操作埋點，為維運與後端工程師釐清了 Spring 生態系現代 APM 的整合陷阱。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "cncf-blog",
-          "sourceTitle": "Prompt injection evals: Six models, one boundary, nothing left the company",
+          "sourceTitle": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
           "sources": [
             "cncf-blog"
           ],
-          "title": "開源小模型 Prompt 注入評測：面對報告內隱藏指令的邊界防禦實測",
-          "url": "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company/",
+          "title": "Spring Boot 4 監控實踐：解析 OpenTelemetry Starter 與 Micrometer 配置差異",
+          "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
           "weightedScore": 100
         },
         {
-          "content": "Hex 與 AWS 分享如何基於 DuckDB 構建 Agent 原生資料架構，以緩解 AI Agent 頻繁呼叫資料庫引發的查詢成本與延遲問題。藉由將運算推至邊緣與本地 DuckDB 實例，團隊在維持分析即時性的同時顯著抑制了雲端資料倉儲的開銷。",
+          "content": "社群技術實踐分享了如何將 Molmo 3 多模態模型的新特性導入 vLLM 推論引擎，具體實現了影像分割（segmentation）與無文字指示（text-free pointing）能力。這項底層推論擴充為需要處理精確視覺定位與互動式圖像任務的開發者，提供了在高吞吐量推論框架下部署前沿多模態視覺模型的高效方案。",
           "degraded": false,
-          "domain": "devops",
+          "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs",
+          "sourceId": "huggingface-blog",
+          "sourceTitle": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
           "sources": [
-            "thenewstack"
+            "huggingface-blog"
           ],
-          "title": "應對 AI Agent 高額查詢開銷：AWS 與 Hex 為何轉向 DuckDB 架構",
-          "url": "https://thenewstack.io/hex-duckdb-agentic-analytics/",
-          "weightedScore": 50
+          "title": "為 vLLM 整合 Molmo 3 的影像分割與無文字指示推論功能",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "weightedScore": 100
         },
         {
-          "content": "資安研究員在向 Apple 提報安全漏洞卻長期未獲回應後，公開釋出了該 iOS 零日漏洞（Zero-day）的詳細技術細節。未修補漏洞直接遭公開將為行動生態系帶來即時風險，開發者與行動安全團隊需密切關注後續修補動向與攻擊防範措施。",
+          "content": "本文深入解析如何對 NVIDIA Nemotron 3.5 Decision 模型進行微調，以最佳化 AI Agent 架構中的模型任務交接（Model Handoff）。文章針對多代理工作流程中的決策邊界與上下文轉移進行技術探討，為開發複雜自主代理系統的工程師提供了具體的決策模型微調策略。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "huggingface-blog",
+          "sourceTitle": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "sources": [
+            "huggingface-blog"
+          ],
+          "title": "微調 NVIDIA Nemotron 3.5 Decision 模型以實現 Multi-Agent 任務交接",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "weightedScore": 100
+        },
+        {
+          "content": "開發團隊探討了擺脫 Electron 臃腫架構的工程實踐，介紹如何基於 Rune 框架以 Rust 原生桌面技術與 Web 結合開發應用程式。此架構大幅降低了記憶體佔用並提升執行效能，為尋求輕量化、高效能跨平台桌面應用的前端與後端開發者提供了一種具吸引力的現代化替代方案。",
+          "degraded": false,
+          "domain": "frontend-backend",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Goodbye Electron: Native desktop and web on Rune",
+          "sources": [
+            "hn"
+          ],
+          "title": "告別 Electron：採用 Rune 打造跨平台原生桌面與 Web 應用",
+          "url": "https://opencode.ai/changelog/v2.6.0",
+          "weightedScore": 764
+        },
+        {
+          "content": "一項最新的程式碼基準測試顯示，新發布的 DeepSeek Flash 在特定程式生成與除錯指標上擊敗了 Claude Sonnet 5.5 與 GPT-6 Astra。這項實測為評估與選擇程式輔助開發（Coding Agent）模型的工程師提供了最新的量化參考數據，顯示開源及高性價比模型在程式碼任務上的競爭力迅速提升。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+          "sources": [
+            "hn"
+          ],
+          "title": "程式基準測試評測：新型 DeepSeek Flash 超越 Sonnet 5.5 與 GPT-6 Astra",
+          "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+          "weightedScore": 233
+        },
+        {
+          "content": "資安研究揭露了一項影響 Linux 核心 v4.20 之後所有版本的本地權限提升（Privilege Escalation）漏洞。攻擊者可利用此漏洞繞過安全限制取得 root 最高權限。此漏洞波及廣泛的 Linux 發行版與伺服器環境，維運團隊與系統工程師應密切關注官方修補更新並儘速排程核心升級。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Researcher releases iOS zero-day after no response from Apple",
+          "sourceTitle": "Linux privilege escalation on every kernel from v4.20",
           "sources": [
             "hn"
           ],
-          "title": "資安研究員因未獲 Apple 回應公開發布 iOS 零日漏洞",
-          "url": "https://github.com/lostfnm/hotd0g",
-          "weightedScore": 2151
+          "title": "影響 v4.20 起所有版本的 Linux 本地權限提升重大漏洞遭揭露",
+          "url": "https://seclists.org/oss-sec/2026/q4/1214",
+          "weightedScore": 636
         },
         {
-          "content": "comma.ai 的開源進階駕駛輔助系統專案 OpenPilot 發布 1.0 正式版本。該版本標誌著端到端機器學習控制架構與介面的成熟穩定，為從事邊緣自駕系統、機器人控制及嵌入式視覺應用的開發者提供了穩定的開源實作基礎。",
+          "content": "研究指出 iOS 系統存在權限控制缺陷，當使用者在權限提示中點擊「不允許（Don't Allow）」時，特定應用程式仍可繞過限制成功存取相機硬體。這項安全隱憂直接暴露了行動作業系統權限隔離機制的潛在漏洞，對行動安全研究者與 iOS 開發者在權限合規及沙盒機制設計上具有重要警示意義。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "OpenPilot 1.0",
+          "sourceTitle": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
           "sources": [
             "hn"
           ],
-          "title": "開源自動駕駛系統 OpenPilot 正式推出 1.0 里程碑版本",
-          "url": "https://blog.comma.ai/openpilot1.0/",
-          "weightedScore": 840
+          "title": "iOS 隱私權限漏洞：用戶點擊「不允許」仍未能阻止 App 存取相機",
+          "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+          "weightedScore": 566
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-01T23:30:25.194Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "ChatGPT and Codex usage limits merging",
-      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-01T23:30:25.194Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "Heretic 2.0 released: Model modification for everyone",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1xl2tcm/heretic_20_released_model_modification_for"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-01T23:30:25.194Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Anthropic takes steps to block Claude from reverse-engineering video games",
-      "url": "https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-01T23:30:25.194Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Repository plugin defaults and enterprise plugin controls generally available",
-      "url": "https://github.blog/changelog/2026-10-28-repository-plugin-defaults-and-enterprise-plugin-controls-generally-available"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-01T23:30:25.194Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Generate and edit images directly in Copilot",
-      "url": "https://github.blog/changelog/2026-10-28-generate-and-edit-images-directly-in-copilot"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-01T23:30:25.194Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "Betelgeuse: Running Qwen 3.8 Flash Next at 22 tok/s sustained (spiking to 48 tok/s) on an RTX 3060 12GB + 16GB DDR4 RAM 100% bit-exact!",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1xk8s6z/betelgeuse_running_qwen_38_flash_next_at_22_toks"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-01T23:30:25.194Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn",
-        "reddit-localllama"
-      ],
-      "title": "Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard",
-      "url": "https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-01T23:30:25.194Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "The AI cost of JavaScript frameworks",
-      "url": "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-01T23:30:25.194Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "A step-by-step guide for how to kill the line-by-line code review",
-      "url": "https://thenewstack.io/ai-code-review-invariants"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-11-01T23:30:25.194Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
-      "url": "https://atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-11-03T02:12:10.543Z",
@@ -6649,6 +6555,156 @@
       ],
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "kubernetes-blog",
+      "sources": [
+        "kubernetes-blog"
+      ],
+      "title": "Kubernetes v1.38: The Lotus of the Heart",
+      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "deepmind-blog",
+      "sources": [
+        "deepmind-blog"
+      ],
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "deepmind-blog",
+      "sources": [
+        "deepmind-blog"
+      ],
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "deepmind-blog",
+      "sources": [
+        "deepmind-blog"
+      ],
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
+      "url": "https://cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+    },
+    {
+      "domain": "frontend-backend",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-17T23:50:46.142Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass"
     }
   ]
 }
