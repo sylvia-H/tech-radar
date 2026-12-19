@@ -558,101 +558,13 @@
     }
   },
   "lastBoardPushAt": "2026-12-14T08:57:51.445Z",
-  "lastNewsPushAt": "2026-12-18T23:35:16.116Z",
+  "lastNewsPushAt": "2026-12-19T22:56:38.299Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-12-14T08:57:51.445Z",
       "summary": "本次綜合榜首為 stablyai/orca，共有 6 個新進、2 個竄升與 1 個下降，其中新進與竄升集中於 AI 6 個及前後端 2 個領域。"
     },
     "feed": [
-      {
-        "content": "GitHub 套件防火牆功能擴展，現在除了 npm 套件外，也能針對從 PyPI 拉取的 Python 套件進行企業安全政策檢查。",
-        "id": "news:https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
-        "publishedAt": "2026-12-15T14:57:36.669Z",
-        "title": "GitHub 套件防火牆現已支援 Python 套件",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/"
-      },
-      {
-        "content": "Cloudflare Magic Transit 的可程式化流量防護現已正式全面上市，允許開發者透過經驗證的 C 程式過濾自訂 UDP 流量，安全地將規則部署至各類應用中。",
-        "id": "news:https://blog.cloudflare.com/programmable-flow-protection-ga",
-        "publishedAt": "2026-12-15T14:57:36.669Z",
-        "title": "Cloudflare 可程式化流量防護功能正式全面上市",
-        "type": "news",
-        "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
-      },
-      {
-        "content": "探討在雲原生技術中實作安全營運模型的理念，指出隨著代理型 AI 的邊界問題浮現，平台必須對 AI 代理所執行的操作負起監督與約束責任。",
-        "id": "news:https://cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do",
-        "publishedAt": "2026-12-15T14:57:36.669Z",
-        "title": "平台架構必須納入 AI 代理行為的安全考量",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/"
-      },
-      {
-        "content": "針對許多長期將 NGINX 作為 Kubernetes 入口網站的團隊，探討遵照 CNCF 建議從 Ingress API 轉移至 Gateway API 時可延續的設定與未來的架構演進。",
-        "id": "news:https://cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next",
-        "publishedAt": "2026-12-15T14:57:36.669Z",
-        "title": "從 NGINX 轉換至 Kubernetes Gateway API 的實務指南",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/"
-      },
-      {
-        "content": "深入探討訂票平台 tiket.com 如何因應龐大的飯店與機票動態資料處理需求，將資料層從 Postgres 替換為 ScyllaDB，實現數百倍的寫入效能提升。",
-        "id": "news:https://thenewstack.io/tiket-postgres-scylladb-migration",
-        "publishedAt": "2026-12-15T14:57:36.669Z",
-        "title": "寫入延遲降低 200 倍：tiket.com 換用 ScyllaDB",
-        "type": "news",
-        "url": "https://thenewstack.io/tiket-postgres-scylladb-migration/"
-      },
-      {
-        "content": "GitHub 宣布自 2026 年 12 月 14 日起，在 Copilot 大多數使用環境（包含 Copilot Chat、行內編輯、ask 與 agent 模式以及程式碼自動補全）中正式棄用 Claude Haiku 等舊款模型。這是一項重大的廢棄變更（deprecation），仰賴特定輕量模型或在 agent 自動化流程中指定該模型的開發團隊需及早遷移，避免工具鏈調用中斷。",
-        "id": "news:https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-        "publishedAt": "2026-12-16T09:10:24.509Z",
-        "title": "GitHub Copilot 宣布於 2026 年 12 月 14 日棄用 Claude Haiku 等舊模型",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
-      },
-      {
-        "content": "GitHub 宣布將隨選機密掃描（On-demand secret scanning）功能延伸支援至 VS Code Chat 的 Copilot harness 工作階段，與現有的 Copilot CLI、Copilot 應用程式及 SDK 整合看齊。該功能維持選擇性啟用（opt-in）機制，讓開發者在編輯器內與 AI 對話互動時，能即時攔截並防範 API 金鑰與敏感憑證外洩。",
-        "id": "news:https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-        "publishedAt": "2026-12-16T09:10:24.509Z",
-        "title": "GitHub 隨選機密掃描功能擴展至 VS Code Chat",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/"
-      },
-      {
-        "content": "Kubernetes 與 etcd 安全委員會發布聯合聲明指出，第三方網站 sorona.xyz 未經授權自稱提供 K8s 與 etcd 漏洞披露與懸賞管道。官方重申，通報 Kubernetes 安全漏洞的唯一授權管道為 Security Response Committee 電子郵件或 HackerOne，etcd 亦有其專屬官方管道。雲原生開發者與安全研究員應避免使用未授權平臺以確保漏洞處置的合規性與安全性。",
-        "id": "news:https://kubernetes.io/blog/2026/12/15/sorona-statement",
-        "publishedAt": "2026-12-16T09:10:24.509Z",
-        "title": "Kubernetes 與 etcd 安全團隊發布聯合聲明：澄清非官方漏洞回報管道",
-        "type": "news",
-        "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/"
-      },
-      {
-        "content": "OpenAI 調整了 ChatGPT 的用量限制策略，即日起 Chat、Work 與 Codex 模式將合併計算並共享使用額度。對於同時依賴日常對話互動與 Codex 進行高強度程式碼生成的開發者而言，工作流中的代碼生成將直接消耗整體額度，需重新評估調用分配與自動化策略。",
-        "id": "news:https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "publishedAt": "2026-12-16T09:10:24.509Z",
-        "title": "OpenAI 調整 ChatGPT 配額政策：Chat、Work 與 Codex 共享用量限制",
-        "type": "news",
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-      },
-      {
-        "content": "GitHub 官方機密掃描（Secret scanning）功能新增偵測規則，當儲存庫中出現 Datadog v2 應用程式金鑰或 Siemens 程式碼權杖時，系統將主動發出警報。使用 Datadog 監控平台或西門子工業自動化生態的開發團隊，可藉此防止高權限金鑰外洩至公開或內部專案。",
-        "id": "news:https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
-        "publishedAt": "2026-12-16T09:10:24.509Z",
-        "title": "GitHub Secret Scanning 新增 Datadog 與 Siemens 憑證偵測支援",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/"
-      },
-      {
-        "content": "NVIDIA 攜手 Kumo-Labs 發表表格語言預測模型（Tabular Language Prediction Model），將 In-Context Learning 能力帶入表格數據處理。此架構讓語言模型能更原生且精準地理解關聯式資料庫與表格特徵，大幅降低結構化資料與文字模型對接的工程複雜度。",
-        "id": "news:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-        "publishedAt": "2026-12-16T09:10:24.509Z",
-        "title": "NVIDIA 與 Kumo-Labs 推出表格語言預測模型，為 LLM 引入上下文表格學習",
-        "type": "news",
-        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
-      },
       {
         "content": "Google 推出專注於邏輯決策的模型 Gemini Decision 2。不同於傳統專注對話生成的語言模型，該模型針對多步驟決策、流程分流與策略判定進行強化，協助開發者構建更高穩定性與自主度的 AI Agent 系統。",
         "id": "news:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
@@ -964,368 +876,257 @@
         "title": "NoModem：僅用 5 美元 ESP32-S3 免數據機晶片與 SIM 卡實現 LTE 通訊",
         "type": "news",
         "url": "https://github.com/jonathanmuller/NoModem"
+      },
+      {
+        "content": "Cloudflare Workers 推出全新 OIDC 綁定（OIDC bindings）功能，讓 Worker 無需設定靜態金鑰即可向 AWS、Google Cloud、Anthropic 及 OpenAI 等外部雲端與 AI 服務進行驗證。此架構確保 OIDC JWT 或短期存取權杖完全不暴露給業務程式碼、日誌或第三方依賴，從根本上杜絕了憑證外洩與依賴鏈攻擊風險。",
+        "id": "news:https://blog.cloudflare.com/oidc-workers-bindings",
+        "publishedAt": "2026-12-19T22:56:38.299Z",
+        "title": "Cloudflare Workers 推出 OIDC 綁定：零靜態金鑰且程式碼完全不接觸憑證",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/oidc-workers-bindings/"
+      },
+      {
+        "content": "Kubernetes 在 v1.38 中將拓撲感知排程與 CompositePodGroup API 正式升級至 Beta。這項工作負載感知排程（WAS）能力專為分散式 AI/ML 訓練與批次運算設計，讓 kube-scheduler 能將一組 Pod 視為單一整體執行全有或全無（gang-scheduling）排程、網路拓撲聚集及統一搶占，大幅強化原生叢集調度分散式運算的能力。",
+        "id": "news:https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling",
+        "publishedAt": "2026-12-19T22:56:38.299Z",
+        "title": "Kubernetes v1.38：工作負載感知排程核心正式晉升 Beta",
+        "type": "news",
+        "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/"
+      },
+      {
+        "content": "針對前沿模型在自主研發與敏感領域的應用，官方發布擴充 AI 研究安全防護的新措施，進一步強化模型在涉及生物科技、硬體限制與高風險自動化實驗設計時的防護邊界與審查機制。這直接規範了開發者在呼叫前沿模型進行代碼生成與科學研究時的使用界限與防護觸發標準。",
+        "id": "news:https://anthropic.com/news/expanding-safeguards-ai-research",
+        "publishedAt": "2026-12-19T22:56:38.299Z",
+        "title": "擴大前沿 AI 研究防護措施：深化對敏感領域與自動化研究的治理",
+        "type": "news",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+        "content": "GitHub 宣布在企業層級全面推出（GA）針對 GitHub Mobile 上 Copilot 的獨立管理政策。企業管理者現在能夠集中控制各團隊是否被允許在行動端應用中使用 Copilot。這項更新讓採用 Copilot 的企業在落實企業資料治理、行動裝置合規以及維持開發彈性之間取得更精細的控制權。",
+        "id": "news:https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+        "publishedAt": "2026-12-19T22:56:38.299Z",
+        "title": "GitHub Mobile 正式支援企業級 Copilot 獨立存取政策",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
+      },
+      {
+        "content": "OpenAI 發表針對自主代理輔助研究的人類監督評估成果，深入追蹤 Codex 在設計實驗中所做出的決策，並量化人類研究員識別與介入這些決策的頻率。隨著工程開發與科學研究加速邁向 Agent 驅動模式，該研究為團隊評估代理自主性邊界、可解釋性與人機協作控制鏈提供了具體的度量架構。",
+        "id": "news:https://openai.com/index/human-oversight-of-ai-research",
+        "publishedAt": "2026-12-19T22:56:38.299Z",
+        "title": "OpenAI 發布 AI 代理研究中的人類監督度量研究",
+        "type": "news",
+        "url": "https://openai.com/index/human-oversight-of-ai-research"
+      },
+      {
+        "content": "GitHub 官方說明了如何在 Code Scanning 進階設定中配置與載入自訂 CodeQL 查詢。此更新允許資安與工程團隊跳脫預設規則集，針對企業內部的專有框架、私有 API 使用規範或特定架構漏洞編寫專屬靜態分析規則，大幅擴展了 DevSecOps 流程在 CI/CD 中精準防範特定安全風險的能力。",
+        "id": "news:https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+        "publishedAt": "2026-12-19T22:56:38.299Z",
+        "title": "GitHub Code Scanning 正式支援自訂 CodeQL 查詢",
+        "type": "news",
+        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+      },
+      {
+        "content": "Anthropic 近期推出標榜在建置過程中整合形式化驗證的 Rust 風格語言 Rattle，然而社群開發者在深入審查其開源實作後，在其宣稱經過形式化驗證的解析器中找出了三個實作漏洞。這項發現引發了編譯器社群廣泛討論，揭示了形式化驗證在實際軟體工程與邊界處理時可能存在的假設盲區，為依賴驗證工具的工程師敲響警鐘。",
+        "id": "news:https://modulovalue.com/blog/bugs-in-a-verified-parser",
+        "publishedAt": "2026-12-19T22:56:38.299Z",
+        "title": "開發者在 Anthropic 形式化驗證語言 Rattle 解析器中發現三項漏洞",
+        "type": "news",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+      },
+      {
+        "content": "開發者展示了在單張消費級 NVIDIA RTX 3090 顯示卡上，運行 95B 參數規模的 Mistral 5 Nano 模型並達到每秒 107.9 個 Token 的推論速度。透過量化最佳化、記憶體分級管理與推論引擎微調，證明了超大規模模型在邊緣端與個人開發設備上的部署可行性，顯著降低了本機高效能 AI 開發的硬體門檻。",
+        "id": "news:https://github.com/V3sr/chonk.cpp",
+        "publishedAt": "2026-12-19T22:56:38.299Z",
+        "title": "單張消費級 RTX 3090 達成 Mistral 5 Nano (95B) 每秒 107.9 Token 高速推論",
+        "type": "news",
+        "url": "https://github.com/V3sr/chonk.cpp"
+      },
+      {
+        "content": "社群發布針對 Qwen4 的 harness 轉接器設計，透過單一 LoRA 轉接器在各種推理運算強度下均能維持高效的 Agentic Coding 表現。傳統做法往往需要為不同思考深度或任務規模微調多組模型，該實作證明了單一適配器即可動態適應多層級推理，有效簡化了自動化程式碼生成與維護的部署架構。",
+        "id": "news:https://huggingface.co/blog/qwen4-harness-adapters",
+        "publishedAt": "2026-12-19T22:56:38.299Z",
+        "title": "Qwen4 Harness 轉接器：單一 LoRA 架構支援多層級推理的 Agent 編程",
+        "type": "news",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+      },
+      {
+        "content": "技術團隊針對 NVIDIA Nemotron 3.5 Transcribe 進行非英語情境的深度評測，發現輸入提示詞（Prompt）所採用的語言與格式對語音識別準確率有決定性影響。研究揭示了多模態模型在處理非英語轉錄時的注意力偏置機制，並為開發者提供了一套透過精準提示工程減少轉錄幻覺與字詞遺漏的實務指南。",
+        "id": "news:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "publishedAt": "2026-12-19T22:56:38.299Z",
+        "title": "NVIDIA Nemotron 3.5 Transcribe 實測：提示詞語言對語音識別準確度的關鍵影響",
+        "type": "news",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+      },
+      {
+        "content": "社群技術長文深入剖析當前主流 AI 基準測試（Benchmarks）的結構性問題，指出資料污染、評測過擬合以及過度追求單一指標導致測試分數與實際開發場景脫節。文章梳理了開發團隊在評估與挑選模型時應關注的盲點，並建議改以任務專屬評測集與端到端工程表現取代公開排行榜分數。",
+        "id": "news:https://hamel.dev/blog/posts/benchmarks",
+        "publishedAt": "2026-12-19T22:56:38.299Z",
+        "title": "揭開 AI 基準測試迷思：當前 LLM 評測飽和與真實開發體驗的落差分析",
+        "type": "news",
+        "url": "https://hamel.dev/blog/posts/benchmarks/"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-18T23:35:16.116Z",
+      "generatedAt": "2026-12-19T22:56:38.299Z",
       "items": [
         {
-          "content": "OpenAI 發布新一代 GPT-Live-1.2 模型，核心升級在於具備全雙工（full-duplex）視訊處理能力，支援使用者在串流視訊輸入的同時進行即時雙向語音與視覺互動，大幅降低延遲並提升對話自然度。對開發者而言，全雙工視訊能力使構建即時多模態 AI 代理、虛擬助理與遠距協作工具更加流暢，擺脫過往單向輪詢或半雙工切換帶來的卡頓體驗。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 2,
-          "sourceId": "hn",
-          "sourceTitle": "GPT‑Live‑1.2 with full-duplex video",
-          "sources": [
-            "hn",
-            "openai-blog"
-          ],
-          "title": "OpenAI 推出 GPT-Live-1.2 模型，支援全雙工視訊即時互動",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-          "weightedScore": 471
-        },
-        {
-          "content": "GitHub 宣布 Google 的 Gemini Helium 模型正式在 GitHub Copilot 全面推出（GA）。該模型特別針對代理型程式開發（agentic coding）與多步驟工具呼叫（tool calls）進行最佳化，能自主拆解複雜開發任務、依序執行工具鏈並驗證程式碼。這項整合讓開發者能直接在 Copilot 編輯器中調用 Gemini Helium 的長流程決策能力，有效提升大型專案重構、跨模組修復及自動化測試的執行效率。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Gemini Helium in GitHub Copilot",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "Google Gemini Helium 正式登陸 GitHub Copilot，強化自主 Agent 開發",
-          "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-          "weightedScore": 100
-        },
-        {
-          "content": "Anthropic 正式公開名為 Rattle 的全新程式語言。該語言專為高可靠性系統與形式化驗證設計，強調以嚴謹的語意規則消除常見記憶體與型別漏洞，並透過可驗證的解析器確保程式行為與規範一致。對於從事底層系統、AI 代理沙盒環境與關鍵安全設施的開發者而言，Rattle 提供了一種在編譯期即能證明程式正確性的工具，有助於降低高風險環境中的不可預期行為與零日漏洞風險。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Anthropic's Rattle Language",
-          "sources": [
-            "hn"
-          ],
-          "title": "Anthropic 推出 Rattle 程式語言，專注於形式化驗證與系統安全",
-          "url": "https://github.com/anthropics/rattle",
-          "weightedScore": 522
-        },
-        {
-          "content": "GitHub 宣布 GitHub Apps 正式支援 GitHub Actions 工作流程的工作負載身分同盟（Workload Federation）公開預覽。受信任的 Actions 工作流程可以直接向 GitHub App 換取短期存取權限，無需在儲存庫中硬編碼或配置長期金鑰與 Personal Access Token（PAT）。這項變更大幅減少了憑證洩漏與供應鏈攻擊的風險，讓 DevOps 團隊能以最小權限與零信任原則重構自動化部署與發布管線。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "GitHub Apps now trust Actions workflows as credentials",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub Apps 支援 Actions 工作流程作為認證憑證，提升 CI/CD 存取安全",
-          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-          "weightedScore": 100
-        },
-        {
-          "content": "針對美國國家安全局（NSA）發布的後量子密碼學（PQC）指引，Istio 產品安全工作小組（PSWG）與技術委員會發布最新安全與架構更新。官方評估了現行服務網格中 mTLS 與金鑰交換機制面對量子運算威脅的脆弱性，並提出在控制平面與資料平面逐步導入抗量子密碼演算法的規劃。這項更新直接影響倚賴 Istio 進行零信任架構與微服務通訊加密的企業，提醒維運團隊須提早規劃證書生命週期與加密套件的遷移策略。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "cncf-blog",
-          "sourceTitle": "Istio PQC Update",
-          "sources": [
-            "cncf-blog"
-          ],
-          "title": "Istio 發布後量子密碼學更新，應對 NSA 指引與安全架構調整",
-          "url": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
-          "weightedScore": 100
-        },
-        {
-          "content": "Google 與美國聯邦貿易委員會（FTC）達成和解，將支付 10 億美元並承諾允許學校使用者選擇退出 AI 模式。該和解源於對 AI 在教育環境中資料收集與未成年人隱私合規的審查。這項監管外部事件對教育科技（EdTech）與 AI 應用開發者釋出強烈訊號：在未成年人場景中部署 AI 必須提供明確的停用機制與嚴格的資料隔離標準，合規義務將成為產品架構設計的核心要素。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-          "sources": [
-            "hn"
-          ],
-          "title": "Google 達成 FTC 和解協議：支付 10 億美元並允許學校退出 AI 模式",
-          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-          "weightedScore": 624
-        },
-        {
-          "content": "GitHub 在程式碼掃描（Code Scanning）的 AI Scan 功能中新增弱密碼學與傳統加密演算法的告警支援。該功能可自動識別專案原始碼中使用的過期演算法（如 SHA-1、MD5 或不足長度的 RSA 金鑰），並協助團隊提早為後量子密碼學（PQC）遷移做準備。對安全與後端開發者而言，這項更新能直接整合進日常 CI 檢查流程，自動化排查潛在的加密合規風險與歷史技術債。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "AI Scan adds alerts for weak and classical cryptography",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub AI Scan 新增弱密碼學偵測，助開發者遷移至後量子架構",
-          "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-          "weightedScore": 100
-        },
-        {
-          "content": "RIPE NCC 日前發布更新的 RPKI Trust Anchor 憑證時引發連鎖故障，導致部分網路的 RPKI 驗證中斷，並直接衝擊網際網路的 BGP 路由傳播。技術分析深入檢視了 RPKI 快取失效時驗證路由器如何將合法前綴誤判或退回無效狀態，並提出降低路由震盪的緩解方案。對於網路工程師與 SRE 團隊，這份事後報告揭示了關鍵網路基礎設施在資安憑證滾動時的單點故障風險，並提供改進路由韌性的實戰經驗。",
+          "content": "Cloudflare Workers 推出全新 OIDC 綁定（OIDC bindings）功能，讓 Worker 無需設定靜態金鑰即可向 AWS、Google Cloud、Anthropic 及 OpenAI 等外部雲端與 AI 服務進行驗證。此架構確保 OIDC JWT 或短期存取權杖完全不暴露給業務程式碼、日誌或第三方依賴，從根本上杜絕了憑證外洩與依賴鏈攻擊風險。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "cloudflare-blog",
-          "sourceTitle": "Observing BGP during an RPKI outage",
+          "sourceTitle": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
           "sources": [
             "cloudflare-blog"
           ],
-          "title": "RIPE NCC 憑證更新引發 RPKI 故障：BGP 路由衝擊與事後分析",
-          "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+          "title": "Cloudflare Workers 推出 OIDC 綁定：零靜態金鑰且程式碼完全不接觸憑證",
+          "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
           "weightedScore": 50
         },
         {
-          "content": "OpenAI 官方工程部落格詳細揭露了 ChatGPT 內部打造 Intelligent UI 的架構細節。該系統捨棄單純的靜態 Markdown 渲染，改採全新定義的結構化回應格式，並結合伺服器端編譯器在串流傳輸過程中動態驗證語意，再由客戶端執行環境搭配平台原生渲染器即時組裝豐富互動介面。這篇技術架構解析為正在打造 AI Agent 互動介面、動態元件生成的前後端工程師提供了極佳的實作參考範本。",
+          "content": "Kubernetes 在 v1.38 中將拓撲感知排程與 CompositePodGroup API 正式升級至 Beta。這項工作負載感知排程（WAS）能力專為分散式 AI/ML 訓練與批次運算設計，讓 kube-scheduler 能將一組 Pod 視為單一整體執行全有或全無（gang-scheduling）排程、網路拓撲聚集及統一搶占，大幅強化原生叢集調度分散式運算的能力。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "kubernetes-blog",
+          "sourceTitle": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+          "sources": [
+            "kubernetes-blog"
+          ],
+          "title": "Kubernetes v1.38：工作負載感知排程核心正式晉升 Beta",
+          "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+          "weightedScore": 100
+        },
+        {
+          "content": "針對前沿模型在自主研發與敏感領域的應用，官方發布擴充 AI 研究安全防護的新措施，進一步強化模型在涉及生物科技、硬體限制與高風險自動化實驗設計時的防護邊界與審查機制。這直接規範了開發者在呼叫前沿模型進行代碼生成與科學研究時的使用界限與防護觸發標準。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Expanding our safeguards on AI research",
+          "sources": [
+            "hn"
+          ],
+          "title": "擴大前沿 AI 研究防護措施：深化對敏感領域與自動化研究的治理",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "weightedScore": 744
+        },
+        {
+          "content": "GitHub 宣布在企業層級全面推出（GA）針對 GitHub Mobile 上 Copilot 的獨立管理政策。企業管理者現在能夠集中控制各團隊是否被允許在行動端應用中使用 Copilot。這項更新讓採用 Copilot 的企業在落實企業資料治理、行動裝置合規以及維持開發彈性之間取得更精細的控制權。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "Separate policy for Copilot in GitHub Mobile",
+          "sources": [
+            "github-changelog-copilot"
+          ],
+          "title": "GitHub Mobile 正式支援企業級 Copilot 獨立存取政策",
+          "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+          "weightedScore": 100
+        },
+        {
+          "content": "OpenAI 發表針對自主代理輔助研究的人類監督評估成果，深入追蹤 Codex 在設計實驗中所做出的決策，並量化人類研究員識別與介入這些決策的頻率。隨著工程開發與科學研究加速邁向 Agent 驅動模式，該研究為團隊評估代理自主性邊界、可解釋性與人機協作控制鏈提供了具體的度量架構。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "openai-blog",
-          "sourceTitle": "How we built Intelligent UI in ChatGPT",
+          "sourceTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "sources": [
             "openai-blog"
           ],
-          "title": "深入解析 ChatGPT「Intelligent UI」架構：回應格式、編譯器與跨平台渲染",
-          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "title": "OpenAI 發布 AI 代理研究中的人類監督度量研究",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
           "weightedScore": 100
         },
         {
-          "content": "最新密碼學研究提出了一種在 L[1/2] 次指數時間內求解特定橢圓曲線離散對數問題（ECDLP）的演算法。橢圓曲線密碼學（ECC）是目前比特幣、TLS 憑證與 SSH 金鑰的安全性基石，過往普遍認為其安全性優於 RSA。這項演算法突破大幅縮短了破解理論時間，若進一步推廣至一般曲線，將對全球現代加密通訊產生顛覆性影響，也迫使密碼工程領域必須加速推動後量子密碼學（PQC）的替代部署。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 2,
-          "sourceId": "hn",
-          "sourceTitle": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-          "sources": [
-            "hn",
-            "lobsters-ai"
-          ],
-          "title": "密碼學重大突破：次指數時間 L[1/2] 求解橢圓曲線離散對數問題",
-          "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-          "weightedScore": 402
-        },
-        {
-          "content": "工程團隊分享在 Etched 專用推論晶片上最佳化 OpenAI 與開源模型的實作經驗。團隊在短短 28 小時內為 Kimi-K3 模型編寫並除錯客製化硬體核心（kernel），將推論效能壓榨至理論上限的 97%。文中詳細記錄了記憶體頻寬利用、算力調度與底層 ISA 指令最佳化的取捨歷程，對於從事 AI 推論部署、模型伺服優化與底層硬體加速的工程師而言具備高度參考價值。",
+          "content": "GitHub 官方說明了如何在 Code Scanning 進階設定中配置與載入自訂 CodeQL 查詢。此更新允許資安與工程團隊跳脫預設規則集，針對企業內部的專有框架、私有 API 使用規範或特定架構漏洞編寫專屬靜態分析規則，大幅擴展了 DevSecOps 流程在 CI/CD 中精準防範特定安全風險的能力。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "openai-blog",
-          "sourceTitle": "From better models to faster inference with Etched",
+          "sourceId": "github-blog-ai-ml",
+          "sourceTitle": "Adding custom CodeQL queries to Code Scanning",
           "sources": [
-            "openai-blog"
+            "github-blog-ai-ml"
           ],
-          "title": "在 Etched 晶片上實作高效推論：28 小時將 Kimi-K3 最佳化至 97% 效能上限",
-          "url": "https://openai.com/index/faster-inference-with-etched",
+          "title": "GitHub Code Scanning 正式支援自訂 CodeQL 查詢",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
           "weightedScore": 100
         },
         {
-          "content": "社群釋出名為 Opensky 的開源專案，作為 OpenAI Skydive 遙測與監控分析平台的輕量替代方案。該專案旨在擺脫專有雲端服務的綁定，提供開發者自我裝載（self-hosted）且高度相容的觀察性架構，具備極低的資源消耗與透明的資料流控制。對於需要對大型模型工作負載進行即時監控、又受限於隱私規範不能使用第三方 SaaS 服務的團隊而言，提供了極具彈性的基礎設施選項。",
+          "content": "Anthropic 近期推出標榜在建置過程中整合形式化驗證的 Rust 風格語言 Rattle，然而社群開發者在深入審查其開源實作後，在其宣稱經過形式化驗證的解析器中找出了三個實作漏洞。這項發現引發了編譯器社群廣泛討論，揭示了形式化驗證在實際軟體工程與邊界處理時可能存在的假設盲區，為依賴驗證工具的工程師敲響警鐘。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Opensky – Open-source alternative to OpenAI Skydive",
+          "sourceTitle": "Three bugs in Anthropic's verified Rattle parser",
           "sources": [
             "hn"
           ],
-          "title": "開源替代方案 Opensky：重現 OpenAI Skydive 功能的高效實作",
-          "url": "https://github.com/saadkamal/opensky",
-          "weightedScore": 603
+          "title": "開發者在 Anthropic 形式化驗證語言 Rattle 解析器中發現三項漏洞",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "weightedScore": 557
         },
         {
-          "content": "開源專案 modus 實作了一套可直接在裸機（或 QEMU）啟動的自我託管 Common Lisp 系統。該系統不依賴任何底層 OS，直接在硬體上開機進入具備網路協定堆疊、SSH 伺服器與密碼學支援的 Lisp REPL 環境，並內建可攜式虛擬機器（MVM）支援 9 種 CPU 架構原生轉換。其「無作業系統」極簡架構消除了傳統 OS 龐大的攻擊面，為安全攸關運算與極限系統程式設計展示了前衛的工程實踐。",
+          "content": "開發者展示了在單張消費級 NVIDIA RTX 3090 顯示卡上，運行 95B 參數規模的 Mistral 5 Nano 模型並達到每秒 107.9 個 Token 的推論速度。透過量化最佳化、記憶體分級管理與推論引擎微調，證明了超大規模模型在邊緣端與個人開發設備上的部署可行性，顯著降低了本機高效能 AI 開發的硬體門檻。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "lobsters-ai",
-          "sourceTitle": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+          "sourceId": "hn",
+          "sourceTitle": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
           "sources": [
-            "lobsters-ai"
+            "hn"
           ],
-          "title": "modus：無底層作業系統、直接於裸機啟動的自我託管 Common Lisp",
-          "url": "https://modus-lisp.github.io/",
+          "title": "單張消費級 RTX 3090 達成 Mistral 5 Nano (95B) 每秒 107.9 Token 高速推論",
+          "url": "https://github.com/V3sr/chonk.cpp",
+          "weightedScore": 408
+        },
+        {
+          "content": "社群發布針對 Qwen4 的 harness 轉接器設計，透過單一 LoRA 轉接器在各種推理運算強度下均能維持高效的 Agentic Coding 表現。傳統做法往往需要為不同思考深度或任務規模微調多組模型，該實作證明了單一適配器即可動態適應多層級推理，有效簡化了自動化程式碼生成與維護的部署架構。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "huggingface-blog",
+          "sourceTitle": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "sources": [
+            "huggingface-blog"
+          ],
+          "title": "Qwen4 Harness 轉接器：單一 LoRA 架構支援多層級推理的 Agent 編程",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
           "weightedScore": 100
         },
         {
-          "content": "安全研究人員揭露 1Password 瀏覽器擴充套件的自動填入（autofill）機制存在資安缺陷，惡意網頁可利用隱藏欄位誘使外掛程式自動注入機敏資料，導致使用者的真實姓名、電子郵件地址以及部分信用卡卡號外洩。這項漏洞直接衝擊密碼管理器的安全信任模型，開發者在設計前端表單與敏感憑證交互時，應特別注意不可信任 DOM 環境下的自動填充防護機制，避免隱藏輸入框攻擊。",
+          "content": "技術團隊針對 NVIDIA Nemotron 3.5 Transcribe 進行非英語情境的深度評測，發現輸入提示詞（Prompt）所採用的語言與格式對語音識別準確率有決定性影響。研究揭示了多模態模型在處理非英語轉錄時的注意力偏置機制，並為開發者提供了一套透過精準提示工程減少轉錄幻覺與字詞遺漏的實務指南。",
           "degraded": false,
-          "domain": "general",
+          "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "1Password autofill leaked name, email and partial card numbers",
+          "sourceId": "huggingface-blog",
+          "sourceTitle": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
           "sources": [
-            "hn"
+            "huggingface-blog"
           ],
-          "title": "1Password 自動填入機制爆安全漏洞，洩漏使用者姓名、Email 與卡號",
-          "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-          "weightedScore": 567
+          "title": "NVIDIA Nemotron 3.5 Transcribe 實測：提示詞語言對語音識別準確度的關鍵影響",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "weightedScore": 100
         },
         {
-          "content": "開源專案 NoModem 展示了一項驚人的嵌入式工程突破：僅使用售價約 5 美元的 ESP32-S3 微控制器，在完全不依賴專用蜂巢式數據機晶片（modem chip）與實體 SIM 卡的情況下，純粹透過軟體定義與底層射頻調變實現了 LTE 網路通訊。這項實作打破了物聯網裝置對昂貴數據機模組的依賴，為邊緣運算、極限物聯網感測器通訊與韌體底層協定模擬開闢了全新可能。",
+          "content": "社群技術長文深入剖析當前主流 AI 基準測試（Benchmarks）的結構性問題，指出資料污染、評測過擬合以及過度追求單一指標導致測試分數與實際開發場景脫節。文章梳理了開發團隊在評估與挑選模型時應關注的盲點，並建議改以任務專屬評測集與端到端工程表現取代公開排行榜分數。",
           "degraded": false,
-          "domain": "general",
+          "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "sourceTitle": "Lies, damned lies, and AI benchmarks",
           "sources": [
             "hn"
           ],
-          "title": "NoModem：僅用 5 美元 ESP32-S3 免數據機晶片與 SIM 卡實現 LTE 通訊",
-          "url": "https://github.com/jonathanmuller/NoModem",
-          "weightedScore": 655
+          "title": "揭開 AI 基準測試迷思：當前 LLM 評測飽和與真實開發體驗的落差分析",
+          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "weightedScore": 543
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
-      "url": "https://github.com/postmanlabs/postman-app-support/issues/14370"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Google will turn off search for schools that reject AI",
-      "url": "https://nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
-      "url": "https://news.ycombinator.com/item?id=50352757"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "cncf-blog",
-      "sources": [
-        "cncf-blog"
-      ],
-      "title": "OpenKruise Agents v0.6.0: Leaping ahead in agent Sandbox security and automation",
-      "url": "https://cncf.io/blog/2026/11/03/openkruise-agents-v0-6-0-leaping-ahead-in-agent-sandbox-security-and-automation"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "BYOK and enterprise custom models in the Copilot usage API",
-      "url": "https://github.blog/changelog/2026-11-03-byok-and-enterprise-custom-models-in-the-copilot-usage-api"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "github-next",
-      "sources": [
-        "github-next"
-      ],
-      "title": "Limit what agents learn about private repos with enclaves",
-      "url": "https://githubnext.com/posts/enclaves"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "GitHub Copilot is now available in JetBrains Air",
-      "url": "https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "Alibaba's Qwen Code repo just leaked qwen4-max, qwen4-coder-plus, and qwen4-omni-120b",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1xmitzx/alibabas_qwen_code_repo_just_leaked_qwen4max"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Goldman Sachs restricted Claude Code for bankers — but made one surprising exception",
-      "url": "https://thenewstack.io/ai-coding-agents-security"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn",
-        "simonwillison"
-      ],
-      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-      "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "lobsters-ai",
-      "sources": [
-        "lobsters-ai"
-      ],
-      "title": "An easy way to try local AI with braindead-local-intelligence",
-      "url": "https://dataswamp.org/~solene/2026-11-01-braindead-local-intelligence.html"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "British fintech Revolut slashes AI coding costs 10x by cutting out Claude and going self-hosted",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1xn568h/british_fintech_revolut_slashes_ai_coding_costs"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "lobsters-devops",
-      "sources": [
-        "lobsters-devops"
-      ],
-      "title": "Expose only share links of a private service with caddy",
-      "url": "https://dataswamp.org/~solene/2026-10-21-caddy-forward-auth-public-share-links.html"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-11-04T00:34:16.383Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Ubuntu still has not released patch for Linux 0day RCE in almost 3 weeks",
-      "url": "https://freenode.net/article/ubuntu-lts-kernels-still-unfixed-for-critical-cve-2026-98432"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-11-05T00:51:21.635Z",
@@ -6708,6 +6509,116 @@
       ],
       "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
       "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-19T22:56:38.299Z",
+      "sourceId": "cloudflare-blog",
+      "sources": [
+        "cloudflare-blog"
+      ],
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-19T22:56:38.299Z",
+      "sourceId": "kubernetes-blog",
+      "sources": [
+        "kubernetes-blog"
+      ],
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+      "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-19T22:56:38.299Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-19T22:56:38.299Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-19T22:56:38.299Z",
+      "sourceId": "openai-blog",
+      "sources": [
+        "openai-blog"
+      ],
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-19T22:56:38.299Z",
+      "sourceId": "github-blog-ai-ml",
+      "sources": [
+        "github-blog-ai-ml"
+      ],
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-19T22:56:38.299Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-19T22:56:38.299Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-19T22:56:38.299Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-19T22:56:38.299Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-19T22:56:38.299Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks"
     }
   ]
 }
