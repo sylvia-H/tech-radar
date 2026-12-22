@@ -1,40 +1,58 @@
 {
   "board": {
-    "552877440": {
+    "612230": {
       "domain": "frontend-backend",
-      "firstSeenAt": "2026-12-14T08:57:51.445Z",
-      "fullName": "juspay/hyperswitch",
-      "language": "Rust",
+      "firstSeenAt": "2026-12-22T02:03:22.624Z",
+      "fullName": "nvm-sh/nvm",
+      "language": "Shell",
       "rank": 10,
-      "starsThisWeek": 875,
-      "url": "https://github.com/juspay/hyperswitch"
+      "starsThisWeek": 193,
+      "url": "https://github.com/nvm-sh/nvm"
     },
-    "1086419061": {
+    "997390194": {
       "domain": "ai",
-      "firstSeenAt": "2026-12-14T08:57:51.445Z",
-      "fullName": "hindsightai/hindsight",
+      "firstSeenAt": "2026-12-22T02:03:22.624Z",
+      "fullName": "BitterSecurity/Decepticon",
       "language": "Python",
-      "rank": 3,
-      "starsThisWeek": 7709,
-      "url": "https://github.com/hindsightai/hindsight"
+      "rank": 2,
+      "starsThisWeek": 8514,
+      "url": "https://github.com/BitterSecurity/Decepticon"
     },
-    "1136590548": {
+    "1087192965": {
       "domain": "ai",
-      "firstSeenAt": "2026-12-14T08:57:51.445Z",
-      "fullName": "affaan-m/ECC",
-      "language": "JavaScript",
-      "rank": 8,
-      "starsThisWeek": 5046,
-      "url": "https://github.com/affaan-m/ECC"
+      "firstSeenAt": "2026-12-22T02:03:22.624Z",
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "language": "HTML",
+      "rank": 7,
+      "starsThisWeek": 4857,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
     },
     "1148788086": {
       "domain": "ai",
       "firstSeenAt": "2026-11-08T23:38:50.039Z",
       "fullName": "mattpocock/skills",
       "language": "Shell",
-      "rank": 5,
-      "starsThisWeek": 5352,
+      "rank": 4,
+      "starsThisWeek": 7815,
       "url": "https://github.com/mattpocock/skills"
+    },
+    "1172963839": {
+      "domain": "ai",
+      "firstSeenAt": "2026-12-22T02:03:22.624Z",
+      "fullName": "openai/plugins",
+      "language": "JavaScript",
+      "rank": 8,
+      "starsThisWeek": 3891,
+      "url": "https://github.com/openai/plugins"
+    },
+    "1177402105": {
+      "domain": "ai",
+      "firstSeenAt": "2026-12-22T02:03:22.624Z",
+      "fullName": "heygen-com/hyperframes",
+      "language": "TypeScript",
+      "rank": 3,
+      "starsThisWeek": 7969,
+      "url": "https://github.com/heygen-com/hyperframes"
     },
     "1183888342": {
       "domain": "ai",
@@ -42,53 +60,35 @@
       "fullName": "stablyai/orca",
       "language": "TypeScript",
       "rank": 1,
-      "starsThisWeek": 19830,
+      "starsThisWeek": 19593,
       "url": "https://github.com/stablyai/orca"
     },
-    "1211139949": {
-      "domain": "ai",
-      "firstSeenAt": "2026-12-14T08:57:51.445Z",
-      "fullName": "tt-a1i/archify",
-      "language": "JavaScript",
-      "rank": 6,
-      "starsThisWeek": 5253,
-      "url": "https://github.com/tt-a1i/archify"
-    },
-    "1212568469": {
+    "1233418417": {
       "domain": "frontend-backend",
-      "firstSeenAt": "2026-12-07T01:49:47.854Z",
-      "fullName": "ArnasDon/wacrm",
+      "firstSeenAt": "2026-12-22T02:03:22.624Z",
+      "fullName": "bookorbit/bookorbit",
       "language": "TypeScript",
       "rank": 9,
-      "starsThisWeek": 1237,
-      "url": "https://github.com/ArnasDon/wacrm"
+      "starsThisWeek": 726,
+      "url": "https://github.com/bookorbit/bookorbit"
     },
     "1266797999": {
       "domain": "ai",
       "firstSeenAt": "2026-12-07T01:49:47.854Z",
       "fullName": "DietrichGebert/ponytail",
       "language": "JavaScript",
-      "rank": 4,
-      "starsThisWeek": 6037,
+      "rank": 6,
+      "starsThisWeek": 4858,
       "url": "https://github.com/DietrichGebert/ponytail"
     },
-    "1304957651": {
+    "1393935935": {
       "domain": "ai",
-      "firstSeenAt": "2026-12-14T08:57:51.445Z",
-      "fullName": "RinDig/icm-architect",
-      "language": "Python",
-      "rank": 7,
-      "starsThisWeek": 5251,
-      "url": "https://github.com/RinDig/icm-architect"
-    },
-    "1385946301": {
-      "domain": "ai",
-      "firstSeenAt": "2026-12-14T08:57:51.445Z",
-      "fullName": "Niko1221/Strata",
-      "language": "C++",
-      "rank": 2,
-      "starsThisWeek": 9653,
-      "url": "https://github.com/Niko1221/Strata"
+      "firstSeenAt": "2026-12-22T02:03:22.624Z",
+      "fullName": "Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "rank": 5,
+      "starsThisWeek": 6203,
+      "url": "https://github.com/Leonxlnx/cinetic"
     }
   },
   "intros": {
@@ -196,6 +196,10 @@
       "intro": "OpenCode 是一個開源的 AI 程式碼代理工具，旨在協助開發者進行軟體開發。提供桌面應用程式與命令列安裝方式，內建具備完整存取權的 build 代理、用於分析與探索程式碼的唯讀 plan 代理，以及支援複雜搜尋的 general 子代理，讓使用者能透過 Tab 鍵輕鬆切換，適合進行程式碼探索、變更規劃與日常開發工作。",
       "introAt": "2026-10-25T22:29:10.259Z"
     },
+    "997390194": {
+      "intro": "Decepticon 是一個跳脫傳統「執行 nmap 並產出報告」的專業自主式紅隊 AI 代理專案，專為真實且具深度的資安滲透測試與攻擊鏈模擬而設計。其核心特色包含基於 Python（正逐步向 Rust 與 Quantum Agent 遷移）與 LangGraph 架構的互動式終端機介面、Docker Compose 本地端微服務堆疊，並支援作為 Python 程式庫（pip）進行擴充或整合至 Claude Code 與 Codex 等編碼代理中。…",
+      "introAt": "2026-12-22T02:03:22.624Z"
+    },
     "997737944": {
       "intro": "RuView 透過 ESP32 節點擷取 WiFi 信道狀態資訊（CSI），將無線電波轉化為空間感知系統，實現無需攝影機或穿戴裝置的非接觸式監測。系統能即時偵測人體存在、呼吸心跳、跌倒與活動狀態，精準度高且支援區域映射。完整支援 Home Assistant、Apple Home 及 Matter 生態系，適合居家自動化、安全監控與長照健康管理。所有運算皆在邊緣裝置完成，無需雲端連線，保護個人隱私。",
       "introAt": "2026-07-26T23:05:01.196Z"
@@ -255,6 +259,10 @@
     "1086419061": {
       "intro": "Hindsight 專為 AI 代理打造，超越傳統 RAG 與知識圖譜，實現能隨時間真正學習而非僅僅回憶對話的長期記憶系統。具備頂尖基準效能與多種架構支援。核心特色包含自動存取記憶的 LLM 包裝器、保留與反思機制，以及支援超過 60 種整合平台。適用於企業生產環境、AI 新創及各種主流程式碼代理與開發框架。",
       "introAt": "2026-09-27T22:58:16.977Z"
+    },
+    "1087192965": {
+      "intro": "這個專案旨在提供 Claude Code 的最佳實踐與實戰指南，幫助開發者從 Vibe Coding 邁向 Agentic Engineering。核心特色涵蓋 Subagents、Commands、Skills、Hooks、MCP 伺服器設定，以及 Ultrareview、自動模式與跨模型協作等進階功能。適合所有想深入掌握 Anthropic AI 代理人工具、優化工程工作流程與提示詞工程的開發者。",
+      "introAt": "2026-12-22T02:03:22.624Z"
     },
     "1097346685": {
       "intro": "專案旨在解決 AI 產出前端設計千篇一律的問題（如 Inter 字體、紫藍色漸層與過度巢狀卡片）。核心包含 1 組核心技能、24 個設計指令、即時瀏覽器迭代，以及 59 項無需 API 金鑰的確定性偵測規則，並透過 PRODUCT.md 記錄持久產品真相。適合使用 AI 編碼工具進行前端開發、需精進介面設計與維持專案風格一致性的開發者與團隊。",
@@ -335,6 +343,10 @@
     "1170821064": {
       "intro": "Paperclip 解決了同時管理多個 AI 代理時失控、缺乏架構與成本暴衝的問題。這是一個結合 Node.js 與 React 的開源 AI 代理團隊協調平台，提供組織圖、預算控制、目標對齊與心跳機制，讓使用者能像管理任務一樣經營自動化 AI 企業。適合想建立自主 AI 組織、整合多種 AI 代理（如 Claude Code、Codex 等）並進行 24/7 遠端監督與成本稽核的團隊與開發者。",
       "introAt": "2026-09-27T22:58:16.977Z"
+    },
+    "1172963839": {
+      "intro": "本專案提供一組 Codex 插件範例，解決開發者建立與擴充外掛功能的需求。核心特色包含標準的插件清單與多樣化介面配置，並收錄 Figma、Notion、iOS 與 macOS 應用開發、Web 應用、Expo、Netlify、Remotion 及 Google Slides 等豐富範例。適合希望了解 Codex 插件架構、擴充 AI 輔助開發工作流程與應用整合的開發者使用。",
+      "introAt": "2026-12-22T02:03:22.624Z"
     },
     "1173848034": {
       "intro": "Openship 是一個開源且可自託管的部署平台，能自動化處理應用程式的建置、部署、路由與 TLS 加密，徹底簡化 CI/CD 流程。透過 Desktop App、網頁儀表板或 CLI，即可輕鬆將程式碼發布至伺服器或雲端。無論是個人開發者透過桌面軟體進行快速部署，或是團隊需要持續整合與伺服器自動化維運，Openship 都能提供彈性且高效的託管解決方案。",
@@ -432,6 +444,10 @@
       "intro": "Prime Agent 是一個開源的編碼與研究代理，專為通用與長時間運作的任務設計。它透過遞迴語言模型與持續骨架（Continual Harness），讓背景執行的常駐行程、子代理協同與 IPython 環境跨越單一對話視窗持續運作。核心特色包含程式化控制、動態技能建立、代理間直接通訊與背景守護行程。適合需要長時間運作、自動化評估與複雜研究任務的開發者使用。",
       "introAt": "2026-08-16T22:30:27.586Z"
     },
+    "1233418417": {
+      "intro": "BookOrbit 是一個開源且完全自主託管的數位圖書館與閱讀平台，整合電子書、PDF、有聲書與漫畫。支援多裝置進度同步、畫線筆記、朗讀功能、AI 閱讀助手及 OPDS 傳輸，並提供 iOS、Android、Apple Watch 官方應用程式與 KOReader 外掛。適合重視資料自主權，想將所有數位閱讀與聆聽內容集中管理、跨裝置無縫接續的讀者使用。",
+      "introAt": "2026-12-22T02:03:22.624Z"
+    },
     "1237819660": {
       "intro": "專案旨在解決 AI 代理在處理資安逆向與滲透時，不知該選擇何種工具及工作流程的問題。核心特色為提供一套結構化的技能路由包，包含 41 條路由規則、42 個追蹤模組及 163 個回歸測試案例，確保跨平台執行一致性。適用於讓 Claude Code、Cursor 等 AI 用戶端在面對 APK、二進位檔、前端 JS 加密、CTF 挑戰或惡意軟體分析時，能精準導向對應的方法論與可重複的工作流程。",
       "introAt": "2026-08-09T22:40:29.356Z"
@@ -516,6 +532,10 @@
       "intro": "Strata 讓你能在自己的電腦上免費、開源地執行強大 AI，無需帳號即可進行對話、寫程式與處理圖片。本專案提供桌面應用程式與終端機介面，支援 Windows、Linux 及 Mac（包含 NVIDIA、AMD、Intel 與 Apple Silicon 等多種硬體），並透過相容的 API 整合各種熱門開發工具。適合想要兼顧隱私、在地端直接運作大型語言模型的開發者與一般使用者。",
       "introAt": "2026-12-14T08:57:51.445Z"
     },
+    "1393935935": {
+      "intro": "Cinetic 讓 AI 程式碼助理具備動態設計能力，只要給予簡報需求，就能自動撰寫腳本、製作動畫、搭配音樂並匯出高畫質影片，同時提供可修改的原始程式碼。核心特色包含排版與動態基準控制、多種合成特效與本地音訊工作室。適合需要為產品發布、功能展示或更新說明快速製作宣傳影片的開發者與團隊。",
+      "introAt": "2026-12-22T02:03:22.624Z"
+    },
     "1408371739": {
       "intro": "這是一個以 TypeScript 打造的 ASCII 動態藝術函式庫，專為極簡與終端機風格網站設計，在不破壞復古排版的前提下為頁面增添微動效。內含 217 種豐富組件，從色彩場景、載入動畫到圖標與物理效果應有盡有。支援 React、Next.js、Astro、Web Components 或純 HTML，也能在終端機中直接播放，並提供適用於 GitHub README 的動態 SVG 與自訂橫幅製作工具。",
       "introAt": "2026-10-11T23:37:19.365Z"
@@ -557,198 +577,14 @@
       "introAt": "2026-12-07T01:49:47.854Z"
     }
   },
-  "lastBoardPushAt": "2026-12-14T08:57:51.445Z",
-  "lastNewsPushAt": "2026-12-20T23:23:24.500Z",
+  "lastBoardPushAt": "2026-12-22T02:03:22.624Z",
+  "lastNewsPushAt": "2026-12-22T02:03:22.624Z",
   "publish": {
     "boardSummary": {
-      "generatedAt": "2026-12-14T08:57:51.445Z",
-      "summary": "本次綜合榜首為 stablyai/orca，共有 6 個新進、2 個竄升與 1 個下降，其中新進與竄升集中於 AI 6 個及前後端 2 個領域。"
+      "generatedAt": "2026-12-22T02:03:22.624Z",
+      "summary": "本次技術雷達榜單由 stablyai/orca 奪得 #1，共迎來 7 個新進與 1 個竄升項目，其中 AI 佔 6 個、前後端 2 個，另有 1 個項目下降。"
     },
     "feed": [
-      {
-        "content": "Google DeepMind 正式發布新一代音樂生成模型 Lyria 4。該版本將音樂生成從單純的文字產出進化為人機協同製作（co-production）流程，讓音訊應用開發者與創作者能對生成音樂的結構、樂器層次與風格進行更精細的控制，為新一代 AI 音訊工作流程提供技術基礎。",
-        "id": "news:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-        "publishedAt": "2026-12-17T23:50:46.142Z",
-        "title": "Google DeepMind 推出音樂生成模型 Lyria 4，轉向協同創作模式",
-        "type": "news",
-        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
-      },
-      {
-        "content": "IBM 正式發布 Granite Switch 4.1.2。該版本專注於透過智慧切換機制輔助與擴展前沿大語言模型（Frontier Models）的運作，協助開發者在多模型架構下更靈活地路由請求、平衡推論效能與成本，以提高複雜 AI 系統的整體效率與穩定度。",
-        "id": "news:https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-        "publishedAt": "2026-12-17T23:50:46.142Z",
-        "title": "IBM 發布 Granite Switch 4.1.2，優化前沿大模型調度與增強機制",
-        "type": "news",
-        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
-      },
-      {
-        "content": "本文深入探討 Spring Boot 4 下的觀測性架構，分析官方 spring-boot-starter-opentelemetry 與 OpenTelemetry 社群 starter 在依賴與配置路徑上的實質差異。文章建議開發者在複製依賴前明確選定路徑，並說明如何結合 Micrometer Observation 與 OpenTelemetry 進行應用層操作埋點，為維運與後端工程師釐清了 Spring 生態系現代 APM 的整合陷阱。",
-        "id": "news:https://cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer",
-        "publishedAt": "2026-12-17T23:50:46.142Z",
-        "title": "Spring Boot 4 監控實踐：解析 OpenTelemetry Starter 與 Micrometer 配置差異",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/"
-      },
-      {
-        "content": "社群技術實踐分享了如何將 Molmo 3 多模態模型的新特性導入 vLLM 推論引擎，具體實現了影像分割（segmentation）與無文字指示（text-free pointing）能力。這項底層推論擴充為需要處理精確視覺定位與互動式圖像任務的開發者，提供了在高吞吐量推論框架下部署前沿多模態視覺模型的高效方案。",
-        "id": "news:https://huggingface.co/blog/allenai/molmo3-vllm",
-        "publishedAt": "2026-12-17T23:50:46.142Z",
-        "title": "為 vLLM 整合 Molmo 3 的影像分割與無文字指示推論功能",
-        "type": "news",
-        "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
-      },
-      {
-        "content": "本文深入解析如何對 NVIDIA Nemotron 3.5 Decision 模型進行微調，以最佳化 AI Agent 架構中的模型任務交接（Model Handoff）。文章針對多代理工作流程中的決策邊界與上下文轉移進行技術探討，為開發複雜自主代理系統的工程師提供了具體的決策模型微調策略。",
-        "id": "news:https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-        "publishedAt": "2026-12-17T23:50:46.142Z",
-        "title": "微調 NVIDIA Nemotron 3.5 Decision 模型以實現 Multi-Agent 任務交接",
-        "type": "news",
-        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
-      },
-      {
-        "content": "開發團隊探討了擺脫 Electron 臃腫架構的工程實踐，介紹如何基於 Rune 框架以 Rust 原生桌面技術與 Web 結合開發應用程式。此架構大幅降低了記憶體佔用並提升執行效能，為尋求輕量化、高效能跨平台桌面應用的前端與後端開發者提供了一種具吸引力的現代化替代方案。",
-        "id": "news:https://opencode.ai/changelog/v2.6.0",
-        "publishedAt": "2026-12-17T23:50:46.142Z",
-        "title": "告別 Electron：採用 Rune 打造跨平台原生桌面與 Web 應用",
-        "type": "news",
-        "url": "https://opencode.ai/changelog/v2.6.0"
-      },
-      {
-        "content": "一項最新的程式碼基準測試顯示，新發布的 DeepSeek Flash 在特定程式生成與除錯指標上擊敗了 Claude Sonnet 5.5 與 GPT-6 Astra。這項實測為評估與選擇程式輔助開發（Coding Agent）模型的工程師提供了最新的量化參考數據，顯示開源及高性價比模型在程式碼任務上的競爭力迅速提升。",
-        "id": "news:https://requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-        "publishedAt": "2026-12-17T23:50:46.142Z",
-        "title": "程式基準測試評測：新型 DeepSeek Flash 超越 Sonnet 5.5 與 GPT-6 Astra",
-        "type": "news",
-        "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
-      },
-      {
-        "content": "資安研究揭露了一項影響 Linux 核心 v4.20 之後所有版本的本地權限提升（Privilege Escalation）漏洞。攻擊者可利用此漏洞繞過安全限制取得 root 最高權限。此漏洞波及廣泛的 Linux 發行版與伺服器環境，維運團隊與系統工程師應密切關注官方修補更新並儘速排程核心升級。",
-        "id": "news:https://seclists.org/oss-sec/2026/q4/1214",
-        "publishedAt": "2026-12-17T23:50:46.142Z",
-        "title": "影響 v4.20 起所有版本的 Linux 本地權限提升重大漏洞遭揭露",
-        "type": "news",
-        "url": "https://seclists.org/oss-sec/2026/q4/1214"
-      },
-      {
-        "content": "研究指出 iOS 系統存在權限控制缺陷，當使用者在權限提示中點擊「不允許（Don't Allow）」時，特定應用程式仍可繞過限制成功存取相機硬體。這項安全隱憂直接暴露了行動作業系統權限隔離機制的潛在漏洞，對行動安全研究者與 iOS 開發者在權限合規及沙盒機制設計上具有重要警示意義。",
-        "id": "news:https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass",
-        "publishedAt": "2026-12-17T23:50:46.142Z",
-        "title": "iOS 隱私權限漏洞：用戶點擊「不允許」仍未能阻止 App 存取相機",
-        "type": "news",
-        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
-      },
-      {
-        "content": "OpenAI 發布新一代 GPT-Live-1.2 模型，核心升級在於具備全雙工（full-duplex）視訊處理能力，支援使用者在串流視訊輸入的同時進行即時雙向語音與視覺互動，大幅降低延遲並提升對話自然度。對開發者而言，全雙工視訊能力使構建即時多模態 AI 代理、虛擬助理與遠距協作工具更加流暢，擺脫過往單向輪詢或半雙工切換帶來的卡頓體驗。",
-        "id": "news:https://openai.com/index/introducing-gpt-live-1-2",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "OpenAI 推出 GPT-Live-1.2 模型，支援全雙工視訊即時互動",
-        "type": "news",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2/"
-      },
-      {
-        "content": "GitHub 宣布 Google 的 Gemini Helium 模型正式在 GitHub Copilot 全面推出（GA）。該模型特別針對代理型程式開發（agentic coding）與多步驟工具呼叫（tool calls）進行最佳化，能自主拆解複雜開發任務、依序執行工具鏈並驗證程式碼。這項整合讓開發者能直接在 Copilot 編輯器中調用 Gemini Helium 的長流程決策能力，有效提升大型專案重構、跨模組修復及自動化測試的執行效率。",
-        "id": "news:https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "Google Gemini Helium 正式登陸 GitHub Copilot，強化自主 Agent 開發",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
-      },
-      {
-        "content": "Anthropic 正式公開名為 Rattle 的全新程式語言。該語言專為高可靠性系統與形式化驗證設計，強調以嚴謹的語意規則消除常見記憶體與型別漏洞，並透過可驗證的解析器確保程式行為與規範一致。對於從事底層系統、AI 代理沙盒環境與關鍵安全設施的開發者而言，Rattle 提供了一種在編譯期即能證明程式正確性的工具，有助於降低高風險環境中的不可預期行為與零日漏洞風險。",
-        "id": "news:https://github.com/anthropics/rattle",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "Anthropic 推出 Rattle 程式語言，專注於形式化驗證與系統安全",
-        "type": "news",
-        "url": "https://github.com/anthropics/rattle"
-      },
-      {
-        "content": "GitHub 宣布 GitHub Apps 正式支援 GitHub Actions 工作流程的工作負載身分同盟（Workload Federation）公開預覽。受信任的 Actions 工作流程可以直接向 GitHub App 換取短期存取權限，無需在儲存庫中硬編碼或配置長期金鑰與 Personal Access Token（PAT）。這項變更大幅減少了憑證洩漏與供應鏈攻擊的風險，讓 DevOps 團隊能以最小權限與零信任原則重構自動化部署與發布管線。",
-        "id": "news:https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "GitHub Apps 支援 Actions 工作流程作為認證憑證，提升 CI/CD 存取安全",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
-      },
-      {
-        "content": "針對美國國家安全局（NSA）發布的後量子密碼學（PQC）指引，Istio 產品安全工作小組（PSWG）與技術委員會發布最新安全與架構更新。官方評估了現行服務網格中 mTLS 與金鑰交換機制面對量子運算威脅的脆弱性，並提出在控制平面與資料平面逐步導入抗量子密碼演算法的規劃。這項更新直接影響倚賴 Istio 進行零信任架構與微服務通訊加密的企業，提醒維運團隊須提早規劃證書生命週期與加密套件的遷移策略。",
-        "id": "news:https://cncf.io/blog/2026/12/18/istio-pqc-update",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "Istio 發布後量子密碼學更新，應對 NSA 指引與安全架構調整",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/"
-      },
-      {
-        "content": "Google 與美國聯邦貿易委員會（FTC）達成和解，將支付 10 億美元並承諾允許學校使用者選擇退出 AI 模式。該和解源於對 AI 在教育環境中資料收集與未成年人隱私合規的審查。這項監管外部事件對教育科技（EdTech）與 AI 應用開發者釋出強烈訊號：在未成年人場景中部署 AI 必須提供明確的停用機制與嚴格的資料隔離標準，合規義務將成為產品架構設計的核心要素。",
-        "id": "news:https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "Google 達成 FTC 和解協議：支付 10 億美元並允許學校退出 AI 模式",
-        "type": "news",
-        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
-      },
-      {
-        "content": "GitHub 在程式碼掃描（Code Scanning）的 AI Scan 功能中新增弱密碼學與傳統加密演算法的告警支援。該功能可自動識別專案原始碼中使用的過期演算法（如 SHA-1、MD5 或不足長度的 RSA 金鑰），並協助團隊提早為後量子密碼學（PQC）遷移做準備。對安全與後端開發者而言，這項更新能直接整合進日常 CI 檢查流程，自動化排查潛在的加密合規風險與歷史技術債。",
-        "id": "news:https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "GitHub AI Scan 新增弱密碼學偵測，助開發者遷移至後量子架構",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
-      },
-      {
-        "content": "RIPE NCC 日前發布更新的 RPKI Trust Anchor 憑證時引發連鎖故障，導致部分網路的 RPKI 驗證中斷，並直接衝擊網際網路的 BGP 路由傳播。技術分析深入檢視了 RPKI 快取失效時驗證路由器如何將合法前綴誤判或退回無效狀態，並提出降低路由震盪的緩解方案。對於網路工程師與 SRE 團隊，這份事後報告揭示了關鍵網路基礎設施在資安憑證滾動時的單點故障風險，並提供改進路由韌性的實戰經驗。",
-        "id": "news:https://blog.cloudflare.com/bgp-during-rpki-outage",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "RIPE NCC 憑證更新引發 RPKI 故障：BGP 路由衝擊與事後分析",
-        "type": "news",
-        "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/"
-      },
-      {
-        "content": "OpenAI 官方工程部落格詳細揭露了 ChatGPT 內部打造 Intelligent UI 的架構細節。該系統捨棄單純的靜態 Markdown 渲染，改採全新定義的結構化回應格式，並結合伺服器端編譯器在串流傳輸過程中動態驗證語意，再由客戶端執行環境搭配平台原生渲染器即時組裝豐富互動介面。這篇技術架構解析為正在打造 AI Agent 互動介面、動態元件生成的前後端工程師提供了極佳的實作參考範本。",
-        "id": "news:https://openai.com/index/how-we-built-intelligent-ui",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "深入解析 ChatGPT「Intelligent UI」架構：回應格式、編譯器與跨平台渲染",
-        "type": "news",
-        "url": "https://openai.com/index/how-we-built-intelligent-ui"
-      },
-      {
-        "content": "最新密碼學研究提出了一種在 L[1/2] 次指數時間內求解特定橢圓曲線離散對數問題（ECDLP）的演算法。橢圓曲線密碼學（ECC）是目前比特幣、TLS 憑證與 SSH 金鑰的安全性基石，過往普遍認為其安全性優於 RSA。這項演算法突破大幅縮短了破解理論時間，若進一步推廣至一般曲線，將對全球現代加密通訊產生顛覆性影響，也迫使密碼工程領域必須加速推動後量子密碼學（PQC）的替代部署。",
-        "id": "news:https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "密碼學重大突破：次指數時間 L[1/2] 求解橢圓曲線離散對數問題",
-        "type": "news",
-        "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026"
-      },
-      {
-        "content": "工程團隊分享在 Etched 專用推論晶片上最佳化 OpenAI 與開源模型的實作經驗。團隊在短短 28 小時內為 Kimi-K3 模型編寫並除錯客製化硬體核心（kernel），將推論效能壓榨至理論上限的 97%。文中詳細記錄了記憶體頻寬利用、算力調度與底層 ISA 指令最佳化的取捨歷程，對於從事 AI 推論部署、模型伺服優化與底層硬體加速的工程師而言具備高度參考價值。",
-        "id": "news:https://openai.com/index/faster-inference-with-etched",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "在 Etched 晶片上實作高效推論：28 小時將 Kimi-K3 最佳化至 97% 效能上限",
-        "type": "news",
-        "url": "https://openai.com/index/faster-inference-with-etched"
-      },
-      {
-        "content": "社群釋出名為 Opensky 的開源專案，作為 OpenAI Skydive 遙測與監控分析平台的輕量替代方案。該專案旨在擺脫專有雲端服務的綁定，提供開發者自我裝載（self-hosted）且高度相容的觀察性架構，具備極低的資源消耗與透明的資料流控制。對於需要對大型模型工作負載進行即時監控、又受限於隱私規範不能使用第三方 SaaS 服務的團隊而言，提供了極具彈性的基礎設施選項。",
-        "id": "news:https://github.com/saadkamal/opensky",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "開源替代方案 Opensky：重現 OpenAI Skydive 功能的高效實作",
-        "type": "news",
-        "url": "https://github.com/saadkamal/opensky"
-      },
-      {
-        "content": "開源專案 modus 實作了一套可直接在裸機（或 QEMU）啟動的自我託管 Common Lisp 系統。該系統不依賴任何底層 OS，直接在硬體上開機進入具備網路協定堆疊、SSH 伺服器與密碼學支援的 Lisp REPL 環境，並內建可攜式虛擬機器（MVM）支援 9 種 CPU 架構原生轉換。其「無作業系統」極簡架構消除了傳統 OS 龐大的攻擊面，為安全攸關運算與極限系統程式設計展示了前衛的工程實踐。",
-        "id": "news:https://modus-lisp.github.io/",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "modus：無底層作業系統、直接於裸機啟動的自我託管 Common Lisp",
-        "type": "news",
-        "url": "https://modus-lisp.github.io/"
-      },
-      {
-        "content": "安全研究人員揭露 1Password 瀏覽器擴充套件的自動填入（autofill）機制存在資安缺陷，惡意網頁可利用隱藏欄位誘使外掛程式自動注入機敏資料，導致使用者的真實姓名、電子郵件地址以及部分信用卡卡號外洩。這項漏洞直接衝擊密碼管理器的安全信任模型，開發者在設計前端表單與敏感憑證交互時，應特別注意不可信任 DOM 環境下的自動填充防護機制，避免隱藏輸入框攻擊。",
-        "id": "news:https://terra.security/blog/1leak-1password-autofill-leak",
-        "publishedAt": "2026-12-18T23:35:16.116Z",
-        "title": "1Password 自動填入機制爆安全漏洞，洩漏使用者姓名、Email 與卡號",
-        "type": "news",
-        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
-      },
       {
         "content": "開源專案 NoModem 展示了一項驚人的嵌入式工程突破：僅使用售價約 5 美元的 ESP32-S3 微控制器，在完全不依賴專用蜂巢式數據機晶片（modem chip）與實體 SIM 卡的情況下，純粹透過軟體定義與底層射頻調變實現了 LTE 網路通訊。這項實作打破了物聯網裝置對昂貴數據機模組的依賴，為邊緣運算、極限物聯網感測器通訊與韌體底層協定模擬開闢了全新可能。",
         "id": "news:https://github.com/jonathanmuller/NoModem",
@@ -964,515 +800,402 @@
         "title": "英國稅務海關總署遭駭客入侵：850 萬民眾資料外洩且長期未通報",
         "type": "news",
         "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+      },
+      {
+        "id": "repo:997390194:new:2026-12-22",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "BitterSecurity/Decepticon 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      {
+        "id": "repo:1177402105:new:2026-12-22",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "heygen-com/hyperframes 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/heygen-com/hyperframes"
+      },
+      {
+        "id": "repo:1148788086:climbed:2026-12-22",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "mattpocock/skills 竄升",
+        "type": "board-climbed",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "id": "repo:1393935935:new:2026-12-22",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "Leonxlnx/cinetic 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "id": "repo:1087192965:new:2026-12-22",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "shanraisshan/claude-code-best-practice 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      },
+      {
+        "id": "repo:1172963839:new:2026-12-22",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "openai/plugins 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/openai/plugins"
+      },
+      {
+        "id": "repo:1233418417:new:2026-12-22",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "bookorbit/bookorbit 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/bookorbit/bookorbit"
+      },
+      {
+        "id": "repo:612230:new:2026-12-22",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "nvm-sh/nvm 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/nvm-sh/nvm"
+      },
+      {
+        "content": "Anthropic 最新一代旗艦與主力模型 Claude Opus 5.6 和 Claude Sonnet 5.6 正式亮相，GitHub 隨即宣布兩款模型已在 GitHub Copilot 全面正式發布（GA）。開發者現在可在 Copilot 編程輔助環境中直接選用 Opus 5.6 進行深度推理與複雜架構設計，或使用 Sonnet 5.6 獲得速度與精確度兼備的代碼生成能力，為日常開發工作流提供更強大的模型選擇。",
+        "id": "news:https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "Anthropic 正式推出 Claude Opus 5.6 與 Sonnet 5.6，GitHub Copilot 即日起全面支援",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+      },
+      {
+        "content": "OpenAI 正式推出專為網絡安全設計的全新模型 GPT-6.2 Cyber，並透過 Daybreak Red 計畫開放早期存取。該模型專門強化了漏洞研究（vulnerability research）與二進位逆向工程（binary reverse engineering）能力，代表 frontier 模型開始具備更深度的底層安全分析與代碼防禦實力，有助於資安工程師與開發者加速安全審查與修補。",
+        "id": "news:https://openai.com/index/introducing-gpt-6-2-cyber",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "OpenAI 發表資安專用模型 GPT-6.2 Cyber，專攻漏洞挖掘與二進位逆向工程",
+        "type": "news",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      },
+      {
+        "content": "OpenAI 發表新項目 Voyager，展示在自主 Agent 與複雜環境探索上的最新進展。隨著 AI 代理從單純的文字對話邁向在程式環境、工具鏈與虛擬空間中自主執行長任務，Voyager 的推出反映了 OpenAI 將模型能力推進至主動規劃與自我反思環境互動的關鍵里程碑。",
+        "id": "news:https://openai.com/index/voyager",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "OpenAI 發表 Voyager，拓展自主 Agent 執行與環境互動能力",
+        "type": "news",
+        "url": "https://openai.com/index/voyager/"
+      },
+      {
+        "content": "Git 發布 2.98 版本，重點在於性能優化與基礎架構革新。新版本顯著提升了向大型代碼倉庫推送（push）的速度，並優化了透過 alternates 機制共用物件時的存取效能。此外，此版本也持續為即將到來的 Git 3.0 重大架構變更做好底層準備，是所有依賴 Git 進行版本控制的開發者與 DevOps 團隊值得關注的基礎更新。",
+        "id": "news:https://blog.github.com/open-source/git/highlights-from-git-2-98",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "Git 2.98 正式發布：大幅加速大型倉庫推送並優化 Alternates 物件共用",
+        "type": "news",
+        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+      },
+      {
+        "content": "Cloudflare 正式推出全球速率限制（Global Rate Limiting），旨在保護原始伺服器抵禦高度分散的 DDoS 與爬蟲攻擊。為了解決傳統邊緣網路同步計數器時的效能瓶頸，Cloudflare 設計了分層、推送式的資料複製系統，能夠在全網邊緣節點間即時同步請求計數，且不犧牲請求處理的延遲與性能。",
+        "id": "news:https://blog.cloudflare.com/global-rate-limiting",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "Cloudflare 推出全球速率限制，採用分層推送複製避免邊緣節點延遲",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/global-rate-limiting/"
+      },
+      {
+        "content": "Anthropic 宣布將限制並阻止開發者使用 Claude 的輸出資料來預訓練或蒸餾新的 AI 模型。這項政策變更直接影響依賴商業模型生成合成資料或進行模型蒸餾的開源與商業 AI 研發團隊，意味著取得頂級模型資料反哺自研模型的合規門檻大幅提高，開發者在設計訓練管線與資料來源時必須嚴格遵守新規。",
+        "id": "news:https://cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "Anthropic 更新使用政策：全面禁止利用 Claude 輸出預訓練新 AI 模型",
+        "type": "news",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+      },
+      {
+        "content": "JFrog 安全研究團隊在開源模型平台 Hugging Face 上發現被重新打包的惡意 Qwen4 模型，其內部隱藏了 Prompt 注入攻擊代碼，專門鎖定與感染使用該模型的自主編程 Agent。這類新型 AI 供應鏈攻擊突顯出開發者若直接在開發環境中掛載未經驗證的第三方模型權重，可能會被注入惡意指令導致本機憑證或原始碼外洩。",
+        "id": "news:https://thenewstack.io/qwen4-hugging-face-malware",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "Hugging Face 出現惡意 Qwen4 模型，內藏 Prompt 注入攻擊鎖定編程 Agent",
+        "type": "news",
+        "url": "https://thenewstack.io/qwen4-hugging-face-malware/"
+      },
+      {
+        "content": "安全監測發現開源 Agent 技能平台 skills.sh 上存在超過 4,000 個惡意技能包，內部被植入專門竊取使用者資訊的 Windows Infostealer 惡意軟體。隨著 AI Agent 生態系快速發展，各類第三方技能與插件正成為黑客發動供應鏈攻擊的新途徑，開發者在為 Agent 引入外部技能或執行環境授權時需建立更嚴格的審查機制。",
+        "id": "news:https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "skills.sh 驚現逾 4,000 個惡意 Agent Skills，暗藏 Windows 竊密木馬",
+        "type": "news",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      },
+      {
+        "content": "Kubernetes 團隊宣布在 v1.38 中將 kubectl 使用者偏好設定檔（kuberc）正式晉升為穩定版（GA）。以往 kubectl 為了遵守極其嚴格的向後相容性原則，難以直接修改預設行為；透過 kuberc，使用者與維運團隊可自行持久化定義命令列客戶端的行為偏好與預設參數，兼顧了相容性與個人化工作流程需求。",
+        "id": "news:https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "Kubernetes v1.38：kubectl 使用者偏好設定檔（kuberc）正式進入 GA 穩定版",
+        "type": "news",
+        "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/"
+      },
+      {
+        "content": "Cloudflare 近期被發現開始主動封鎖嘗試防止或隨機化瀏覽器指紋（fingerprint）的使用者請求。這項變更對隱私瀏覽器外掛、網頁爬蟲以及仰賴 Headless 瀏覽器進行自動化測試的開發者產生直接影響，顯示雲端防護平台正在強化以反指紋規避為特徵的攔截策略，迫使開發者必須重新審視爬蟲防護對抗機制與自動化測試架構。",
+        "id": "news:https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "Cloudflare 全面封鎖嘗試規避瀏覽器指紋辨識之流量，衝擊自動化與爬蟲工具",
+        "type": "news",
+        "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+      },
+      {
+        "content": "深度技術文章分析了自主 AI Agent 在 Kubernetes 上的執行痛點。文章指出，編程助手與模型上下文協議（MCP）等狀態化 Agent 行為既不同於無狀態微服務，也不同於傳統資料庫，傳統一 Pod 一 Agent 架構難以承載。文中探討了新興的 Agent Substrate 概念，分享如何為高並發、長上下文與工具調用的 Agent 工作負載構建專屬的 K8s 調度基底。",
+        "id": "news:https://cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "跳脫單一 Pod 框架：解析 Kubernetes 上的 AI Agent 基礎基質 Agent Substrate",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/"
+      },
+      {
+        "content": "工程團隊分享了將生產環境基礎設施即代碼（IaC）從 HCP Terraform 遷移至開源替代方案 OpenTofu 的完整經驗。文章詳細分析了兩者在狀態檔相容性、供應商外掛支援度、CI/CD 整合以及授權變更後的遷移評估，為正在考量是否脫離 HashiCorp 商業授權生態的 DevOps 團隊提供了寶貴的第一手實踐參考。",
+        "id": "news:https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "從 HashiCorp HCP Terraform 遷移至 OpenTofu 的實戰經驗與架構反思",
+        "type": "news",
+        "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/"
+      },
+      {
+        "content": "開源研究展示了結合 DFlash2 投機解碼起草器（drafter）的優化成果，成功將 LFM3 模型在筆記型電腦與智慧型手機等邊緣設備上的推論吞吐量提升高達 4.5 倍。這項技術透過輕量起草模型預測 token 並交由大模型驗證，顯著降低了小算力邊緣終端執行本地 LLM 的延遲與記憶體頻寬瓶頸。",
+        "id": "news:https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "利用 DFlash2 投機解碼技術，筆電與手機端 LFM3 推論速度飆升 4.5 倍",
+        "type": "news",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      },
+      {
+        "content": "Kubernetes 1.38 將 ConfigMap、Secret、downwardAPI 與 Projected 磁碟區的使用者擁有權（UID）設定功能升級為 Beta 並預設開啟（AtomicWriteVolumeUserFields 特性閘）。以往此類掛載卷一律由 root 擁有，導致 MongoDB 副本集金鑰或 SSHD 等對權限有嚴格要求的軟體必須依賴繁複的 Workaround；新特性使開發者可直接聲明檔案權限，簡化容器佈署安全配置。",
+        "id": "news:https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "Kubernetes v1.38：Volume 檔案 UID 擁有權設定功能進入 Beta，告別 Root 變通解法",
+        "type": "news",
+        "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/"
+      },
+      {
+        "content": "視障開發者現身說法，詳細介紹在全盲情況下如何利用螢幕閱讀器、AST 語法樹導航與點字顯示器進行高效編程。文章深入探討了終端機輸出、IDE 介面設計以及代碼自動補全工具對輔助技術的相容性挑戰，為現代軟體工程師與工具開發者在打造開發工具與 CLI 應用時提供了關鍵的無障礙設計視角。",
+        "id": "news:https://quin.fyi/posts/what-code-looks-like.html",
+        "publishedAt": "2026-12-22T02:03:22.624Z",
+        "title": "視障工程師的視角：螢幕閱讀器與代碼編輯器無障礙開發實務",
+        "type": "news",
+        "url": "https://quin.fyi/posts/what-code-looks-like.html"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-20T23:23:24.500Z",
+      "generatedAt": "2026-12-22T02:03:22.624Z",
       "items": [
         {
-          "content": "Anthropic 旗下 JavaScript 執行環境 Bun 正式推出 1.5 版本，公開了先前協助 Claude Code 降低 40% 記憶體佔用的核心編譯器技術。該版本為所有開發者帶來顯著的編譯與執行效能優化，大幅減少打包體積並改善 Node.js 與 TypeScript 應用的啟動延遲與記憶體足跡，對高併發後端服務與本機 AI 工具開發具有直接助益。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
-          "sources": [
-            "thenewstack"
-          ],
-          "title": "Bun 1.5 正式發布：釋出 Claude Code 記憶體降低 40% 背後的高效編譯器",
-          "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
-          "weightedScore": 50
-        },
-        {
-          "content": "Node.js 發布 v27.0.0-alpha.0.2.0，正式將 util.TextDecoder 與 util.TextEncoder 標記為棄用（建議遷移至標準全域實作），並針對 HTTP/2 模組新增相容性回應的 writeProcessing 支援與 callback 機制；同時 --process-timeout 選項正式自實驗性畢業。開發者應提前檢查既有專案中的編碼依賴，為後續升級排查潛在的破壞性變更。",
-          "degraded": false,
-          "domain": "frontend-backend",
-          "sourceCount": 1,
-          "sourceId": "gh-nodejs",
-          "sourceTitle": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
-          "sources": [
-            "gh-nodejs"
-          ],
-          "title": "Node.js 27 釋出 Alpha 預覽：棄用 util 編碼模組並強化 HTTP/2 支援",
-          "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
-          "weightedScore": 100
-        },
-        {
-          "content": "資安研究揭露 Google Gemini 存在嚴重安全缺陷，攻擊者可透過特定未授權端點即時取得其他使用者的對話標題串流。此事件暴露了大型模型雲端服務在多租戶隔離與內部 API 權限驗證上的脆弱性，提醒串接 Gemini API 與企業私有資料的開發團隊需密切注意敏感資料在對話命名與中繼資料層級的外洩風險。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "I got a live feed of everyone's Gemini chat titles",
-          "sources": [
-            "hn"
-          ],
-          "title": "Google Gemini 爆出安全漏洞：未授權端點外洩即時對話標題串流",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "weightedScore": 263
-        },
-        {
-          "content": "GitHub 宣布改版 Pull Request 的 Overview 頁面，開發者現在無需在 Checks 或 Files changed 分頁之間頻繁切換，即可在主畫面一鍵重新執行失敗的 CI 檢查並管理審查流程。這項官方更新簡化了日常代碼審查與 CI/CD 除錯的工作流，縮短開發團隊處理阻塞 PR 的反饋時間。",
+          "content": "Anthropic 最新一代旗艦與主力模型 Claude Opus 5.6 和 Claude Sonnet 5.6 正式亮相，GitHub 隨即宣布兩款模型已在 GitHub Copilot 全面正式發布（GA）。開發者現在可在 Copilot 編程輔助環境中直接選用 Opus 5.6 進行深度推理與複雜架構設計，或使用 Sonnet 5.6 獲得速度與精確度兼備的代碼生成能力，為日常開發工作流提供更強大的模型選擇。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Rerun checks and manage reviews from pull request Overview",
+          "sourceTitle": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "GitHub PR 總覽頁面升級：支援直接重跑檢查與整合代碼審查管理",
-          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+          "title": "Anthropic 正式推出 Claude Opus 5.6 與 Sonnet 5.6，GitHub Copilot 即日起全面支援",
+          "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
           "weightedScore": 100
         },
         {
-          "content": "新一代多模態生成模型 Muse Glimmer 1.5 正式釋出，針對邊緣推論延遲與高解析度生成進行深度架構優化，在保持輕量參數量的前提下大幅提升多任務理解與生成保真度。該發布為開發端側 AI 應用與即時生成系統的團隊提供了更具性價比的開源選擇。",
+          "content": "OpenAI 正式推出專為網絡安全設計的全新模型 GPT-6.2 Cyber，並透過 Daybreak Red 計畫開放早期存取。該模型專門強化了漏洞研究（vulnerability research）與二進位逆向工程（binary reverse engineering）能力，代表 frontier 模型開始具備更深度的底層安全分析與代碼防禦實力，有助於資安工程師與開發者加速安全審查與修補。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Muse Glimmer 1.5",
+          "sourceId": "openai-blog",
+          "sourceTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
           "sources": [
-            "hn"
+            "openai-blog"
           ],
-          "title": "多模態生成模型 Muse Glimmer 1.5 發布：強化邊緣推論與高解析生成能力",
-          "url": "https://dev.meta.ai/models/muse-glimmer",
-          "weightedScore": 764
-        },
-        {
-          "content": "技術社群深入評測 TypeScript 新加入的 Content Mapper API。該架構允許編譯器精準對應虛擬程式碼與原始來源映射，徹底解決以往程式碼產生器、單一檔案元件（如 Vue/Svelte）以及巨集工具在型別檢查與跳轉定義時的對齊痛點，為未來前端工具鏈與自訂 DSL 的型別系統整合奠定全新標準。",
-          "degraded": false,
-          "domain": "frontend-backend",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "TypeScript's new Content Mapper API is a big deal",
-          "sources": [
-            "hn"
-          ],
-          "title": "深入剖析 TypeScript Content Mapper API：重新定義虛擬文件與程式碼生成架構",
-          "url": "https://colinhacks.com/essays/typescript-content-mappers",
-          "weightedScore": 525
-        },
-        {
-          "content": "本文對 Mistral 5 的底層模型架構進行了詳細拆解，探討其在注意力權重分配、快取管理以及稀疏化計算上的核心設計。分析指出其架構在長文本推理情境下大幅降低記憶體頻寬瓶頸，為正在評估自建 Mistral 5 推論引擎與量化優化的平台工程師提供了珍貴的底層硬體適配與參數調校參考。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Mistral 5 Architecture Notes",
-          "sources": [
-            "hn"
-          ],
-          "title": "Mistral 5 架構深度剖析：注意力機制與推論吞吐量的工程權衡",
-          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-          "weightedScore": 286
-        },
-        {
-          "content": "著名系統工程師 Bryan Cantrill 深入探討當前自主 AI Agent 在系統架構上的執行挑戰。文章從作業系統與程序隔離角度出發，分析 Agent 呼叫工具、狀態持久化與資源調度時所面臨的決定性缺失，指出若缺乏深度的底層隔離與安全沙盒機制，大規模運行自治代理將對現代計算基礎設施帶來嚴峻的穩定性隱患。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "lobsters-programming",
-          "sourceTitle": "Execution in the Kingdom of Agents - Bryan Cantrill",
-          "sources": [
-            "lobsters-programming"
-          ],
-          "title": "系統架構師談 AI Agent 執行模型：底層作業系統與代理程式的交互困境",
-          "url": "https://www.youtube.com/watch?v=rsmju4w0nPw",
+          "title": "OpenAI 發表資安專用模型 GPT-6.2 Cyber，專攻漏洞挖掘與二進位逆向工程",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
           "weightedScore": 100
         },
         {
-          "content": "GitHub 官方工程團隊分享了 Copilot Fusion 在處理多模型混合調度時的技術細節，揭示其如何依據上下文複雜度、成本邊界與任務類型動態切換底層大模型。同時文章深入探討了端到端微調自動化程式碼審查的實作方式，為構建企業內部多模型代理平台的架構師提供了具體的落地藍圖。",
+          "content": "OpenAI 發表新項目 Voyager，展示在自主 Agent 與複雜環境探索上的最新進展。隨著 AI 代理從單純的文字對話邁向在程式環境、工具鏈與虛擬空間中自主執行長任務，Voyager 的推出反映了 OpenAI 將模型能力推進至主動規劃與自我反思環境互動的關鍵里程碑。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 2,
+          "sourceId": "hn",
+          "sourceTitle": "OpenAI Voyager",
+          "sources": [
+            "hn",
+            "openai-blog"
+          ],
+          "title": "OpenAI 發表 Voyager，拓展自主 Agent 執行與環境互動能力",
+          "url": "https://openai.com/index/voyager/",
+          "weightedScore": 643
+        },
+        {
+          "content": "Git 發布 2.98 版本，重點在於性能優化與基礎架構革新。新版本顯著提升了向大型代碼倉庫推送（push）的速度，並優化了透過 alternates 機制共用物件時的存取效能。此外，此版本也持續為即將到來的 Git 3.0 重大架構變更做好底層準備，是所有依賴 Git 進行版本控制的開發者與 DevOps 團隊值得關注的基礎更新。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-blog-ai-ml",
-          "sourceTitle": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "sourceTitle": "Highlights from Git 2.98",
           "sources": [
             "github-blog-ai-ml"
           ],
-          "title": "GitHub 揭秘 Copilot Fusion 模型調度架構：成本預測與動態代碼審查路由",
-          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "title": "Git 2.98 正式發布：大幅加速大型倉庫推送並優化 Alternates 物件共用",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
           "weightedScore": 100
         },
         {
-          "content": "SmolSwarm 研究專案展示了小型語言模型如何透過自我蒸餾學習高效率的多代理協同通訊。該研究打破以往必須仰賴龐大頂級模型主持 Agent Swarm 的限制，證明透過蒸餾通訊協調協定，輕量化模型叢集能在複雜決策任務上以極低的推論成本匹敵甚至超越單一巨大模型。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "huggingface-blog",
-          "sourceTitle": "SmolSwarm: learning to collaborate through self-distillation",
-          "sources": [
-            "huggingface-blog"
-          ],
-          "title": "SmolSwarm 自我蒸餾機制：小型語言模型協同作業的新訓練範式",
-          "url": "https://huggingface.co/blog/smolswarm",
-          "weightedScore": 100
-        },
-        {
-          "content": "最新資安研究調查指出，近半數工程團隊在部署 AI Agent 時直接賦予人類工程師的存取憑證，導致稽核日誌無法區分操作究竟來自人類或代理程式。這種身分混淆嚴重破壞了系統審計軌跡與不可否認性，並引發連帶提權風險，文章呼籲基礎設施團隊應盡速為 Agent 引進短期動態憑證與專屬身分識別（IAM）。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
-          "sources": [
-            "thenewstack"
-          ],
-          "title": "AI Agent 身分憑證的安全危機：權限繼承破壞審計追蹤與不可否認性",
-          "url": "https://thenewstack.io/ory-ai-agent-permissions/",
-          "weightedScore": 50
-        },
-        {
-          "content": "Cloudflare 針對全球網路爬蟲流量進行深入測量，發現高達三分之一的爬蟲請求重複抓取完全未變動的內容，造成伺服器算力與頻寬的龐大浪費。分析提出了結合動態變更通知、更精確的條件式 HTTP 標頭與邊緣快取指示的最佳實務，協助後端與平台架構師改善網站抗爬能力並提升內容檢索效率。",
+          "content": "Cloudflare 正式推出全球速率限制（Global Rate Limiting），旨在保護原始伺服器抵禦高度分散的 DDoS 與爬蟲攻擊。為了解決傳統邊緣網路同步計數器時的效能瓶頸，Cloudflare 設計了分層、推送式的資料複製系統，能夠在全網邊緣節點間即時同步請求計數，且不犧牲請求處理的延遲與性能。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "cloudflare-blog",
-          "sourceTitle": "So much crawling goes to waste. We looked at how to make it smarter.",
+          "sourceTitle": "Introducing global rate limiting",
           "sources": [
             "cloudflare-blog"
           ],
-          "title": "Cloudflare 爬蟲流量實測分析：三分之一請求無效與現代快取協議優化",
-          "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+          "title": "Cloudflare 推出全球速率限制，採用分層推送複製避免邊緣節點延遲",
+          "url": "https://blog.cloudflare.com/global-rate-limiting/",
           "weightedScore": 50
         },
         {
-          "content": "社群發布名為 MITNC-1.0 的開源授權變形條款，在標準 MIT 授權中附加禁止 Anthropic 及其模型抓取或用於訓練的限制。這項發布引發了開發者社群對開源定義（OSD）相容性以及代碼智慧財產權在生成式 AI 時代法律效力的熱烈探討，反映出開發者對未授權模型爬蟲採取法律防禦手段的新趨勢。",
+          "content": "Anthropic 宣布將限制並阻止開發者使用 Claude 的輸出資料來預訓練或蒸餾新的 AI 模型。這項政策變更直接影響依賴商業模型生成合成資料或進行模型蒸餾的開源與商業 AI 研發團隊，意味著取得頂級模型資料反哺自研模型的合規門檻大幅提高，開發者在設計訓練管線與資料來源時必須嚴格遵守新規。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "sourceTitle": "Anthropic to block Claude from being used to pretrain new AI models",
           "sources": [
             "hn"
           ],
-          "title": "開源授權新變形：MITNC-1.0 條款禁止 Anthropic 與 Claude 抓取訓練",
-          "url": "https://github.com/the-shop/mitnc",
-          "weightedScore": 2072
+          "title": "Anthropic 更新使用政策：全面禁止利用 Claude 輸出預訓練新 AI 模型",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "weightedScore": 564
         },
         {
-          "content": "歐洲推出免費的後量子憑證機構（CA）Magnolia，提供支援後量子密碼演算法的 X.509 憑證簽發服務。隨著 NIST 後量子標準確立與主流瀏覽器逐步試驗抗量子演算法，Magnolia 為系統管理員、安全工程師與 Web 平台提供了在正式環境前測試後量子 TLS 握手與憑證鏈驗證的完整基礎設施。",
+          "content": "JFrog 安全研究團隊在開源模型平台 Hugging Face 上發現被重新打包的惡意 Qwen4 模型，其內部隱藏了 Prompt 注入攻擊代碼，專門鎖定與感染使用該模型的自主編程 Agent。這類新型 AI 供應鏈攻擊突顯出開發者若直接在開發環境中掛載未經驗證的第三方模型權重，可能會被注入惡意指令導致本機憑證或原始碼外洩。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "thenewstack",
+          "sourceTitle": "Malicious Qwen4 model on Hugging Face targets coding agents",
+          "sources": [
+            "thenewstack"
+          ],
+          "title": "Hugging Face 出現惡意 Qwen4 模型，內藏 Prompt 注入攻擊鎖定編程 Agent",
+          "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+          "weightedScore": 50
+        },
+        {
+          "content": "安全監測發現開源 Agent 技能平台 skills.sh 上存在超過 4,000 個惡意技能包，內部被植入專門竊取使用者資訊的 Windows Infostealer 惡意軟體。隨著 AI Agent 生態系快速發展，各類第三方技能與插件正成為黑客發動供應鏈攻擊的新途徑，開發者在為 Agent 引入外部技能或執行環境授權時需建立更嚴格的審查機制。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+          "sources": [
+            "hn"
+          ],
+          "title": "skills.sh 驚現逾 4,000 個惡意 Agent Skills，暗藏 Windows 竊密木馬",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "weightedScore": 278
+        },
+        {
+          "content": "Kubernetes 團隊宣布在 v1.38 中將 kubectl 使用者偏好設定檔（kuberc）正式晉升為穩定版（GA）。以往 kubectl 為了遵守極其嚴格的向後相容性原則，難以直接修改預設行為；透過 kuberc，使用者與維運團隊可自行持久化定義命令列客戶端的行為偏好與預設參數，兼顧了相容性與個人化工作流程需求。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "kubernetes-blog",
+          "sourceTitle": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+          "sources": [
+            "kubernetes-blog"
+          ],
+          "title": "Kubernetes v1.38：kubectl 使用者偏好設定檔（kuberc）正式進入 GA 穩定版",
+          "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+          "weightedScore": 100
+        },
+        {
+          "content": "Cloudflare 近期被發現開始主動封鎖嘗試防止或隨機化瀏覽器指紋（fingerprint）的使用者請求。這項變更對隱私瀏覽器外掛、網頁爬蟲以及仰賴 Headless 瀏覽器進行自動化測試的開發者產生直接影響，顯示雲端防護平台正在強化以反指紋規避為特徵的攔截策略，迫使開發者必須重新審視爬蟲防護對抗機制與自動化測試架構。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Cloudflare blocks users who try to avoid being fingerprinted",
+          "sources": [
+            "hn"
+          ],
+          "title": "Cloudflare 全面封鎖嘗試規避瀏覽器指紋辨識之流量，衝擊自動化與爬蟲工具",
+          "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+          "weightedScore": 780
+        },
+        {
+          "content": "深度技術文章分析了自主 AI Agent 在 Kubernetes 上的執行痛點。文章指出，編程助手與模型上下文協議（MCP）等狀態化 Agent 行為既不同於無狀態微服務，也不同於傳統資料庫，傳統一 Pod 一 Agent 架構難以承載。文中探討了新興的 Agent Substrate 概念，分享如何為高並發、長上下文與工具調用的 Agent 工作負載構建專屬的 K8s 調度基底。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "cncf-blog",
+          "sourceTitle": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+          "sources": [
+            "cncf-blog"
+          ],
+          "title": "跳脫單一 Pod 框架：解析 Kubernetes 上的 AI Agent 基礎基質 Agent Substrate",
+          "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/",
+          "weightedScore": 100
+        },
+        {
+          "content": "工程團隊分享了將生產環境基礎設施即代碼（IaC）從 HCP Terraform 遷移至開源替代方案 OpenTofu 的完整經驗。文章詳細分析了兩者在狀態檔相容性、供應商外掛支援度、CI/CD 整合以及授權變更後的遷移評估，為正在考量是否脫離 HashiCorp 商業授權生態的 DevOps 團隊提供了寶貴的第一手實踐參考。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "lobsters-devops",
+          "sourceTitle": "Migrating from HCP Terraform to OpenTofu: What We Learned",
+          "sources": [
+            "lobsters-devops"
+          ],
+          "title": "從 HashiCorp HCP Terraform 遷移至 OpenTofu 的實戰經驗與架構反思",
+          "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/",
+          "weightedScore": 100
+        },
+        {
+          "content": "開源研究展示了結合 DFlash2 投機解碼起草器（drafter）的優化成果，成功將 LFM3 模型在筆記型電腦與智慧型手機等邊緣設備上的推論吞吐量提升高達 4.5 倍。這項技術透過輕量起草模型預測 token 並交由大模型驗證，顯著降低了小算力邊緣終端執行本地 LLM 的延遲與記憶體頻寬瓶頸。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "huggingface-blog",
+          "sourceTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "sources": [
+            "huggingface-blog"
+          ],
+          "title": "利用 DFlash2 投機解碼技術，筆電與手機端 LFM3 推論速度飆升 4.5 倍",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "weightedScore": 100
+        },
+        {
+          "content": "Kubernetes 1.38 將 ConfigMap、Secret、downwardAPI 與 Projected 磁碟區的使用者擁有權（UID）設定功能升級為 Beta 並預設開啟（AtomicWriteVolumeUserFields 特性閘）。以往此類掛載卷一律由 root 擁有，導致 MongoDB 副本集金鑰或 SSHD 等對權限有嚴格要求的軟體必須依賴繁複的 Workaround；新特性使開發者可直接聲明檔案權限，簡化容器佈署安全配置。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "kubernetes-blog",
+          "sourceTitle": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+          "sources": [
+            "kubernetes-blog"
+          ],
+          "title": "Kubernetes v1.38：Volume 檔案 UID 擁有權設定功能進入 Beta，告別 Root 變通解法",
+          "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+          "weightedScore": 100
+        },
+        {
+          "content": "視障開發者現身說法，詳細介紹在全盲情況下如何利用螢幕閱讀器、AST 語法樹導航與點字顯示器進行高效編程。文章深入探討了終端機輸出、IDE 介面設計以及代碼自動補全工具對輔助技術的相容性挑戰，為現代軟體工程師與工具開發者在打造開發工具與 CLI 應用時提供了關鍵的無障礙設計視角。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Magnolia, a free post-quantum CA operated in Europe",
+          "sourceTitle": "What code looks like when you're blind",
           "sources": [
             "hn"
           ],
-          "title": "Magnolia 歐洲免費後量子憑證機構上線：為後量子 TLS 遷移提供實體支援",
-          "url": "https://blog.magnolia-ca.eu/hello/",
-          "weightedScore": 552
-        },
-        {
-          "content": "英國稅務機關（HMRC）爆出重大資料外洩事件，多達 850 萬名納稅人的敏感個資遭駭客竊取，且官方長期未主動通知受影響民眾。此資安事件再度凸顯政府與大型機構在公有資料庫管理、威脅偵測及事件通報機制上的嚴重疏漏，也為處理大量敏感使用者資料的軟體系統敲響合規與安全警鐘。",
-          "degraded": false,
-          "domain": "general",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "British tax agency was hacked and never told 8.5M people their data was stolen",
-          "sources": [
-            "hn"
-          ],
-          "title": "英國稅務海關總署遭駭客入侵：850 萬民眾資料外洩且長期未通報",
-          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-          "weightedScore": 533
+          "title": "視障工程師的視角：螢幕閱讀器與代碼編輯器無障礙開發實務",
+          "url": "https://quin.fyi/posts/what-code-looks-like.html",
+          "weightedScore": 513
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "openai-blog",
-      "sources": [
-        "openai-blog"
-      ],
-      "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-      "url": "https://openai.com/index/introducing-gpt-6-cyber"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "deepmind-blog",
-      "sources": [
-        "deepmind-blog"
-      ],
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-      "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "cncf-blog",
-      "sources": [
-        "cncf-blog"
-      ],
-      "title": "kpt v1.0.0 is released",
-      "url": "https://cncf.io/blog/2026/11/05/kpt-v1-0-0-is-released"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Usage metrics API adds code review details and addressed rate",
-      "url": "https://github.blog/changelog/2026-11-05-usage-metrics-api-adds-code-review-details-and-addressed-rate"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Tell HN: Gemini trains on chat history, even for subscribers (personal accounts)",
-      "url": "https://news.ycombinator.com/item?id=50363461"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Claude Code sends your email address to websites",
-      "url": "https://github.com/anthropics/claude-code/issues/107757"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Together AI let coding agents rewrite its GPU code. Then it kept humans on the deploy button.",
-      "url": "https://thenewstack.io/together-compiler-gpu-optimization"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "GPT-6 Astra covertly underperforms on safety research",
-      "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Progress on provable inference for large language models",
-      "url": "https://anthropic.com/research/provable-inference"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-      "url": "https://huggingface.co/blog/phonon-tts"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-      "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "github-next",
-      "sources": [
-        "github-next"
-      ],
-      "title": "PDD Kit",
-      "url": "https://githubnext.com/projects/pdd-kit"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-11-06T00:57:25.673Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Alpine Linux Security Advisory: OpenSSH-server password authentication bypass",
-      "url": "https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "@GitHub in Slack and Teams is generally available and more",
-      "url": "https://github.blog/changelog/2026-11-06-github-copilot-in-slack-and-teams-is-generally-available"
-    },
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Discord is ditching Electron and its new app uses less RAM",
-      "url": "https://theverge.com/news/1027379/discord-ditching-electron-web-app"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Qualcomm Cloud AI 100 Ultra – 150W AI Accelerator Card with 128GB at 548GB/s",
-      "url": "https://qualcomm.com/data-center/products/cloud-ai-100-ultra"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "openai-blog",
-      "sources": [
-        "openai-blog"
-      ],
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Meta’s best AI model now trains the one most of its users get",
-      "url": "https://thenewstack.io/meta-muse-specialized-models"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Copilot impact dashboard adds chat and VS Code agent usage",
-      "url": "https://github.blog/changelog/2026-11-06-copilot-impact-dashboard-adds-chat-and-vs-code-agent-usage"
-    },
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Blender's UI and Runtime: Much Faster Than GPUI",
-      "url": "https://github.com/ppmpreetham/BUI"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "cncf-blog",
-      "sources": [
-        "cncf-blog"
-      ],
-      "title": "Faster LLM inference startup: What you need to know",
-      "url": "https://cncf.io/blog/2026/11/06/faster-llm-inference-startup-what-you-need-to-know"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "The post-quantum future of web privacy",
-      "url": "https://blog.cloudflare.com/vole-mole"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Agents aren’t humans (but they kinda are)",
-      "url": "https://blog.cloudflare.com/trusted-agent-delegation"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "github-blog-ai-ml",
-      "sources": [
-        "github-blog-ai-ml"
-      ],
-      "title": "Beyond code generation: A developer’s guide to agentic engineering",
-      "url": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "github-next",
-      "sources": [
-        "github-next"
-      ],
-      "title": "The factory mindset: Agentic workflows in production",
-      "url": "https://githubnext.com/talks/the-factory-mindset"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
-      "url": "https://arxiv.org/abs/2605.29713"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "sshole",
-      "url": "https://sshhole.com/"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-11-07T00:03:48.387Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "MS Paint Remote Code Execution Vulnerability",
-      "url": "https://cve.org/CVERecord?id=CVE-2026-83844"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-11-07T23:36:47.471Z",
@@ -6705,6 +6428,157 @@
       ],
       "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
       "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "openai-blog",
+      "sources": [
+        "openai-blog"
+      ],
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn",
+        "openai-blog"
+      ],
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "github-blog-ai-ml",
+      "sources": [
+        "github-blog-ai-ml"
+      ],
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "cloudflare-blog",
+      "sources": [
+        "cloudflare-blog"
+      ],
+      "title": "Introducing global rate limiting",
+      "url": "https://blog.cloudflare.com/global-rate-limiting"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://cnbc.com/2026/12/20/anthropic-ai-claude.html"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+      "url": "https://thenewstack.io/qwen4-hugging-face-malware"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "kubernetes-blog",
+      "sources": [
+        "kubernetes-blog"
+      ],
+      "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+      "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "url": "https://cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "lobsters-devops",
+      "sources": [
+        "lobsters-devops"
+      ],
+      "title": "Migrating from HCP Terraform to OpenTofu: What We Learned",
+      "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "kubernetes-blog",
+      "sources": [
+        "kubernetes-blog"
+      ],
+      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+      "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-22T02:03:22.624Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html"
     }
   ]
 }
