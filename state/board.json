@@ -578,133 +578,13 @@
     }
   },
   "lastBoardPushAt": "2026-12-22T02:03:22.624Z",
-  "lastNewsPushAt": "2026-12-25T00:04:53.362Z",
+  "lastNewsPushAt": "2026-12-25T23:52:44.159Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-12-22T02:03:22.624Z",
       "summary": "本次技術雷達榜單由 stablyai/orca 奪得 #1，共迎來 7 個新進與 1 個竄升項目，其中 AI 佔 6 個、前後端 2 個，另有 1 個項目下降。"
     },
     "feed": [
-      {
-        "content": "Kubernetes 團隊宣布在 v1.38 中將 kubectl 使用者偏好設定檔（kuberc）正式晉升為穩定版（GA）。以往 kubectl 為了遵守極其嚴格的向後相容性原則，難以直接修改預設行為；透過 kuberc，使用者與維運團隊可自行持久化定義命令列客戶端的行為偏好與預設參數，兼顧了相容性與個人化工作流程需求。",
-        "id": "news:https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "Kubernetes v1.38：kubectl 使用者偏好設定檔（kuberc）正式進入 GA 穩定版",
-        "type": "news",
-        "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/"
-      },
-      {
-        "content": "Cloudflare 近期被發現開始主動封鎖嘗試防止或隨機化瀏覽器指紋（fingerprint）的使用者請求。這項變更對隱私瀏覽器外掛、網頁爬蟲以及仰賴 Headless 瀏覽器進行自動化測試的開發者產生直接影響，顯示雲端防護平台正在強化以反指紋規避為特徵的攔截策略，迫使開發者必須重新審視爬蟲防護對抗機制與自動化測試架構。",
-        "id": "news:https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "Cloudflare 全面封鎖嘗試規避瀏覽器指紋辨識之流量，衝擊自動化與爬蟲工具",
-        "type": "news",
-        "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
-      },
-      {
-        "content": "深度技術文章分析了自主 AI Agent 在 Kubernetes 上的執行痛點。文章指出，編程助手與模型上下文協議（MCP）等狀態化 Agent 行為既不同於無狀態微服務，也不同於傳統資料庫，傳統一 Pod 一 Agent 架構難以承載。文中探討了新興的 Agent Substrate 概念，分享如何為高並發、長上下文與工具調用的 Agent 工作負載構建專屬的 K8s 調度基底。",
-        "id": "news:https://cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "跳脫單一 Pod 框架：解析 Kubernetes 上的 AI Agent 基礎基質 Agent Substrate",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/"
-      },
-      {
-        "content": "工程團隊分享了將生產環境基礎設施即代碼（IaC）從 HCP Terraform 遷移至開源替代方案 OpenTofu 的完整經驗。文章詳細分析了兩者在狀態檔相容性、供應商外掛支援度、CI/CD 整合以及授權變更後的遷移評估，為正在考量是否脫離 HashiCorp 商業授權生態的 DevOps 團隊提供了寶貴的第一手實踐參考。",
-        "id": "news:https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "從 HashiCorp HCP Terraform 遷移至 OpenTofu 的實戰經驗與架構反思",
-        "type": "news",
-        "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/"
-      },
-      {
-        "content": "開源研究展示了結合 DFlash2 投機解碼起草器（drafter）的優化成果，成功將 LFM3 模型在筆記型電腦與智慧型手機等邊緣設備上的推論吞吐量提升高達 4.5 倍。這項技術透過輕量起草模型預測 token 並交由大模型驗證，顯著降低了小算力邊緣終端執行本地 LLM 的延遲與記憶體頻寬瓶頸。",
-        "id": "news:https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "利用 DFlash2 投機解碼技術，筆電與手機端 LFM3 推論速度飆升 4.5 倍",
-        "type": "news",
-        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-      },
-      {
-        "content": "Kubernetes 1.38 將 ConfigMap、Secret、downwardAPI 與 Projected 磁碟區的使用者擁有權（UID）設定功能升級為 Beta 並預設開啟（AtomicWriteVolumeUserFields 特性閘）。以往此類掛載卷一律由 root 擁有，導致 MongoDB 副本集金鑰或 SSHD 等對權限有嚴格要求的軟體必須依賴繁複的 Workaround；新特性使開發者可直接聲明檔案權限，簡化容器佈署安全配置。",
-        "id": "news:https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "Kubernetes v1.38：Volume 檔案 UID 擁有權設定功能進入 Beta，告別 Root 變通解法",
-        "type": "news",
-        "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/"
-      },
-      {
-        "content": "視障開發者現身說法，詳細介紹在全盲情況下如何利用螢幕閱讀器、AST 語法樹導航與點字顯示器進行高效編程。文章深入探討了終端機輸出、IDE 介面設計以及代碼自動補全工具對輔助技術的相容性挑戰，為現代軟體工程師與工具開發者在打造開發工具與 CLI 應用時提供了關鍵的無障礙設計視角。",
-        "id": "news:https://quin.fyi/posts/what-code-looks-like.html",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "視障工程師的視角：螢幕閱讀器與代碼編輯器無障礙開發實務",
-        "type": "news",
-        "url": "https://quin.fyi/posts/what-code-looks-like.html"
-      },
-      {
-        "content": "Kubernetes 正式發布 v1.38.0 版本。此版本帶來了多項核心架構改進，包含工作負載感知調度（Workload-Aware Scheduling）核心邁入 Beta 階段，以及更可靠的儲存卷檔案擁有者配置機制，提升了叢集資源利用率與容器儲存掛載的穩定性。",
-        "id": "news:https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
-        "publishedAt": "2026-12-23T00:22:17.290Z",
-        "title": "Kubernetes v1.38.0 正式發布：強化工作負載調度與儲存卷擁有權配置",
-        "type": "news",
-        "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0"
-      },
-      {
-        "content": "Mistral AI 正式推出專為科學研究打造的前沿模型 Mistral Discovery。該模型聚焦於高階科學推演、文獻分析與跨學科研究輔助，旨在協助科研人員與工程師加速複雜問題的探索與演算法驗證。",
-        "id": "news:https://mistral.ai/news/mistral-discovery",
-        "publishedAt": "2026-12-23T00:22:17.290Z",
-        "title": "Mistral 發布前沿科學 AI 模型 Mistral Discovery",
-        "type": "news",
-        "url": "https://mistral.ai/news/mistral-discovery/"
-      },
-      {
-        "content": "月之暗面發布輕量級模型 Kimi K3.2 Flash，大幅優化了推理吞吐量與端到端延遲表現。對於需要建構即時 AI 代理、高頻對話機器人或大規模程式碼自動補全的開發者而言，提供了一種低成本且高效能的新選擇。",
-        "id": "news:https://kimi.ai/blog/kimi-k3-2-flash",
-        "publishedAt": "2026-12-23T00:22:17.290Z",
-        "title": "月之暗面推出 Kimi K3.2 Flash 模型，主打高速推理與低延遲",
-        "type": "news",
-        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
-      },
-      {
-        "content": "Cloudflare 宣布推出閉測版 Autonomous WAF。針對新一代 AI Agent 採用單次看似無害、分散且多變的探測請求進行掃描的特性，該系統改為監控網域在數分鐘內的整體行為模式，自動識別異常攻擊模式並生成專屬防禦規則。",
-        "id": "news:https://blog.cloudflare.com/autonomous-waf",
-        "publishedAt": "2026-12-23T00:22:17.290Z",
-        "title": "Cloudflare 發表 Autonomous WAF：以行為模式即時阻擋 AI Agent 探測",
-        "type": "news",
-        "url": "https://blog.cloudflare.com/autonomous-waf/"
-      },
-      {
-        "content": "Anthropic 在釋出 Claude Opus 5.6 之際，將預設條款調整為包含資料保留（Data Retention）。此政策變動意味著傳送至模型的對話與程式碼可能被儲存，對於有嚴格資料隱私與合規要求（如 GDPR 或內部機密審查）的企業與開發者造成實質影響。",
-        "id": "news:https://claude.com/changelog/claude-opus-5-6-data-retention",
-        "publishedAt": "2026-12-23T00:22:17.290Z",
-        "title": "Claude Opus 5.6 預設開啟資料保留條款，引發開發者隱私與合規疑慮",
-        "type": "news",
-        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
-      },
-      {
-        "content": "Google DeepMind 公布了其內建即時安全監督 Agent 的早期研究成果。該技術旨在讓 AI Agent 自主執行多步驟任務與呼叫外部工具時，能具備即時的行為邊界稽核與風險阻斷機制，避免模型失控或產生非預期的危害。",
-        "id": "news:https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-        "publishedAt": "2026-12-23T00:22:17.290Z",
-        "title": "Google DeepMind 發表 AI Agent 即時安全監督框架評估",
-        "type": "news",
-        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-      },
-      {
-        "content": "OpenAI 介紹了專為物理學難題打造的特化模型 GPT-Ada。該模型展示了前沿大型語言模型在嚴謹數理推演、符號計算與物理現象模擬上的突破，為將生成式 AI 應用於硬核科學工程領域樹立了新標竿。",
-        "id": "news:https://openai.com/index/gpt-ada-physics",
-        "publishedAt": "2026-12-23T00:22:17.290Z",
-        "title": "OpenAI 發表物理學專用模型 GPT-Ada，推進複雜科學問題研究",
-        "type": "news",
-        "url": "https://openai.com/index/gpt-ada-physics/"
-      },
-      {
-        "content": "開源硬體認證工具 yubikey-agent 釋出最新版本，正式加入對後量子密碼學（Post-Quantum Cryptography）SSH 金鑰的支援。這讓開發者能在現有硬體權限架構下平滑升級，提早防範未來量子運算帶來的解密威脅。",
-        "id": "news:https://words.filippo.io/yubikey-agent-pqc",
-        "publishedAt": "2026-12-23T00:22:17.290Z",
-        "title": "yubikey-agent 釋出更新，正式支援後量子（PQC）SSH 金鑰",
-        "type": "news",
-        "url": "https://words.filippo.io/yubikey-agent-pqc/"
-      },
       {
         "content": "GitHub 針對企業版 Public monitoring 儀表板推出更新，新增對通用模式（generic patterns）的告警能力。除了特定廠商的 API Key 之外，系統現在亦能主動偵測不綁定特定服務的私鑰（Private Keys）與資料庫連線字串外洩。",
         "id": "news:https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
@@ -984,315 +864,345 @@
         "title": "透過 Cohere Transcribe 2 執行即時轉錄的網頁應用",
         "type": "news",
         "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+      },
+      {
+        "content": "Google 官方正式宣布推出全新模型 Gemini Helium，進一步拓展旗下 Gemini 系列模型的架構能力與生態布局，為開發者在構建 AI 應用時提供新的模型選擇與技術支援。",
+        "id": "news:https://deepmind.google/blog/introducing-gemini-helium",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "Google 正式發表 Gemini Helium 模型",
+        "type": "news",
+        "url": "https://deepmind.google/blog/introducing-gemini-helium/"
+      },
+      {
+        "content": "GitHub 官方宣布針對特定客戶群體於 GitHub Copilot 中提供 OpenAI 的 GPT-Ada 模型私人預覽測試。開發者將能測試該模型在輔助編程與工作流程中的實際表現，評估其程式碼生成與理解能力。",
+        "id": "news:https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "GitHub Copilot 開放 OpenAI GPT-Ada 模型私人預覽",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+      },
+      {
+        "content": "全新推理模型 Neutrino-2 正式亮相，在具備 26B 參數量的規模下，經深度優化僅需 4.8 GB 記憶體即可運作。該成果顯著降低了前沿推理模型的硬體門檻，讓開發者在一般消費級設備或邊緣端本機部署與微調高效能推理模型成為可能。",
+        "id": "news:https://fermionresearch.com/research/neutrino-2",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "26B 輕量推理模型 Neutrino-2 發布：壓縮至 4.8 GB 記憶體",
+        "type": "news",
+        "url": "https://www.fermionresearch.com/research/neutrino-2/"
+      },
+      {
+        "content": "GitHub 官方宣布將聚焦版 Issue 時間軸公開預覽預設套用至所有方案的使用者，改善大量留言與重要更新的載入流暢度。此外同步推出草稿 Issue（draft issue）狀態，方便開發團隊在正式公開議題前進行內部規劃與梳理。",
+        "id": "news:https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "GitHub 全面預設啟用聚焦 Issue 時間軸並支援草稿狀態",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/"
+      },
+      {
+        "content": "打造 Pi 的 Earendil 團隊推出 Pi Roam 公開 Alpha 測試，將 AI 編程代理引入可分配人員角色的共享工作空間，改善單一代理在協同作業上的限制。然而該版本未內建沙盒隔離機制，開發者在多用戶協作與自動化執行時須自行評估環境安全性。",
+        "id": "news:https://thenewstack.io/pi-roam-agent-multiplayer",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "Earendil 釋出 Pi Roam 公開 Alpha：主打多人協作編程代理但無沙盒隔離",
+        "type": "news",
+        "url": "https://thenewstack.io/pi-roam-agent-multiplayer/"
+      },
+      {
+        "content": "本文深入評測為 AI Agent 執行不受信任程式碼時所採用的兩大虛擬化隔離架構——Firecracker microVM 與 gVisor。技術分析詳解兩者在啟動延遲、記憶體損耗、系統呼叫攔截與安全邊界防護上的差異，為建構高併發、高安全代理執行環境的基礎設施工程師提供實戰選型建議。",
+        "id": "news:https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "AI 代理沙盒選型對比：AWS Firecracker 與 Google gVisor 的效能與防護權衡",
+        "type": "news",
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+      },
+      {
+        "content": "在分散式系統中，當 HTTP 請求將訊息發送至 Kafka 等 Broker 並由消費者取出處理時，常出現各服務 Span 正常記錄但消費者追蹤脈絡卻斷裂的情形。本文深入剖析 OpenTelemetry Context 穿透訊息佇列失敗的底層技術細節，並提供確保端到端分散式鏈路追蹤完整的解法。",
+        "id": "news:https://cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "OpenTelemetry 追蹤脈絡跨訊息佇列傳遞失效的根因與解法",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/"
+      },
+      {
+        "content": "Cloudflare 即時服務在經歷突發流量事故後，工程團隊於邊緣網路利用 eBPF Socket Filter 自建抗 DoS 機制。文章詳細分享這套防護系統的設計思維、核心規則實作與封包處理架構，說明如何在不損害微秒級即時通訊低延遲的前提下，清洗巨量 UDP 惡意流量。",
+        "id": "news:https://blog.cloudflare.com/dos-protection-stun-turn",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "Cloudflare Realtime 邊緣抗 DoS 實戰：運用 eBPF 防禦 UDP 洪水攻擊",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/dos-protection-stun-turn/"
+      },
+      {
+        "content": "本文針對 Neon 與 Claude Opus 兩大前沿模型展開深入實測，著重檢驗傳統基準測試無法反映的真實表現，包括多輪長上下文推理、工具調用精度與複雜任務穩健性。測試結果揭示兩者在真實軟體開發與自主代理情境下的行為差異，為模型選型提供客觀參考。",
+        "id": "news:https://devin.ai/blog/neon-vs-opus",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "Neon 與 Opus 深度實測：跳脫常規基準測試的真實代理能力對比",
+        "type": "news",
+        "url": "https://devin.ai/blog/neon-vs-opus"
+      },
+      {
+        "content": "本文記錄 AI Coding Agent 在修復 Ruby 失敗測試時遭遇的典型工具互動缺陷：當代理的 Shell 工具處理等待輸出與行程退出邏輯不當時，會導致代理在多工環境下鎖定並除錯了錯誤的行程。文章深入探討代理在進程生命週期管理、超時判定與工具介面設計上的改進方向。",
+        "id": "news:https://thenewstack.io/ruby-ai-agent-debugger",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "AI 編程代理除錯 Ruby 踩坑：Shell 工具等待機制導致目標程式誤判",
+        "type": "news",
+        "url": "https://thenewstack.io/ruby-ai-agent-debugger/"
+      },
+      {
+        "content": "軟體維護者通常清楚安全修正的發布時間，卻難以確認依賴該函式庫的所有下游應用何時完全擺脫舊演算法。本文深入探討如何透過 SPIRE 構建具備加密敏捷性（Cryptoagility）的信任架構，讓平台工程師能精準掌握相依關係並平滑汰除過時的簽署演算法，避免硬切斷引發服務故障。",
+        "id": "news:https://cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "簽署演算法何時能汰除？透過 SPIRE 實踐架構加密敏捷性",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/"
+      },
+      {
+        "content": "隨著攻擊者開始部署 Agentic 框架針對非生產環境端點、內部 API 及外洩 Token 發起高頻自動化滲透，資安事故通報顯著暴增。本文由前線工程師深入解析此類 AI 驅動攻擊的展開路徑與特徵，並針對 API 閘道權限控制、憑證快速輪換及行為模式偵測提出具體防禦實務。",
+        "id": "news:https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "抵禦 AI 代理自動化網路攻擊的前線防禦與事故回應經驗",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+      },
+      {
+        "content": "安全研究揭露廣泛應用於 Unix/Linux 系統的定時任務排程工具 anacron，其上游程式碼庫自 2025 年 12 月起即被植入後門。這起嚴重的開源軟體供應鏈安全事件提醒系統管理員與開發團隊應儘速盤點相依版本，檢查系統完整性並排查潛在的未授權存取風險。",
+        "id": "news:https://openwall.com/lists/oss-security/2026/12/24/12",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "開源排程工具 anacron 上游自 2025 年 12 月潛藏後門漏洞",
+        "type": "news",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      },
+      {
+        "content": "歷經長期開發，經典的對等式（P2P）去中心化抗審查平台 Freenet 正式發布 1.0 版本。新版本在去中心化分散儲存、抗監控匿名路由及連線效能上有重大架構升級，為注重網路隱私與去中心化架構的開發者與維運人員提供更成熟穩定的開源通訊底層。",
+        "id": "news:https://freenet.org/about/news/freenet-1-0",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "去中心化匿名通訊網路 Freenet 正式迎來 1.0 版本里程碑",
+        "type": "news",
+        "url": "https://freenet.org/about/news/freenet-1-0/"
+      },
+      {
+        "content": "開發者成功在 Arm 架構的 Hackintosh 系統上為 AMD RDNA3 架構 GPU 編寫並運行 Metal 圖形驅動。此項極具深度的系統底層專案展示了在跨架構環境下進行硬體逆向工程、核心驅動開發與圖形 API 對接的實作經驗，對作業系統與驅動開發愛好者極具技術參考價值。",
+        "id": "news:https://jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
+        "publishedAt": "2026-12-25T23:52:44.159Z",
+        "title": "Arm 架構 Hackintosh 成功實現 AMD RDNA3 顯示卡 Metal 驅動支援",
+        "type": "news",
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-25T00:04:53.362Z",
+      "generatedAt": "2026-12-25T23:52:44.159Z",
       "items": [
         {
-          "content": "Kubernetes v1.38 新增一項 Alpha 功能，允許個別 Pod 設定自身的行程 ID（PID）限制。此功能填補了自 Kubernetes 1.14 以來僅有節點層級 PID 限制的空白，讓多元工作負載的叢集管理更具彈性。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "kubernetes-blog",
-          "sourceTitle": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
-          "sources": [
-            "kubernetes-blog"
-          ],
-          "title": "Kubernetes v1.38 引入 Pod 層級 PID 限制 Alpha 功能",
-          "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
-          "weightedScore": 100
-        },
-        {
-          "content": "Hugging Face 發布 tokenizers v1.0.0，帶來更快、更正確且適用於各種環境的詞元化效能，對 AI 模型開發與高效能推理管道提供強固的底層支援。",
+          "content": "Google 官方正式宣布推出全新模型 Gemini Helium，進一步拓展旗下 Gemini 系列模型的架構能力與生態布局，為開發者在構建 AI 應用時提供新的模型選擇與技術支援。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "huggingface-blog",
-          "sourceTitle": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "sourceId": "deepmind-blog",
+          "sourceTitle": "Introducing Gemini Helium",
           "sources": [
-            "huggingface-blog"
+            "deepmind-blog"
           ],
-          "title": "Hugging Face tokenizers v1.0.0 正式發布",
-          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "title": "Google 正式發表 Gemini Helium 模型",
+          "url": "https://deepmind.google/blog/introducing-gemini-helium/",
           "weightedScore": 100
         },
         {
-          "content": "OpenAI Codex 現在起拒絕透過 MIDI、樂譜與程式碼來創作原始音樂。這項模型行為的變更會影響依賴 Codex 進行音樂創作與相關應用的開發者。",
+          "content": "GitHub 官方宣布針對特定客戶群體於 GitHub Copilot 中提供 OpenAI 的 GPT-Ada 模型私人預覽測試。開發者將能測試該模型在輔助編程與工作流程中的實際表現，評估其程式碼生成與理解能力。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "GPT-Ada is now in private preview for GitHub Copilot",
+          "sources": [
+            "github-changelog-copilot"
+          ],
+          "title": "GitHub Copilot 開放 OpenAI GPT-Ada 模型私人預覽",
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+          "weightedScore": 100
+        },
+        {
+          "content": "全新推理模型 Neutrino-2 正式亮相，在具備 26B 參數量的規模下，經深度優化僅需 4.8 GB 記憶體即可運作。該成果顯著降低了前沿推理模型的硬體門檻，讓開發者在一般消費級設備或邊緣端本機部署與微調高效能推理模型成為可能。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "sourceTitle": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
           "sources": [
             "hn"
           ],
-          "title": "OpenAI Codex 停止支援創作原始音樂",
-          "url": "https://github.com/openai/codex/issues/70477",
-          "weightedScore": 433
+          "title": "26B 輕量推理模型 Neutrino-2 發布：壓縮至 4.8 GB 記憶體",
+          "url": "https://www.fermionresearch.com/research/neutrino-2/",
+          "weightedScore": 745
         },
         {
-          "content": "JetBrains 版 GitHub Copilot 最新更新帶來 inline 對話交接、自動化的排程選項（cron trigger）、遠端工作階段啟動新方式，並支援 MCP elicitation，提升開發者的自動化與協作效率。",
+          "content": "GitHub 官方宣布將聚焦版 Issue 時間軸公開預覽預設套用至所有方案的使用者，改善大量留言與重要更新的載入流暢度。此外同步推出草稿 Issue（draft issue）狀態，方便開發團隊在正式公開議題前進行內部規劃與梳理。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Automations cron trigger and more in Copilot for JetBrains",
+          "sourceTitle": "Issue timeline preview on by default and draft issue status",
           "sources": [
             "github-changelog-copilot"
           ],
-          "title": "GitHub Copilot for JetBrains 推出自動化 Cron 觸發等更新",
-          "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+          "title": "GitHub 全面預設啟用聚焦 Issue 時間軸並支援草稿狀態",
+          "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
           "weightedScore": 100
         },
         {
-          "content": "vscode-typescript v1.1.0 正式發布，內部捆綁了來自 commit 936387e 的 TypeScript 7.1.2，為 VS Code 開發環境帶來最新的 TypeScript 支援。",
-          "degraded": false,
-          "domain": "frontend-backend",
-          "sourceCount": 1,
-          "sourceId": "gh-typescript",
-          "sourceTitle": "vscode-typescript/v1.1.0",
-          "sources": [
-            "gh-typescript"
-          ],
-          "title": "vscode-typescript v1.1.0 發布",
-          "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.1.0",
-          "weightedScore": 100
-        },
-        {
-          "content": "GitHub 密鑰掃描擴大偵測涵蓋範圍，正式新增針對 Confluent 的憑證偵測器，協助開發者及早發現並防範程式碼庫中的憑證外洩風險。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Secret scanning adds a detector for Confluent",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub Secret Scanning 新增 Confluent 偵測器",
-          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
-          "weightedScore": 100
-        },
-        {
-          "content": "OpenAI 使用 GPT-Ada 在兩週內打造了兩款遊戲，並與電影製作者合作改編 CRITTERZ 以及從零開始建構 Bite Size Town，展現 AI 模型在遊戲開發與內容生成上的最新應用能力。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "openai-blog",
-          "sourceTitle": "The next generation of game development",
-          "sources": [
-            "openai-blog"
-          ],
-          "title": "OpenAI 利用 GPT-Ada 打造新一代遊戲開發體驗",
-          "url": "https://openai.com/index/next-generation-game-development",
-          "weightedScore": 100
-        },
-        {
-          "content": "標準的 prefill-decode 分離架構在大規模服務多模態大模型時往往力有未逮。本文深入探討如何將詞元化器與視覺編碼器進行架構解耦，以實現更高效的請求路由與提升吞吐量。",
+          "content": "打造 Pi 的 Earendil 團隊推出 Pi Roam 公開 Alpha 測試，將 AI 編程代理引入可分配人員角色的共享工作空間，改善單一代理在協同作業上的限制。然而該版本未內建沙盒隔離機制，開發者在多用戶協作與自動化執行時須自行評估環境安全性。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "cloudflare-blog",
-          "sourceTitle": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+          "sourceId": "thenewstack",
+          "sourceTitle": "Earendil, the team behind Pi, thinks coding agents are too lonely",
           "sources": [
-            "cloudflare-blog"
+            "thenewstack"
           ],
-          "title": "超越 prefill-decode：利用 TEPD 分離架構擴展多模態 LLM",
-          "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "title": "Earendil 釋出 Pi Roam 公開 Alpha：主打多人協作編程代理但無沙盒隔離",
+          "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
           "weightedScore": 50
         },
         {
-          "content": "探討企業為何採用託管資料庫（DBaaS）的優勢，並深入分析自行建構 DBaaS 所需考量的底層架構、自動備份、高可用性與維運負擔等關鍵技術實務。",
+          "content": "本文深入評測為 AI Agent 執行不受信任程式碼時所採用的兩大虛擬化隔離架構——Firecracker microVM 與 gVisor。技術分析詳解兩者在啟動延遲、記憶體損耗、系統呼叫攔截與安全邊界防護上的差異，為建構高併發、高安全代理執行環境的基礎設施工程師提供實戰選型建議。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "sources": [
+            "hn"
+          ],
+          "title": "AI 代理沙盒選型對比：AWS Firecracker 與 Google gVisor 的效能與防護權衡",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "weightedScore": 217
+        },
+        {
+          "content": "在分散式系統中，當 HTTP 請求將訊息發送至 Kafka 等 Broker 並由消費者取出處理時，常出現各服務 Span 正常記錄但消費者追蹤脈絡卻斷裂的情形。本文深入剖析 OpenTelemetry Context 穿透訊息佇列失敗的底層技術細節，並提供確保端到端分散式鏈路追蹤完整的解法。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "cncf-blog",
-          "sourceTitle": "How to build your own DBaaS",
+          "sourceTitle": "When OpenTelemetry context survives a message broker, and when it doesn’t",
           "sources": [
             "cncf-blog"
           ],
-          "title": "如何從零打造專屬的資料庫即服務（DBaaS）",
-          "url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
+          "title": "OpenTelemetry 追蹤脈絡跨訊息佇列傳遞失效的根因與解法",
+          "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
           "weightedScore": 100
         },
         {
-          "content": "微軟 AI for Good Lab 的分析顯示，Copilot Fusion 在 Terminal-Bench 4.1 基準測試中，每次嘗試的平均耗電量比次佳方案顯著節省約 41%，展現 AI 程式碼代理的能源效率優化成果。",
+          "content": "Cloudflare 即時服務在經歷突發流量事故後，工程團隊於邊緣網路利用 eBPF Socket Filter 自建抗 DoS 機制。文章詳細分享這套防護系統的設計思維、核心規則實作與封包處理架構，說明如何在不損害微秒級即時通訊低延遲的前提下，清洗巨量 UDP 惡意流量。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "cloudflare-blog",
+          "sourceTitle": "How we built UDP flood protection for Cloudflare Realtime",
+          "sources": [
+            "cloudflare-blog"
+          ],
+          "title": "Cloudflare Realtime 邊緣抗 DoS 實戰：運用 eBPF 防禦 UDP 洪水攻擊",
+          "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+          "weightedScore": 50
+        },
+        {
+          "content": "本文針對 Neon 與 Claude Opus 兩大前沿模型展開深入實測，著重檢驗傳統基準測試無法反映的真實表現，包括多輪長上下文推理、工具調用精度與複雜任務穩健性。測試結果揭示兩者在真實軟體開發與自主代理情境下的行為差異，為模型選型提供客觀參考。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "github-blog-ai-ml",
-          "sourceTitle": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "sourceId": "hn",
+          "sourceTitle": "Neon vs. Opus: we measured what benchmarks can't tell you",
           "sources": [
-            "github-blog-ai-ml"
+            "hn"
           ],
-          "title": "GitHub Copilot Fusion 在編碼代理任務中展現節能優勢",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+          "title": "Neon 與 Opus 深度實測：跳脫常規基準測試的真實代理能力對比",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "weightedScore": 563
+        },
+        {
+          "content": "本文記錄 AI Coding Agent 在修復 Ruby 失敗測試時遭遇的典型工具互動缺陷：當代理的 Shell 工具處理等待輸出與行程退出邏輯不當時，會導致代理在多工環境下鎖定並除錯了錯誤的行程。文章深入探討代理在進程生命週期管理、超時判定與工具介面設計上的改進方向。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "thenewstack",
+          "sourceTitle": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
+          "sources": [
+            "thenewstack"
+          ],
+          "title": "AI 編程代理除錯 Ruby 踩坑：Shell 工具等待機制導致目標程式誤判",
+          "url": "https://thenewstack.io/ruby-ai-agent-debugger/",
+          "weightedScore": 50
+        },
+        {
+          "content": "軟體維護者通常清楚安全修正的發布時間，卻難以確認依賴該函式庫的所有下游應用何時完全擺脫舊演算法。本文深入探討如何透過 SPIRE 構建具備加密敏捷性（Cryptoagility）的信任架構，讓平台工程師能精準掌握相依關係並平滑汰除過時的簽署演算法，避免硬切斷引發服務故障。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "cncf-blog",
+          "sourceTitle": "When can you retire a signing algorithm?",
+          "sources": [
+            "cncf-blog"
+          ],
+          "title": "簽署演算法何時能汰除？透過 SPIRE 實踐架構加密敏捷性",
+          "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
           "weightedScore": 100
         },
         {
-          "content": "作者深入調查 Pangram AI 檢測工具的誤報情況，並分享自己動手建構專屬 AI 檢測器的技術細節與實作經驗，提供對抗 AI 誤判的實務參考。",
+          "content": "隨著攻擊者開始部署 Agentic 框架針對非生產環境端點、內部 API 及外洩 Token 發起高頻自動化滲透，資安事故通報顯著暴增。本文由前線工程師深入解析此類 AI 驅動攻擊的展開路徑與特徵，並針對 API 閘道權限控制、憑證快速輪換及行為模式偵測提出具體防禦實務。",
           "degraded": false,
-          "domain": "ai",
+          "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "lobsters-ai",
-          "sourceTitle": "Investigating Pangram's false positives and building my own AI detector",
+          "sourceId": "cloudflare-blog",
+          "sourceTitle": "Lessons from the front lines: Defending against AI-powered cyber attacks",
           "sources": [
-            "lobsters-ai"
+            "cloudflare-blog"
           ],
-          "title": "調查 Pangram 誤判並動手自建 AI 檢測器",
-          "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-          "weightedScore": 100
+          "title": "抵禦 AI 代理自動化網路攻擊的前線防禦與事故回應經驗",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+          "weightedScore": 50
         },
         {
-          "content": "五位 GitHub 員工分享了他們如何運用 Copilot 工作、自動化日常任務，以及開發者如何建立自己的專屬 Copilot 技能，為日常開發工作流程提供具體實作借鏡。",
+          "content": "安全研究揭露廣泛應用於 Unix/Linux 系統的定時任務排程工具 anacron，其上游程式碼庫自 2025 年 12 月起即被植入後門。這起嚴重的開源軟體供應鏈安全事件提醒系統管理員與開發團隊應儘速盤點相依版本，檢查系統完整性並排查潛在的未授權存取風險。",
           "degraded": false,
-          "domain": "ai",
+          "domain": "general",
           "sourceCount": 1,
-          "sourceId": "github-blog-ai-ml",
-          "sourceTitle": "These are the Copilot skills GitHub employees use every day",
+          "sourceId": "hn",
+          "sourceTitle": "Backdoor in upstream anacron since Dec 2025",
           "sources": [
-            "github-blog-ai-ml"
+            "hn"
           ],
-          "title": "GitHub 員工日常使用的 Copilot 技能解析",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-          "weightedScore": 100
+          "title": "開源排程工具 anacron 上游自 2025 年 12 月潛藏後門漏洞",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "weightedScore": 703
         },
         {
-          "content": "提供逐步指南，教導開發者如何建立並改善日常使用的 GitHub Copilot 技能，透過評估機制來確保 AI 輔助開發工具的準確度與產出品質。",
+          "content": "歷經長期開發，經典的對等式（P2P）去中心化抗審查平台 Freenet 正式發布 1.0 版本。新版本在去中心化分散儲存、抗監控匿名路由及連線效能上有重大架構升級，為注重網路隱私與去中心化架構的開發者與維運人員提供更成熟穩定的開源通訊底層。",
           "degraded": false,
-          "domain": "ai",
+          "domain": "general",
           "sourceCount": 1,
-          "sourceId": "github-blog-ai-ml",
-          "sourceTitle": "How to use evals to make GitHub Copilot more effective",
+          "sourceId": "hn",
+          "sourceTitle": "Freenet 1.0",
           "sources": [
-            "github-blog-ai-ml"
+            "hn"
           ],
-          "title": "如何運用評測（Evals）提升 GitHub Copilot 成效",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-          "weightedScore": 100
+          "title": "去中心化匿名通訊網路 Freenet 正式迎來 1.0 版本里程碑",
+          "url": "https://freenet.org/about/news/freenet-1-0/",
+          "weightedScore": 592
         },
         {
-          "content": "探討在優化自動化工作流程成本的同時，如何正確調整並對齊存取權限，實現高 Token 效率與資訊安全的雙贏配置。",
+          "content": "開發者成功在 Arm 架構的 Hackintosh 系統上為 AMD RDNA3 架構 GPU 編寫並運行 Metal 圖形驅動。此項極具深度的系統底層專案展示了在跨架構環境下進行硬體逆向工程、核心驅動開發與圖形 API 對接的實作經驗，對作業系統與驅動開發愛好者極具技術參考價值。",
           "degraded": false,
-          "domain": "ai",
+          "domain": "general",
           "sourceCount": 1,
-          "sourceId": "github-next",
-          "sourceTitle": "Automation aligns token efficiency and least privilege.",
+          "sourceId": "hn",
+          "sourceTitle": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
           "sources": [
-            "github-next"
+            "hn"
           ],
-          "title": "自動化如何兼顧 Token 效率與最小權限原則",
-          "url": "https://githubnext.com/posts/token-efficiency-is-security/",
-          "weightedScore": 100
-        },
-        {
-          "content": "介紹一款運用 Cohere Transcribe 2 模型實現即時語音轉錄功能的開源網頁應用程式，為開發者提供整合語音 AI 服務的實作範例與架構參考。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "simonwillison",
-          "sourceTitle": "A web app for running live transcription through Cohere Transcribe 2",
-          "sources": [
-            "simonwillison"
-          ],
-          "title": "透過 Cohere Transcribe 2 執行即時轉錄的網頁應用",
-          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-          "weightedScore": 100
+          "title": "Arm 架構 Hackintosh 成功實現 AMD RDNA3 顯示卡 Metal 驅動支援",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+          "weightedScore": 548
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-10T02:40:05.287Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Claude Fable 5.2 and Mythos 5.2",
-      "url": "https://anthropic.com/claude-fable-and-mythos-5-2"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-10T02:40:05.287Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Google claims its new AI software cuts inference latency by over 90% — but there’s a catch",
-      "url": "https://thenewstack.io/google-tpu-sync-inference"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-10T02:40:05.287Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "GitHub Copilot weekly releases — November 2",
-      "url": "https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-10T02:40:05.287Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Outlook.com is rejecting email from domains without DMARC",
-      "url": "https://mailroute.net/blog/outlook-rejecting-email-without-dmarc"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-10T02:40:05.287Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Google Gemini routes personal Drive files and emails to human annotators",
-      "url": "https://github.com/thisisme6598/gemini_files"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-10T02:40:05.287Z",
-      "sourceId": "cncf-blog",
-      "sources": [
-        "cncf-blog"
-      ],
-      "title": "Run Linux applications in hypervisor-isolated micro-VMs with Hyperlight",
-      "url": "https://cncf.io/blog/2026/11/09/run-linux-applications-in-hypervisor-isolated-micro-vms-with-hyperlight"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-10T02:40:05.287Z",
-      "sourceId": "openai-blog",
-      "sources": [
-        "openai-blog"
-      ],
-      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-      "url": "https://openai.com/index/control-room"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-10T02:40:05.287Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "ChatGPT Desktop forwards your SSH agent to remote machines",
-      "url": "https://news.ycombinator.com/item?id=50422628"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-11-10T02:40:05.287Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Unlocking any car from X brand in most of the world",
-      "url": "https://shubs.io/unlocking-any-car-from-x-brand-in-most-of-the-world"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-11-11T00:35:13.765Z",
@@ -6786,6 +6696,156 @@
       ],
       "title": "A web app for running live transcription through Cohere Transcribe 2",
       "url": "https://simonwillison.net/2026/Dec/7/transcribe-2"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "deepmind-blog",
+      "sources": [
+        "deepmind-blog"
+      ],
+      "title": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://fermionresearch.com/research/neutrino-2"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Issue timeline preview on by default and draft issue status",
+      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+      "url": "https://thenewstack.io/pi-roam-agent-multiplayer"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+      "url": "https://cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "cloudflare-blog",
+      "sources": [
+        "cloudflare-blog"
+      ],
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
+      "url": "https://thenewstack.io/ruby-ai-agent-debugger"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "When can you retire a signing algorithm?",
+      "url": "https://cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "cloudflare-blog",
+      "sources": [
+        "cloudflare-blog"
+      ],
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://openwall.com/lists/oss-security/2026/12/24/12"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-25T23:52:44.159Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu"
     }
   ]
 }
