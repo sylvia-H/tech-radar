@@ -578,126 +578,13 @@
     }
   },
   "lastBoardPushAt": "2026-12-22T02:03:22.624Z",
-  "lastNewsPushAt": "2026-12-24T00:11:11.072Z",
+  "lastNewsPushAt": "2026-12-25T00:04:53.362Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-12-22T02:03:22.624Z",
       "summary": "本次技術雷達榜單由 stablyai/orca 奪得 #1，共迎來 7 個新進與 1 個竄升項目，其中 AI 佔 6 個、前後端 2 個，另有 1 個項目下降。"
     },
     "feed": [
-      {
-        "id": "repo:1177402105:new:2026-12-22",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "heygen-com/hyperframes 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/heygen-com/hyperframes"
-      },
-      {
-        "id": "repo:1148788086:climbed:2026-12-22",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "mattpocock/skills 竄升",
-        "type": "board-climbed",
-        "url": "https://github.com/mattpocock/skills"
-      },
-      {
-        "id": "repo:1393935935:new:2026-12-22",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "Leonxlnx/cinetic 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/Leonxlnx/cinetic"
-      },
-      {
-        "id": "repo:1087192965:new:2026-12-22",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "shanraisshan/claude-code-best-practice 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/shanraisshan/claude-code-best-practice"
-      },
-      {
-        "id": "repo:1172963839:new:2026-12-22",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "openai/plugins 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/openai/plugins"
-      },
-      {
-        "id": "repo:1233418417:new:2026-12-22",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "bookorbit/bookorbit 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/bookorbit/bookorbit"
-      },
-      {
-        "id": "repo:612230:new:2026-12-22",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "nvm-sh/nvm 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/nvm-sh/nvm"
-      },
-      {
-        "content": "Anthropic 最新一代旗艦與主力模型 Claude Opus 5.6 和 Claude Sonnet 5.6 正式亮相，GitHub 隨即宣布兩款模型已在 GitHub Copilot 全面正式發布（GA）。開發者現在可在 Copilot 編程輔助環境中直接選用 Opus 5.6 進行深度推理與複雜架構設計，或使用 Sonnet 5.6 獲得速度與精確度兼備的代碼生成能力，為日常開發工作流提供更強大的模型選擇。",
-        "id": "news:https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "Anthropic 正式推出 Claude Opus 5.6 與 Sonnet 5.6，GitHub Copilot 即日起全面支援",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
-      },
-      {
-        "content": "OpenAI 正式推出專為網絡安全設計的全新模型 GPT-6.2 Cyber，並透過 Daybreak Red 計畫開放早期存取。該模型專門強化了漏洞研究（vulnerability research）與二進位逆向工程（binary reverse engineering）能力，代表 frontier 模型開始具備更深度的底層安全分析與代碼防禦實力，有助於資安工程師與開發者加速安全審查與修補。",
-        "id": "news:https://openai.com/index/introducing-gpt-6-2-cyber",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "OpenAI 發表資安專用模型 GPT-6.2 Cyber，專攻漏洞挖掘與二進位逆向工程",
-        "type": "news",
-        "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-      },
-      {
-        "content": "OpenAI 發表新項目 Voyager，展示在自主 Agent 與複雜環境探索上的最新進展。隨著 AI 代理從單純的文字對話邁向在程式環境、工具鏈與虛擬空間中自主執行長任務，Voyager 的推出反映了 OpenAI 將模型能力推進至主動規劃與自我反思環境互動的關鍵里程碑。",
-        "id": "news:https://openai.com/index/voyager",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "OpenAI 發表 Voyager，拓展自主 Agent 執行與環境互動能力",
-        "type": "news",
-        "url": "https://openai.com/index/voyager/"
-      },
-      {
-        "content": "Git 發布 2.98 版本，重點在於性能優化與基礎架構革新。新版本顯著提升了向大型代碼倉庫推送（push）的速度，並優化了透過 alternates 機制共用物件時的存取效能。此外，此版本也持續為即將到來的 Git 3.0 重大架構變更做好底層準備，是所有依賴 Git 進行版本控制的開發者與 DevOps 團隊值得關注的基礎更新。",
-        "id": "news:https://blog.github.com/open-source/git/highlights-from-git-2-98",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "Git 2.98 正式發布：大幅加速大型倉庫推送並優化 Alternates 物件共用",
-        "type": "news",
-        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
-      },
-      {
-        "content": "Cloudflare 正式推出全球速率限制（Global Rate Limiting），旨在保護原始伺服器抵禦高度分散的 DDoS 與爬蟲攻擊。為了解決傳統邊緣網路同步計數器時的效能瓶頸，Cloudflare 設計了分層、推送式的資料複製系統，能夠在全網邊緣節點間即時同步請求計數，且不犧牲請求處理的延遲與性能。",
-        "id": "news:https://blog.cloudflare.com/global-rate-limiting",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "Cloudflare 推出全球速率限制，採用分層推送複製避免邊緣節點延遲",
-        "type": "news",
-        "url": "https://blog.cloudflare.com/global-rate-limiting/"
-      },
-      {
-        "content": "Anthropic 宣布將限制並阻止開發者使用 Claude 的輸出資料來預訓練或蒸餾新的 AI 模型。這項政策變更直接影響依賴商業模型生成合成資料或進行模型蒸餾的開源與商業 AI 研發團隊，意味著取得頂級模型資料反哺自研模型的合規門檻大幅提高，開發者在設計訓練管線與資料來源時必須嚴格遵守新規。",
-        "id": "news:https://cnbc.com/2026/12/20/anthropic-ai-claude.html",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "Anthropic 更新使用政策：全面禁止利用 Claude 輸出預訓練新 AI 模型",
-        "type": "news",
-        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-      },
-      {
-        "content": "JFrog 安全研究團隊在開源模型平台 Hugging Face 上發現被重新打包的惡意 Qwen4 模型，其內部隱藏了 Prompt 注入攻擊代碼，專門鎖定與感染使用該模型的自主編程 Agent。這類新型 AI 供應鏈攻擊突顯出開發者若直接在開發環境中掛載未經驗證的第三方模型權重，可能會被注入惡意指令導致本機憑證或原始碼外洩。",
-        "id": "news:https://thenewstack.io/qwen4-hugging-face-malware",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "Hugging Face 出現惡意 Qwen4 模型，內藏 Prompt 注入攻擊鎖定編程 Agent",
-        "type": "news",
-        "url": "https://thenewstack.io/qwen4-hugging-face-malware/"
-      },
-      {
-        "content": "安全監測發現開源 Agent 技能平台 skills.sh 上存在超過 4,000 個惡意技能包，內部被植入專門竊取使用者資訊的 Windows Infostealer 惡意軟體。隨著 AI Agent 生態系快速發展，各類第三方技能與插件正成為黑客發動供應鏈攻擊的新途徑，開發者在為 Agent 引入外部技能或執行環境授權時需建立更嚴格的審查機制。",
-        "id": "news:https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
-        "publishedAt": "2026-12-22T02:03:22.624Z",
-        "title": "skills.sh 驚現逾 4,000 個惡意 Agent Skills，暗藏 Windows 竊密木馬",
-        "type": "news",
-        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
-      },
       {
         "content": "Kubernetes 團隊宣布在 v1.38 中將 kubectl 使用者偏好設定檔（kuberc）正式晉升為穩定版（GA）。以往 kubectl 為了遵守極其嚴格的向後相容性原則，難以直接修改預設行為；透過 kuberc，使用者與維運團隊可自行持久化定義命令列客戶端的行為偏好與預設參數，兼顧了相容性與個人化工作流程需求。",
         "id": "news:https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable",
@@ -977,206 +864,340 @@
         "title": "新興程式語言 The Blood：專為底層系統與記憶體安全設計的現代探索",
         "type": "news",
         "url": "https://github.com/anomalyco/blood"
+      },
+      {
+        "content": "Kubernetes v1.38 新增一項 Alpha 功能，允許個別 Pod 設定自身的行程 ID（PID）限制。此功能填補了自 Kubernetes 1.14 以來僅有節點層級 PID 限制的空白，讓多元工作負載的叢集管理更具彈性。",
+        "id": "news:https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "Kubernetes v1.38 引入 Pod 層級 PID 限制 Alpha 功能",
+        "type": "news",
+        "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/"
+      },
+      {
+        "content": "Hugging Face 發布 tokenizers v1.0.0，帶來更快、更正確且適用於各種環境的詞元化效能，對 AI 模型開發與高效能推理管道提供強固的底層支援。",
+        "id": "news:https://huggingface.co/blog/tokenizers-v1-release",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "Hugging Face tokenizers v1.0.0 正式發布",
+        "type": "news",
+        "url": "https://huggingface.co/blog/tokenizers-v1-release"
+      },
+      {
+        "content": "OpenAI Codex 現在起拒絕透過 MIDI、樂譜與程式碼來創作原始音樂。這項模型行為的變更會影響依賴 Codex 進行音樂創作與相關應用的開發者。",
+        "id": "news:https://github.com/openai/codex/issues/70477",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "OpenAI Codex 停止支援創作原始音樂",
+        "type": "news",
+        "url": "https://github.com/openai/codex/issues/70477"
+      },
+      {
+        "content": "JetBrains 版 GitHub Copilot 最新更新帶來 inline 對話交接、自動化的排程選項（cron trigger）、遠端工作階段啟動新方式，並支援 MCP elicitation，提升開發者的自動化與協作效率。",
+        "id": "news:https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "GitHub Copilot for JetBrains 推出自動化 Cron 觸發等更新",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+      },
+      {
+        "content": "vscode-typescript v1.1.0 正式發布，內部捆綁了來自 commit 936387e 的 TypeScript 7.1.2，為 VS Code 開發環境帶來最新的 TypeScript 支援。",
+        "id": "news:https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.1.0",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "vscode-typescript v1.1.0 發布",
+        "type": "news",
+        "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.1.0"
+      },
+      {
+        "content": "GitHub 密鑰掃描擴大偵測涵蓋範圍，正式新增針對 Confluent 的憑證偵測器，協助開發者及早發現並防範程式碼庫中的憑證外洩風險。",
+        "id": "news:https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "GitHub Secret Scanning 新增 Confluent 偵測器",
+        "type": "news",
+        "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/"
+      },
+      {
+        "content": "OpenAI 使用 GPT-Ada 在兩週內打造了兩款遊戲，並與電影製作者合作改編 CRITTERZ 以及從零開始建構 Bite Size Town，展現 AI 模型在遊戲開發與內容生成上的最新應用能力。",
+        "id": "news:https://openai.com/index/next-generation-game-development",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "OpenAI 利用 GPT-Ada 打造新一代遊戲開發體驗",
+        "type": "news",
+        "url": "https://openai.com/index/next-generation-game-development"
+      },
+      {
+        "content": "標準的 prefill-decode 分離架構在大規模服務多模態大模型時往往力有未逮。本文深入探討如何將詞元化器與視覺編碼器進行架構解耦，以實現更高效的請求路由與提升吞吐量。",
+        "id": "news:https://blog.cloudflare.com/tepd-disaggregation",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "超越 prefill-decode：利用 TEPD 分離架構擴展多模態 LLM",
+        "type": "news",
+        "url": "https://blog.cloudflare.com/tepd-disaggregation/"
+      },
+      {
+        "content": "探討企業為何採用託管資料庫（DBaaS）的優勢，並深入分析自行建構 DBaaS 所需考量的底層架構、自動備份、高可用性與維運負擔等關鍵技術實務。",
+        "id": "news:https://cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "如何從零打造專屬的資料庫即服務（DBaaS）",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/"
+      },
+      {
+        "content": "微軟 AI for Good Lab 的分析顯示，Copilot Fusion 在 Terminal-Bench 4.1 基準測試中，每次嘗試的平均耗電量比次佳方案顯著節省約 41%，展現 AI 程式碼代理的能源效率優化成果。",
+        "id": "news:https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "GitHub Copilot Fusion 在編碼代理任務中展現節能優勢",
+        "type": "news",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+      },
+      {
+        "content": "作者深入調查 Pangram AI 檢測工具的誤報情況，並分享自己動手建構專屬 AI 檢測器的技術細節與實作經驗，提供對抗 AI 誤判的實務參考。",
+        "id": "news:https://xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "調查 Pangram 誤判並動手自建 AI 檢測器",
+        "type": "news",
+        "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
+      },
+      {
+        "content": "五位 GitHub 員工分享了他們如何運用 Copilot 工作、自動化日常任務，以及開發者如何建立自己的專屬 Copilot 技能，為日常開發工作流程提供具體實作借鏡。",
+        "id": "news:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "GitHub 員工日常使用的 Copilot 技能解析",
+        "type": "news",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+      },
+      {
+        "content": "提供逐步指南，教導開發者如何建立並改善日常使用的 GitHub Copilot 技能，透過評估機制來確保 AI 輔助開發工具的準確度與產出品質。",
+        "id": "news:https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "如何運用評測（Evals）提升 GitHub Copilot 成效",
+        "type": "news",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+      },
+      {
+        "content": "探討在優化自動化工作流程成本的同時，如何正確調整並對齊存取權限，實現高 Token 效率與資訊安全的雙贏配置。",
+        "id": "news:https://githubnext.com/posts/token-efficiency-is-security",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "自動化如何兼顧 Token 效率與最小權限原則",
+        "type": "news",
+        "url": "https://githubnext.com/posts/token-efficiency-is-security/"
+      },
+      {
+        "content": "介紹一款運用 Cohere Transcribe 2 模型實現即時語音轉錄功能的開源網頁應用程式，為開發者提供整合語音 AI 服務的實作範例與架構參考。",
+        "id": "news:https://simonwillison.net/2026/Dec/7/transcribe-2",
+        "publishedAt": "2026-12-25T00:04:53.362Z",
+        "title": "透過 Cohere Transcribe 2 執行即時轉錄的網頁應用",
+        "type": "news",
+        "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-24T00:11:11.072Z",
+      "generatedAt": "2026-12-25T00:04:53.362Z",
       "items": [
         {
-          "content": "Kubernetes v1.38 正式推出從 OCI 登錄檔拉取 seccomp 安全設定檔的 Alpha 支援。透過啟用 SecurityProfileOCI 特性門控，開發者可將 seccompProfile 的類型設為 OCI，並直接指向已發布至登錄檔的設定檔參照（oci.ref），其拉取方式與容器映像檔相同。容器執行階段會將遠端拉取的設定檔與節點上的基礎設定檔合併，使工作負載安全規則更加嚴格。這項改進簡化了系統呼叫限制規則的分發與版本控管流程，免去以往必須手動將 seccomp 檔案預先分發至各節點的繁瑣操作。",
+          "content": "Kubernetes v1.38 新增一項 Alpha 功能，允許個別 Pod 設定自身的行程 ID（PID）限制。此功能填補了自 Kubernetes 1.14 以來僅有節點層級 PID 限制的空白，讓多元工作負載的叢集管理更具彈性。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "kubernetes-blog",
-          "sourceTitle": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+          "sourceTitle": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
           "sources": [
             "kubernetes-blog"
           ],
-          "title": "Kubernetes v1.38 引入從 OCI 登錄檔拉取 Seccomp 設定檔 Alpha 功能",
-          "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+          "title": "Kubernetes v1.38 引入 Pod 層級 PID 限制 Alpha 功能",
+          "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
           "weightedScore": 100
         },
         {
-          "content": "Cloudflare 在其「負責任 AI」（Responsible AI）政策頁面中進行了文字變更，不再明確保證該公司不會使用用戶傳輸資料來訓練大語言模型（LLM）。這項條款異動意味著經過 Cloudflare 網路傳輸或託管的資料，未來可能面臨被納入模型訓練資料集的風險。對於依賴 Cloudflare 進行反向代理、CDN 加速與 API 閘道架構的開發團隊與企業而言，這項政策更動直接影響到資料隱私合規架構與客戶授權，開發者需審慎評估敏感資料傳輸風險並檢視合規政策。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "sources": [
-            "hn"
-          ],
-          "title": "Cloudflare 修改負責任 AI 政策頁面，悄悄移除「不使用用戶資料訓練 LLM」承諾",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "weightedScore": 809
-        },
-        {
-          "content": "多位開發者反映 Claude 5.6 破壞了原先保證的 JSON 輸出（Guaranteed JSON Outputs）穩定性，導致結構化資料生成頻繁失敗或格式錯誤，且當請求因輸出失敗而中斷時，API 仍會對該次呼叫全額計費。此一非預期的 breaking change 與計費行為對依賴嚴格 JSON 結構化回應的後端服務、代理流程與自動化管線造成嚴重衝擊，開發者需額外建立容錯重試機制以避免自動化流程中斷及無謂的 API 費用支出。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "sources": [
-            "hn"
-          ],
-          "title": "Claude 5.6 結構化 JSON 輸出機制失效，且生成失敗時仍持續向開發者計費",
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "weightedScore": 566
-        },
-        {
-          "content": "GitHub 宣布為其 Secret Scanning 秘密掃描功能擴大偵測覆蓋範圍，正式加入針對資安廠商 CrowdStrike 以及網域註冊商 GoDaddy 憑證的偵測器。當開發者在程式碼庫中不慎提交或洩漏上述服務的敏感 API 金鑰或存取憑證時，GitHub 將能即時發出安全警示並觸發防護流程，協助工程團隊及早防堵企業端點防禦系統與網域名稱管理權限遭受供應鏈攻擊與橫向移動風險。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Secret scanning adds CrowdStrike and GoDaddy detectors",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub 擴充 Secret Scanning 偵測範圍，新增 CrowdStrike 與 GoDaddy 憑證防護",
-          "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
-          "weightedScore": 100
-        },
-        {
-          "content": "開發者在針對自家擁有的網站進行安全性審查與 XSS 跨站腳本漏洞檢測時，遭到 Claude 模型拒絕完成任務，系統要求必須具備特定的「Defense Access」（防禦存取）授權方能繼續執行。此事件引發開發社群對 AI 安全護欄過度審查的廣泛討論，顯示模型廠商在防止惡意攻擊的限制規則，已直接干擾到合法的滲透測試、漏洞修補與安全防護工作，開發者在將 AI 整合進資安檢測工作流程時需評估相關權限阻礙。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-          "sources": [
-            "hn"
-          ],
-          "title": "Claude 強化安全護欄引發爭議：安全研究人員對自家網站執行 XSS 審計遭拒",
-          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-          "weightedScore": 1741
-        },
-        {
-          "content": "OpenAI 宣布推出搭載 GPT-6.3 Astra 模型的全新 ChatGPT for Financial Services。該版本大幅增強了金融領域的邏輯推理能力與專門搜尋機制，同時整合了公司篩選分析工具與更廣泛的金融資料集。這項更新為金融科技開發者、量化分析人員與相關應用團隊提供了更精確的領域模型能力，可直接應用於財報解析、市場研究自動化與合規審查等高嚴謹度的業務場景。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "openai-blog",
-          "sourceTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "sources": [
-            "openai-blog"
-          ],
-          "title": "OpenAI 升級金融服務專用 ChatGPT，導入 GPT-6.3 Astra 強化推理與搜尋",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "weightedScore": 100
-        },
-        {
-          "content": "開源 AI 廠商 Mistral 正式推出名為 Max-Tier 的全新訂閱層級，方案內包含價值 1,800 美元的 Vibe 用量額度。此舉旨在滿足高負載企業用戶與重度開發者對大吞吐量模型調用的需求，提供更高的配額彈性與用量規模，讓建構大型應用與自主代理系統的團隊能夠獲得更具成本效益的算力資源支援。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-          "sources": [
-            "hn"
-          ],
-          "title": "Mistral 推出全新 Max-Tier 訂閱方案，提供價值 1,800 美元之 Vibe 用量",
-          "url": "https://mistral.ai/pricing/",
-          "weightedScore": 399
-        },
-        {
-          "content": "OpenAI 發布了關於其 Safety Cases（安全案例）方法論的最新說明，詳細闡述內部團隊如何藉由評估模型的對齊性（Alignment）、封閉隔離度（Containment）以及即時監控能力，來決定前沿大模型訓練任務的啟動或暫停時機。這項透明化機制讓業界與開發者進一步理解前沿 AI 實驗室在訓練大規模模型時的安全風險評估標準與治理流程。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "openai-blog",
-          "sourceTitle": "An update on OpenAI’s approach to safety cases",
-          "sources": [
-            "openai-blog"
-          ],
-          "title": "OpenAI 更新安全案例評估架構，公開前沿模型訓練啟動與暫停判斷準則",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "weightedScore": 100
-        },
-        {
-          "content": "開發社群推出名為 Inferrax 的開源推論引擎專案，採用 Rust 語言搭配 Apple Metal 4.1 底層圖形 API 實作，成功在僅 23 GiB 的記憶體配置下順暢運行參數量達 95B 的混合專家模型（MoE）。這項架構展示了針對 Apple Silicon 統一記憶體架構的高效記憶體壓縮與計算排程最佳化技巧，為希望在本地端硬體執行大規模 MoE 模型的開發者提供了高效能且輕量化的開源推論方案。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "sources": [
-            "hn"
-          ],
-          "title": "Inferrax：基於 Rust 與 Metal 4.1 打造的 LLM 推論引擎，在 23 GiB 運行 95B MoE",
-          "url": "https://github.com/erfanzar/inferrex",
-          "weightedScore": 293
-        },
-        {
-          "content": "開源專案 Kyverno 維護團隊分享了應對維護者疲勞的工程實踐。隨著 AI 輔助編程普及，專案面臨海量由 AI 快速生成的 Pull Request、Issue 與安全回報。團隊提出「自動化為先、AI 為輔」的治理架構，並透過 OpenShell 沙盒環境嚴格隔離與驗證外部程式碼與測試執行。這項實作經驗為所有在 AI 時代面臨貢獻激增與審查負擔的開源與企業維護團隊提供了極具價值的自動化防護範本。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "cncf-blog",
-          "sourceTitle": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
-          "sources": [
-            "cncf-blog"
-          ],
-          "title": "Kyverno 維護實戰分享：以自動化為先、AI 為輔並導入 OpenShell 沙盒應對 PR 洪流",
-          "url": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
-          "weightedScore": 100
-        },
-        {
-          "content": "面對接踵而至的 CVE 安全通報，DevOps 工程師需承擔繁重工作。本文深入剖析在 Kubernetes 環境中跨越不同技術層級時的漏洞修復全流程：從精準識別受波及元件、追蹤上游釋出版本、在隔離環境中完整測試修復補丁，到最終零停機部署上線。文章針對跨層依賴衝突與生產環境穩定性提出了系統化的管理路徑，協助維護人員建立穩健的持續漏洞修復流程。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "cncf-blog",
-          "sourceTitle": "Remediating CVEs across the stack",
-          "sources": [
-            "cncf-blog"
-          ],
-          "title": "跨技術棧 CVE 漏洞修補實戰：Kubernetes 多層環境下的修復測試與上線策略",
-          "url": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
-          "weightedScore": 100
-        },
-        {
-          "content": "GitHub 官方技術部落格發表了打造具備自我改善能力之資料分析代理（Analytics Agent）的研究進展，探討如何讓代理在不同使用者請求之間持續學習與演進。相較於傳統無狀態或單次對話重置的代理架構，新方案探索跨請求的經驗保存、動態知識庫更新與策略優化機制，為打造具備長期記憶與領域適應能力的 AI 應用系統提供了前瞻性的架構參考。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-blog-ai-ml",
-          "sourceTitle": "What if your data analytics agent can learn in between requests?",
-          "sources": [
-            "github-blog-ai-ml"
-          ],
-          "title": "GitHub 探索新一代自學習資料分析代理：跨請求動態記憶與知識累積",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-          "weightedScore": 100
-        },
-        {
-          "content": "本文展示了一套從自然語言提示詞直接轉換為實體硬體動作的邊緣代理控制實作。開發者透過 NVIDIA Isaac Sim 物理模擬環境進行動作規劃與驗證，並部署至邊緣運算裝置 Jetson Orin Nano 上控制名為 Microduck 的小型機器人。該研究展示了如何將大模型推理能力下放至低功耗邊緣端，並打通模擬器與實體硬體控制管線，為具身智慧（Embodied AI）與邊緣機器人開發者提供了具體參考。",
+          "content": "Hugging Face 發布 tokenizers v1.0.0，帶來更快、更正確且適用於各種環境的詞元化效能，對 AI 模型開發與高效能推理管道提供強固的底層支援。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "huggingface-blog",
-          "sourceTitle": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "sourceTitle": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
           "sources": [
             "huggingface-blog"
           ],
-          "title": "從提示詞到物理動作：結合 Isaac Sim 與 Jetson Orin Nano 的邊緣代理控制",
-          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "title": "Hugging Face tokenizers v1.0.0 正式發布",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
           "weightedScore": 100
         },
         {
-          "content": "在 Hacker News 社群引發熱烈討論的開源程式語言 The Blood，展示了對現代底層系統程式設計的全新嘗試。該語言試圖在保有高度底層硬體存取控制能力的前提下，透過新型型別機制與編譯期安全驗證來降低記憶體漏洞風險，為關注程式語言設計、編譯器實作與系統級軟體工程的開發者提供了值得探討的語法架構與實作範例。",
+          "content": "OpenAI Codex 現在起拒絕透過 MIDI、樂譜與程式碼來創作原始音樂。這項模型行為的變更會影響依賴 Codex 進行音樂創作與相關應用的開發者。",
           "degraded": false,
-          "domain": "general",
+          "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "The Blood programming language",
+          "sourceTitle": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
           "sources": [
             "hn"
           ],
-          "title": "新興程式語言 The Blood：專為底層系統與記憶體安全設計的現代探索",
-          "url": "https://github.com/anomalyco/blood",
-          "weightedScore": 598
+          "title": "OpenAI Codex 停止支援創作原始音樂",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "weightedScore": 433
+        },
+        {
+          "content": "JetBrains 版 GitHub Copilot 最新更新帶來 inline 對話交接、自動化的排程選項（cron trigger）、遠端工作階段啟動新方式，並支援 MCP elicitation，提升開發者的自動化與協作效率。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "Automations cron trigger and more in Copilot for JetBrains",
+          "sources": [
+            "github-changelog-copilot"
+          ],
+          "title": "GitHub Copilot for JetBrains 推出自動化 Cron 觸發等更新",
+          "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+          "weightedScore": 100
+        },
+        {
+          "content": "vscode-typescript v1.1.0 正式發布，內部捆綁了來自 commit 936387e 的 TypeScript 7.1.2，為 VS Code 開發環境帶來最新的 TypeScript 支援。",
+          "degraded": false,
+          "domain": "frontend-backend",
+          "sourceCount": 1,
+          "sourceId": "gh-typescript",
+          "sourceTitle": "vscode-typescript/v1.1.0",
+          "sources": [
+            "gh-typescript"
+          ],
+          "title": "vscode-typescript v1.1.0 發布",
+          "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.1.0",
+          "weightedScore": 100
+        },
+        {
+          "content": "GitHub 密鑰掃描擴大偵測涵蓋範圍，正式新增針對 Confluent 的憑證偵測器，協助開發者及早發現並防範程式碼庫中的憑證外洩風險。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-changelog-copilot",
+          "sourceTitle": "Secret scanning adds a detector for Confluent",
+          "sources": [
+            "github-changelog-copilot"
+          ],
+          "title": "GitHub Secret Scanning 新增 Confluent 偵測器",
+          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+          "weightedScore": 100
+        },
+        {
+          "content": "OpenAI 使用 GPT-Ada 在兩週內打造了兩款遊戲，並與電影製作者合作改編 CRITTERZ 以及從零開始建構 Bite Size Town，展現 AI 模型在遊戲開發與內容生成上的最新應用能力。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "openai-blog",
+          "sourceTitle": "The next generation of game development",
+          "sources": [
+            "openai-blog"
+          ],
+          "title": "OpenAI 利用 GPT-Ada 打造新一代遊戲開發體驗",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "weightedScore": 100
+        },
+        {
+          "content": "標準的 prefill-decode 分離架構在大規模服務多模態大模型時往往力有未逮。本文深入探討如何將詞元化器與視覺編碼器進行架構解耦，以實現更高效的請求路由與提升吞吐量。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "cloudflare-blog",
+          "sourceTitle": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+          "sources": [
+            "cloudflare-blog"
+          ],
+          "title": "超越 prefill-decode：利用 TEPD 分離架構擴展多模態 LLM",
+          "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "weightedScore": 50
+        },
+        {
+          "content": "探討企業為何採用託管資料庫（DBaaS）的優勢，並深入分析自行建構 DBaaS 所需考量的底層架構、自動備份、高可用性與維運負擔等關鍵技術實務。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "cncf-blog",
+          "sourceTitle": "How to build your own DBaaS",
+          "sources": [
+            "cncf-blog"
+          ],
+          "title": "如何從零打造專屬的資料庫即服務（DBaaS）",
+          "url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
+          "weightedScore": 100
+        },
+        {
+          "content": "微軟 AI for Good Lab 的分析顯示，Copilot Fusion 在 Terminal-Bench 4.1 基準測試中，每次嘗試的平均耗電量比次佳方案顯著節省約 41%，展現 AI 程式碼代理的能源效率優化成果。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-blog-ai-ml",
+          "sourceTitle": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "sources": [
+            "github-blog-ai-ml"
+          ],
+          "title": "GitHub Copilot Fusion 在編碼代理任務中展現節能優勢",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+          "weightedScore": 100
+        },
+        {
+          "content": "作者深入調查 Pangram AI 檢測工具的誤報情況，並分享自己動手建構專屬 AI 檢測器的技術細節與實作經驗，提供對抗 AI 誤判的實務參考。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "lobsters-ai",
+          "sourceTitle": "Investigating Pangram's false positives and building my own AI detector",
+          "sources": [
+            "lobsters-ai"
+          ],
+          "title": "調查 Pangram 誤判並動手自建 AI 檢測器",
+          "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+          "weightedScore": 100
+        },
+        {
+          "content": "五位 GitHub 員工分享了他們如何運用 Copilot 工作、自動化日常任務，以及開發者如何建立自己的專屬 Copilot 技能，為日常開發工作流程提供具體實作借鏡。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-blog-ai-ml",
+          "sourceTitle": "These are the Copilot skills GitHub employees use every day",
+          "sources": [
+            "github-blog-ai-ml"
+          ],
+          "title": "GitHub 員工日常使用的 Copilot 技能解析",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "weightedScore": 100
+        },
+        {
+          "content": "提供逐步指南，教導開發者如何建立並改善日常使用的 GitHub Copilot 技能，透過評估機制來確保 AI 輔助開發工具的準確度與產出品質。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-blog-ai-ml",
+          "sourceTitle": "How to use evals to make GitHub Copilot more effective",
+          "sources": [
+            "github-blog-ai-ml"
+          ],
+          "title": "如何運用評測（Evals）提升 GitHub Copilot 成效",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+          "weightedScore": 100
+        },
+        {
+          "content": "探討在優化自動化工作流程成本的同時，如何正確調整並對齊存取權限，實現高 Token 效率與資訊安全的雙贏配置。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-next",
+          "sourceTitle": "Automation aligns token efficiency and least privilege.",
+          "sources": [
+            "github-next"
+          ],
+          "title": "自動化如何兼顧 Token 效率與最小權限原則",
+          "url": "https://githubnext.com/posts/token-efficiency-is-security/",
+          "weightedScore": 100
+        },
+        {
+          "content": "介紹一款運用 Cohere Transcribe 2 模型實現即時語音轉錄功能的開源網頁應用程式，為開發者提供整合語音 AI 服務的實作範例與架構參考。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "simonwillison",
+          "sourceTitle": "A web app for running live transcription through Cohere Transcribe 2",
+          "sources": [
+            "simonwillison"
+          ],
+          "title": "透過 Cohere Transcribe 2 執行即時轉錄的網頁應用",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "weightedScore": 100
         }
       ]
     }
@@ -6615,6 +6636,156 @@
       ],
       "title": "The Blood programming language",
       "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "kubernetes-blog",
+      "sources": [
+        "kubernetes-blog"
+      ],
+      "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+      "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains"
+    },
+    {
+      "domain": "frontend-backend",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "gh-typescript",
+      "sources": [
+        "gh-typescript"
+      ],
+      "title": "vscode-typescript/v1.1.0",
+      "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.1.0"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "github-changelog-copilot",
+      "sources": [
+        "github-changelog-copilot"
+      ],
+      "title": "Secret scanning adds a detector for Confluent",
+      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "openai-blog",
+      "sources": [
+        "openai-blog"
+      ],
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "cloudflare-blog",
+      "sources": [
+        "cloudflare-blog"
+      ],
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "How to build your own DBaaS",
+      "url": "https://cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "github-blog-ai-ml",
+      "sources": [
+        "github-blog-ai-ml"
+      ],
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "lobsters-ai",
+      "sources": [
+        "lobsters-ai"
+      ],
+      "title": "Investigating Pangram's false positives and building my own AI detector",
+      "url": "https://xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "github-blog-ai-ml",
+      "sources": [
+        "github-blog-ai-ml"
+      ],
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "github-blog-ai-ml",
+      "sources": [
+        "github-blog-ai-ml"
+      ],
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "github-next",
+      "sources": [
+        "github-next"
+      ],
+      "title": "Automation aligns token efficiency and least privilege.",
+      "url": "https://githubnext.com/posts/token-efficiency-is-security"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-25T00:04:53.362Z",
+      "sourceId": "simonwillison",
+      "sources": [
+        "simonwillison"
+      ],
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2"
     }
   ]
 }
