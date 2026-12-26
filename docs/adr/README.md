@@ -47,5 +47,6 @@
 | [0005](0005-cross-day-title-dedup.md) | 跨日標題去重：seenNews 記標題、近 14 天 Jaccard | Accepted（候補方案見 0007） | 2026-10-06 |
 | [0006](0006-curation-structured-output-and-salvage.md) | 策展回應：結構化輸出、解析失敗改用備援重試、仍失敗逐則搶救 | Accepted | 2026-10-17 |
 | [0007](0007-recent-pushed-titles-in-curation-prompt.md) | 跨日同題：近五天已推標題投影進策展 prompt | Accepted（觀察中） | 2026-10-17 |
-| [0008](0008-ci-ignore-scripts-and-test-workflow.md) | 相依的 install script 一律不執行（本機 allowScripts deny、CI --ignore-scripts），另以 test.yml 跑 build、測試與執行期相依稽核 | Accepted | 2026-10-23；同日修訂 |
+| [0008](0008-ci-ignore-scripts-and-test-workflow.md) | 相依的 install script 一律不執行（本機 allowScripts deny、CI --ignore-scripts），另以 test.yml 跑 build、測試與執行期相依稽核 | Accepted（稽核例外見 0010） | 2026-10-23；同日修訂 |
 | [0009](0009-gemini-call-timeout.md) | Gemini 呼叫逾時：策展 10 分鐘、其餘 300 秒，逾時不在同一型號重試 | Accepted | 2026-10-27 |
+| [0010](0010-audit-allowlist-domutils.md) | 執行期稽核以 GHSA 白名單放行 domutils 的兩則 high，其他 high／critical 照擋 | Accepted | 2026-12-26 |
