@@ -29,7 +29,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v5
         with:
-          node-version: 26
+          node-version: '^26.15.1'
           check-latest: true
           cache: npm
 
@@ -59,7 +59,7 @@ jobs:
         # npm audit 只讀 lockfile、不需安裝依賴，因此不開 npm 快取
         uses: actions/setup-node@v5
         with:
-          node-version: 26
+          node-version: '^26.15.1'
           check-latest: true
 
       - name: Audit runtime dependencies

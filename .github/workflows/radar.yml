@@ -48,7 +48,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v5
         with:
-          node-version: 26
+          node-version: '^26.15.1'
           check-latest: true
           cache: npm
 
@@ -162,7 +162,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v5
         with:
-          node-version: 26
+          node-version: '^26.15.1'
           check-latest: true
           cache: npm
 
