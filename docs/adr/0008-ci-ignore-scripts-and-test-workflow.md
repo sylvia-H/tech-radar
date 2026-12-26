@@ -2,6 +2,7 @@
 
 - **狀態**：Accepted
 - **日期**：2026-10-23（首次裁決）；2026-10-23 修訂（install script 的本機防線重新裁決，見「否決的替代方案」的推翻紀錄）
+- **後續**：稽核 job 的放行例外見 [ADR 0010](0010-audit-allowlist-domutils.md)（2026-12-26）
 - **相關**：憲章 VII（機密隔離）、VIII（關鍵邏輯測試）；開發指南 §2.1、§8.y；`package.json` `allowScripts`、`.github/workflows/radar.yml`、`.github/workflows/test.yml`
 
 ## 脈絡
