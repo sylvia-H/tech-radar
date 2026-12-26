@@ -692,7 +692,7 @@ jobs:
         with: { ref: "state", path: "state-branch" }
       - run: mkdir -p state && cp state-branch/state/board.json state/board.json
       - uses: actions/setup-node@v5
-        with: { node-version: "24", cache: "npm" }
+        with: { node-version: "26", cache: "npm" }
       - run: npm ci --ignore-scripts # 不執行相依套件的 install script，見 §8.y
       - run: npm run build
       - run: node dist/main.cli.js
@@ -776,7 +776,7 @@ jobs:
 **install script：一律不執行，分兩層**：
 
 - **本機（與任何不帶旗標的 `npm ci`／`npm install`）**：`package.json` 的 `allowScripts` 把下表 4 個套件記為 `false`
-  （`npm install-scripts deny`）。需 npm ≥ 11.18（Node 24 線 ≥ 24.20；`engines.npm` 已註明，`engines.node` 仍是 `>=24`）；
+  （`npm install-scripts deny`）。需 npm ≥ 11.18（`engines.npm` 已註明，`engines.node` 是 `>=26`）；
   低於 11.16 的 npm 會忽略 `allowScripts`、照常執行 script；npm 對 engines 不符只警告、不擋安裝。版本分界與理由見 ADR 0008。
   npm 11 對未被 `allowScripts` 涵蓋的 script 只警告、仍會執行（`strict-allow-scripts` 預設 false），記為 `false` 的則一律
   略過；`npm install-scripts ls` 應顯示「No packages with unreviewed install scripts.」。
