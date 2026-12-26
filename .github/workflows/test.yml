@@ -62,4 +62,4 @@ jobs:
 
       - name: Audit runtime dependencies
         # 既有執行期依賴出新公告時也會紅燈；處理方式見 dev-guide §8.y
-        run: npm audit --omit=dev --audit-level=high
+        run: node scripts/audit-prod.cjs

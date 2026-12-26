@@ -764,13 +764,14 @@ jobs:
 - **`test` job**：`npm ci --ignore-scripts` → `npm run build` → `npm test`。build 不可省：`main.cli.ts`、`app.module.ts`、
   各 `*.module.ts` 沒被任何 spec import，型別錯或 DI 匯入錯只有 `tsc` 抓得到；少了 build，CI 會綠、要等隔天 04:07 radar
   才失敗，當天晨報不發。
-- **`audit` job**（與 `test` 並行）：`npm audit --omit=dev --audit-level=high`，只讀 lockfile、不安裝依賴。只看執行期依賴
+- **`audit` job**（與 `test` 並行）：`node scripts/audit-prod.cjs`（內部跑 `npm audit --omit=dev --json`），只讀 lockfile、不安裝依賴。
+  high／critical 一律擋下，只放行腳本白名單內的公告（決策紀錄：ADR 0010）。只看執行期依賴
   （dev 依賴不進 `dist/`，另由升級分支處理）。
   - **既有依賴出新公告時也會紅燈**，不一定是這次 push 造成的；`audit` 與 `test` 分屬不同 job，可分辨是哪一種紅燈，
     且兩者都不影響每日晨報（不同 workflow）。
   - 處理方式：有修正版 → 開 `fix/` 分支升級（上游鎖死版本時用 `overrides`）；沒有修正版、或確認不影響本專案執行路徑
     （誤報）→ 在 `docs/plans/` 記下公告編號、判斷理由與重看時點，接受紅燈到上游修正為止。不要為了轉綠而移除這個 job
-    或調高 `--audit-level`。
+    或調高擋下的嚴重度門檻；要擴充白名單須另行裁決（ADR 0010）。
 - **不併進 `radar.yml`**：理由見 ADR 0008。
 
 **install script：一律不執行，分兩層**：

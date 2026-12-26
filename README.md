@@ -694,7 +694,7 @@ Source 設為 GitHub Actions；到 Actions 頁 Run workflow 手動驗證。手�
 
 `.github/workflows/test.yml`：push（排除 `state` 分支）與 pull_request 時以 Node 26 跑兩個並行 job，權限只有
 `contents: read`、checkout 不保留憑證、各限 10 分鐘：`test`（`npm ci --ignore-scripts` → `npm run build` → `npm test`）
-與 `audit`（`npm audit --omit=dev --audit-level=high`，只看執行期依賴）。`audit` 在既有依賴出新公告時也會紅燈，
+與 `audit`（`node scripts/audit-prod.cjs`，只看執行期依賴，high／critical 擋下、白名單公告除外，見 [ADR 0010](docs/adr/0010-audit-allowlist-domutils.md)）。`audit` 在既有依賴出新公告時也會紅燈，
 不一定是該次 push 造成；有修正版就開 `fix/` 分支升級，沒有修正版或確認誤報時記進 `docs/plans/` 並接受紅燈到上游修正。
 與每日排程分開，測試或稽核失敗都不擋晨報。三處 `npm ci` 都帶 `--ignore-scripts`，不讓相依套件的 install script 在帶有
 token 的 job 裡執行；本機則由 `package.json` 的 `allowScripts` 把目前有 install script 的套件記為不執行。現況見開發指南 §8.y、理由見 [ADR 0008](docs/adr/0008-ci-ignore-scripts-and-test-workflow.md)。
