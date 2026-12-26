@@ -49,6 +49,7 @@ jobs:
         uses: actions/setup-node@v5
         with:
           node-version: 26
+          check-latest: true
           cache: npm
 
       - name: Install dependencies
@@ -162,6 +163,7 @@ jobs:
         uses: actions/setup-node@v5
         with:
           node-version: 26
+          check-latest: true
           cache: npm
 
       - name: Install dependencies

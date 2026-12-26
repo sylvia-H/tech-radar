@@ -30,6 +30,7 @@ jobs:
         uses: actions/setup-node@v5
         with:
           node-version: 26
+          check-latest: true
           cache: npm
 
       - name: Install dependencies
@@ -59,6 +60,7 @@ jobs:
         uses: actions/setup-node@v5
         with:
           node-version: 26
+          check-latest: true
 
       - name: Audit runtime dependencies
         # 既有執行期依賴出新公告時也會紅燈；處理方式見 dev-guide §8.y
