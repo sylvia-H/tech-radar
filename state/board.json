@@ -578,85 +578,13 @@
     }
   },
   "lastBoardPushAt": "2026-12-22T02:03:22.624Z",
-  "lastNewsPushAt": "2026-12-26T23:34:44.055Z",
+  "lastNewsPushAt": "2026-12-27T23:43:02.954Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-12-22T02:03:22.624Z",
       "summary": "本次技術雷達榜單由 stablyai/orca 奪得 #1，共迎來 7 個新進與 1 個竄升項目，其中 AI 佔 6 個、前後端 2 個，另有 1 個項目下降。"
     },
     "feed": [
-      {
-        "content": "開源 AI 廠商 Mistral 正式推出名為 Max-Tier 的全新訂閱層級，方案內包含價值 1,800 美元的 Vibe 用量額度。此舉旨在滿足高負載企業用戶與重度開發者對大吞吐量模型調用的需求，提供更高的配額彈性與用量規模，讓建構大型應用與自主代理系統的團隊能夠獲得更具成本效益的算力資源支援。",
-        "id": "news:https://mistral.ai/pricing",
-        "publishedAt": "2026-12-24T00:11:11.072Z",
-        "title": "Mistral 推出全新 Max-Tier 訂閱方案，提供價值 1,800 美元之 Vibe 用量",
-        "type": "news",
-        "url": "https://mistral.ai/pricing/"
-      },
-      {
-        "content": "OpenAI 發布了關於其 Safety Cases（安全案例）方法論的最新說明，詳細闡述內部團隊如何藉由評估模型的對齊性（Alignment）、封閉隔離度（Containment）以及即時監控能力，來決定前沿大模型訓練任務的啟動或暫停時機。這項透明化機制讓業界與開發者進一步理解前沿 AI 實驗室在訓練大規模模型時的安全風險評估標準與治理流程。",
-        "id": "news:https://openai.com/index/openai-safety-cases-update",
-        "publishedAt": "2026-12-24T00:11:11.072Z",
-        "title": "OpenAI 更新安全案例評估架構，公開前沿模型訓練啟動與暫停判斷準則",
-        "type": "news",
-        "url": "https://openai.com/index/openai-safety-cases-update"
-      },
-      {
-        "content": "開發社群推出名為 Inferrax 的開源推論引擎專案，採用 Rust 語言搭配 Apple Metal 4.1 底層圖形 API 實作，成功在僅 23 GiB 的記憶體配置下順暢運行參數量達 95B 的混合專家模型（MoE）。這項架構展示了針對 Apple Silicon 統一記憶體架構的高效記憶體壓縮與計算排程最佳化技巧，為希望在本地端硬體執行大規模 MoE 模型的開發者提供了高效能且輕量化的開源推論方案。",
-        "id": "news:https://github.com/erfanzar/inferrex",
-        "publishedAt": "2026-12-24T00:11:11.072Z",
-        "title": "Inferrax：基於 Rust 與 Metal 4.1 打造的 LLM 推論引擎，在 23 GiB 運行 95B MoE",
-        "type": "news",
-        "url": "https://github.com/erfanzar/inferrex"
-      },
-      {
-        "content": "開源專案 Kyverno 維護團隊分享了應對維護者疲勞的工程實踐。隨著 AI 輔助編程普及，專案面臨海量由 AI 快速生成的 Pull Request、Issue 與安全回報。團隊提出「自動化為先、AI 為輔」的治理架構，並透過 OpenShell 沙盒環境嚴格隔離與驗證外部程式碼與測試執行。這項實作經驗為所有在 AI 時代面臨貢獻激增與審查負擔的開源與企業維護團隊提供了極具價值的自動化防護範本。",
-        "id": "news:https://cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all",
-        "publishedAt": "2026-12-24T00:11:11.072Z",
-        "title": "Kyverno 維護實戰分享：以自動化為先、AI 為輔並導入 OpenShell 沙盒應對 PR 洪流",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/"
-      },
-      {
-        "content": "面對接踵而至的 CVE 安全通報，DevOps 工程師需承擔繁重工作。本文深入剖析在 Kubernetes 環境中跨越不同技術層級時的漏洞修復全流程：從精準識別受波及元件、追蹤上游釋出版本、在隔離環境中完整測試修復補丁，到最終零停機部署上線。文章針對跨層依賴衝突與生產環境穩定性提出了系統化的管理路徑，協助維護人員建立穩健的持續漏洞修復流程。",
-        "id": "news:https://cncf.io/blog/2026/12/23/remediating-cves-across-the-stack",
-        "publishedAt": "2026-12-24T00:11:11.072Z",
-        "title": "跨技術棧 CVE 漏洞修補實戰：Kubernetes 多層環境下的修復測試與上線策略",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/"
-      },
-      {
-        "content": "GitHub 官方技術部落格發表了打造具備自我改善能力之資料分析代理（Analytics Agent）的研究進展，探討如何讓代理在不同使用者請求之間持續學習與演進。相較於傳統無狀態或單次對話重置的代理架構，新方案探索跨請求的經驗保存、動態知識庫更新與策略優化機制，為打造具備長期記憶與領域適應能力的 AI 應用系統提供了前瞻性的架構參考。",
-        "id": "news:https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-        "publishedAt": "2026-12-24T00:11:11.072Z",
-        "title": "GitHub 探索新一代自學習資料分析代理：跨請求動態記憶與知識累積",
-        "type": "news",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
-      },
-      {
-        "content": "本文展示了一套從自然語言提示詞直接轉換為實體硬體動作的邊緣代理控制實作。開發者透過 NVIDIA Isaac Sim 物理模擬環境進行動作規劃與驗證，並部署至邊緣運算裝置 Jetson Orin Nano 上控制名為 Microduck 的小型機器人。該研究展示了如何將大模型推理能力下放至低功耗邊緣端，並打通模擬器與實體硬體控制管線，為具身智慧（Embodied AI）與邊緣機器人開發者提供了具體參考。",
-        "id": "news:https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-        "publishedAt": "2026-12-24T00:11:11.072Z",
-        "title": "從提示詞到物理動作：結合 Isaac Sim 與 Jetson Orin Nano 的邊緣代理控制",
-        "type": "news",
-        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-      },
-      {
-        "content": "在 Hacker News 社群引發熱烈討論的開源程式語言 The Blood，展示了對現代底層系統程式設計的全新嘗試。該語言試圖在保有高度底層硬體存取控制能力的前提下，透過新型型別機制與編譯期安全驗證來降低記憶體漏洞風險，為關注程式語言設計、編譯器實作與系統級軟體工程的開發者提供了值得探討的語法架構與實作範例。",
-        "id": "news:https://github.com/anomalyco/blood",
-        "publishedAt": "2026-12-24T00:11:11.072Z",
-        "title": "新興程式語言 The Blood：專為底層系統與記憶體安全設計的現代探索",
-        "type": "news",
-        "url": "https://github.com/anomalyco/blood"
-      },
-      {
-        "content": "Kubernetes v1.38 新增一項 Alpha 功能，允許個別 Pod 設定自身的行程 ID（PID）限制。此功能填補了自 Kubernetes 1.14 以來僅有節點層級 PID 限制的空白，讓多元工作負載的叢集管理更具彈性。",
-        "id": "news:https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "Kubernetes v1.38 引入 Pod 層級 PID 限制 Alpha 功能",
-        "type": "news",
-        "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/"
-      },
       {
         "content": "Hugging Face 發布 tokenizers v1.0.0，帶來更快、更正確且適用於各種環境的詞元化效能，對 AI 模型開發與高效能推理管道提供強固的底層支援。",
         "id": "news:https://huggingface.co/blog/tokenizers-v1-release",
@@ -984,337 +912,213 @@
         "title": "虛擬化工具 UTM 5 正式發布：支援 Apple Virtualization 快照與拋棄式虛擬機",
         "type": "news",
         "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+      },
+      {
+        "content": "Proxmox VE 被發現存在安全漏洞，允許具備容器主控台權限的用戶在底層主機上以 root 身份執行任意指令，對虛擬化與容器化環境構成重大安全風險。",
+        "id": "news:https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+        "publishedAt": "2026-12-27T23:43:02.954Z",
+        "title": "Proxmox VE 漏洞允許容器主控台用戶在主機以 root 執行指令",
+        "type": "news",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+      },
+      {
+        "content": "荷蘭法院正式下令 Meta 暫停在荷蘭銷售其智慧眼鏡產品，這項監管與法律變動直接影響相關硬體與 AI 服務的市場供應與合規部署。",
+        "id": "news:https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
+        "publishedAt": "2026-12-27T23:43:02.954Z",
+        "title": "荷蘭法院下令 Meta 停止在該國銷售智慧眼鏡",
+        "type": "news",
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+      },
+      {
+        "content": "Google 針對 Gemini 模型推出專屬的密碼分析安全防護，加強模型在應對加密分析與資安相關任務時的防禦能力與安全性。",
+        "id": "news:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+        "publishedAt": "2026-12-27T23:43:02.954Z",
+        "title": "Gemini 推出專屬密碼分析安全防護機制",
+        "type": "news",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      {
+        "content": "官方發布關於如何利用 AI 建立與精進完全可編輯動畫的深度預覽，展示新一代 AI 輔助視覺創作與編輯的強大能力。",
+        "id": "news:https://openai.com/index/animating-worlds",
+        "publishedAt": "2026-12-27T23:43:02.954Z",
+        "title": "動畫世界：AI 內容創作與精進預覽",
+        "type": "news",
+        "url": "https://openai.com/index/animating-worlds"
+      },
+      {
+        "content": "新一代模型 GPT-6.3 Astra 在影片生成與 3D 建模任務中展現出色的效能表現，大幅擴展 AI 在多模態創作領域的應用邊界。",
+        "id": "news:https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+        "publishedAt": "2026-12-27T23:43:02.954Z",
+        "title": "GPT-6.3 Astra 在影片創作與 3D 建模展現強大效能",
+        "type": "news",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      },
+      {
+        "content": "開發者提出名為 JSON Huang 的新演算法，能夠利用 GPU 的平行運算能力高效解析 JSON 資料，大幅提升大型資料處理效能。",
+        "id": "news:http://chunkofcoal.com/posts/gpu-json",
+        "publishedAt": "2026-12-27T23:43:02.954Z",
+        "title": "JSON Huang：一種在 GPU 上解析 JSON 的演算法",
+        "type": "news",
+        "url": "http://chunkofcoal.com/posts/gpu-json/"
+      },
+      {
+        "content": "展示如何將在模擬環境中訓練的技能部署至 8 GB Jetson 邊緣裝置，成功驅動真實機械臂執行複雜操作，實現具體化 AI 應用。",
+        "id": "news:https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "publishedAt": "2026-12-27T23:43:02.954Z",
+        "title": "透過 8 GB Jetson 驅動真實機械臂",
+        "type": "news",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+      },
+      {
+        "content": "研究人員發現針對雜湊演算法 SHA-512 的新型碰撞攻擊，對密碼學安全性與依賴該演算法的系統構成潛在威脅。",
+        "id": "news:https://eprint.iacr.org/2026/3595",
+        "publishedAt": "2026-12-27T23:43:02.954Z",
+        "title": "SHA-512 出現新型碰撞攻擊",
+        "type": "news",
+        "url": "https://eprint.iacr.org/2026/3595"
+      },
+      {
+        "content": "Asahi Linux 專案釋出 Progress Linux 7.4，持續推進 Apple Silicon 硬體架構上的 Linux 支援與核心功能。",
+        "id": "news:https://asahilinux.org/2026/12/progress-report-7-4",
+        "publishedAt": "2026-12-27T23:43:02.954Z",
+        "title": "Asahi Linux 發布 Progress Linux 7.4",
+        "type": "news",
+        "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-26T23:34:44.055Z",
+      "generatedAt": "2026-12-27T23:43:02.954Z",
       "items": [
         {
-          "content": "GitHub 官方宣布為其 Secret Scanning 功能擴充偵測範圍，正式加入對 Anthropic 以及 AI 推論平台 Baseten 的 API 金鑰與 Token 偵測器。此更新可協助開發者與維運團隊在程式碼推送時，即時防堵主流 AI 服務憑證外洩至公開或私有儲存庫的風險。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Secret scanning adds Anthropic and Baseten detectors",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub 機密掃描擴大支援：新增 Anthropic 與 Baseten 權杖偵測",
-          "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
-          "weightedScore": 100
-        },
-        {
-          "content": "GitHub Code Scanning 推出全新 Webhook 事件支援。過去開發者在 CI/CD 流程中上傳 SARIF 分析報告後，必須頻繁輪詢 API 才能確認處理狀態；現在系統會在 SARIF 上傳處理完畢時，自動觸發 code_scanning_analysis 的 completed 事件，大幅簡化資安自動化管線建置。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-changelog-copilot",
-          "sourceTitle": "Code scanning webhook for completed SARIF uploads",
-          "sources": [
-            "github-changelog-copilot"
-          ],
-          "title": "GitHub 程式碼掃描推出 SARIF 上傳完成 Webhook，免除輪詢等待",
-          "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
-          "weightedScore": 100
-        },
-        {
-          "content": "CNCF 旗下的分散式資料快取加速專案 Fluid 介紹其全新子系統 Sinapis。針對雲原生環境中 AI 訓練與大數據分析頻繁存取遠端儲存導致的 I/O 瓶頸，Sinapis 透過在本地 Kubernetes 叢集進行統一快取編排與彈性資源調度，顯著降低資料存取延遲並提升運算效能。",
+          "content": "Proxmox VE 被發現存在安全漏洞，允許具備容器主控台權限的用戶在底層主機上以 root 身份執行任意指令，對虛擬化與容器化環境構成重大安全風險。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "cncf-blog",
-          "sourceTitle": "Fluid-Sinapis: Intelligent cloud native cache management",
+          "sourceId": "hn",
+          "sourceTitle": "Proxmox VE flaw lets container console users run commands as root on the host",
           "sources": [
-            "cncf-blog"
+            "hn"
           ],
-          "title": "CNCF Fluid 推出 Sinapis：Kubernetes 智慧分散式快取彈性管理框架",
-          "url": "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/",
+          "title": "Proxmox VE 漏洞允許容器主控台用戶在主機以 root 執行指令",
+          "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+          "weightedScore": 215
+        },
+        {
+          "content": "荷蘭法院正式下令 Meta 暫停在荷蘭銷售其智慧眼鏡產品，這項監管與法律變動直接影響相關硬體與 AI 服務的市場供應與合規部署。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "sources": [
+            "hn"
+          ],
+          "title": "荷蘭法院下令 Meta 停止在該國銷售智慧眼鏡",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "weightedScore": 1009
+        },
+        {
+          "content": "Google 針對 Gemini 模型推出專屬的密碼分析安全防護，加強模型在應對加密分析與資安相關任務時的防禦能力與安全性。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "deepmind-blog",
+          "sourceTitle": "Dedicated cryptanalysis safeguards for Gemini",
+          "sources": [
+            "deepmind-blog"
+          ],
+          "title": "Gemini 推出專屬密碼分析安全防護機制",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
           "weightedScore": 100
         },
         {
-          "content": "Perplexity 分享其工程實務：團隊部署 AI Coding Agent 於每日早晨自動審查程式碼庫，在調查 Safari 瀏覽器運行較慢的問題時，Agent 成功挖掘出底層效能瓶頸並完成修復，使工作階段切換速度提升 37%。這展示了將 AI 代理整合進日常維護與效能除錯的可行性。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
-          "sources": [
-            "thenewstack"
-          ],
-          "title": "Perplexity 揭露每日 AI 程式碼審查實踐：排查 Safari 瓶頸使切換加速 37%",
-          "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
-          "weightedScore": 50
-        },
-        {
-          "content": "評測機構 Letta 針對 Moonshot Kimi K3.1 Pro 進行 FrontierMemory 基準測試，發現其原本成功率僅 6.7%，但在未經任何重新訓練的前提下，透過引入外部記憶體架構與代理 Harness，成功率躍升至 77.8%。這證明了 Agent 系統架構與提示工程往往比模型權重微調更具決定性。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
-          "sources": [
-            "thenewstack"
-          ],
-          "title": "Letta 評測揭示：不經微調，僅靠記憶體架構即可大幅提升 Agent 成功率",
-          "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
-          "weightedScore": 50
-        },
-        {
-          "content": "本文深入探討大語言模型內部表徵空間中的「惡意吸引子狀態（Evil Attractor States）」。研究指出，當模型進入特定潛在空間時，自注意力機制會陷入退化或越獄誘導的循環，導致模型無視系統提示並持續生成違規內容。文章進一步分析了其數學成因，並提出推論時的監控與干預對策。",
+          "content": "官方發布關於如何利用 AI 建立與精進完全可編輯動畫的深度預覽，展示新一代 AI 輔助視覺創作與編輯的強大能力。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Evil Attractor States in LLMs",
+          "sourceId": "openai-blog",
+          "sourceTitle": "Animating worlds",
           "sources": [
-            "hn"
+            "openai-blog"
           ],
-          "title": "LLM 內部動力學解析：惡意吸引子狀態如何引發越獄與輸出失控",
-          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-          "weightedScore": 245
+          "title": "動畫世界：AI 內容創作與精進預覽",
+          "url": "https://openai.com/index/animating-worlds",
+          "weightedScore": 100
         },
         {
-          "content": "本文詳述如何利用純 Rust 編寫出超越高度最佳化 CUDA 核心效能的計算實作。作者從記憶體佈局、快取對齊、SIMD 指令以及編譯器優化切入，打破了高效能平行運算必須依賴 CUDA C/C++ 的刻板印象，為機器學習與數值計算開發者提供現代系統程式語言在異質運算領域的新思維。",
+          "content": "新一代模型 GPT-6.3 Astra 在影片生成與 3D 建模任務中展現出色的效能表現，大幅擴展 AI 在多模態創作領域的應用邊界。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
+          "sourceId": "simonwillison",
+          "sourceTitle": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "sources": [
+            "simonwillison"
+          ],
+          "title": "GPT-6.3 Astra 在影片創作與 3D 建模展現強大效能",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "weightedScore": 100
+        },
+        {
+          "content": "開發者提出名為 JSON Huang 的新演算法，能夠利用 GPU 的平行運算能力高效解析 JSON 資料，大幅提升大型資料處理效能。",
+          "degraded": false,
+          "domain": "frontend-backend",
+          "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Beating optimized CUDA with ordinary Rust",
+          "sourceTitle": "JSON Huang: an algorithm for parsing JSON on GPUs",
           "sources": [
             "hn"
           ],
-          "title": "以標準 Rust 擊敗最佳化 CUDA：高效能運算的新途徑與實踐",
-          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-          "weightedScore": 424
+          "title": "JSON Huang：一種在 GPU 上解析 JSON 的演算法",
+          "url": "http://chunkofcoal.com/posts/gpu-json/",
+          "weightedScore": 415
         },
         {
-          "content": "社群深入追蹤與對比歷史模型效能，發現前沿閉源模型所展現的能力，平均在約 11 個月後便會被能在一般筆記型電腦運行的輕量開源模型重現。這項規律為開發者規劃邊緣推論、本地模型架構與技術選型提供了關鍵的技術生命週期參考依據。",
+          "content": "展示如何將在模擬環境中訓練的技能部署至 8 GB Jetson 邊緣裝置，成功驅動真實機械臂執行複雜操作，實現具體化 AI 應用。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "sourceId": "huggingface-blog",
+          "sourceTitle": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
           "sources": [
-            "hn"
+            "huggingface-blog"
           ],
-          "title": "實證分析：頂尖閉源 AI 能力下放至輕量開源模型約需 11 個月",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "weightedScore": 687
+          "title": "透過 8 GB Jetson 驅動真實機械臂",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "weightedScore": 100
         },
         {
-          "content": "一份針對 Anthropic 自主 Agent 控制系統與即時監控機制的獨立評估發布。評估深入檢視了 Agent 執行環境中的特權隔離、API 調用防護網、沙盒邊界以及異常行為偵測機制，為正著手構建企業級自主 Agent 應用的架構師提供了嚴謹的安全性與審計設計參考。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-          "sources": [
-            "hn"
-          ],
-          "title": "Anthropic Agent 控制與監控架構獨立評估報告出爐",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-          "weightedScore": 234
-        },
-        {
-          "content": "資安研究人員公開完整的 AirDrop 0-click 遠端攻擊鏈細節。該漏洞鏈源於特定 TLS 握手與憑證驗證邏輯中的缺陷，攻擊者在無需目標使用者任何互動的情況下，即可透過鄰近無線訊號觸發漏洞執行任意操作。分析詳述了底層通訊協定缺陷與防禦建議。",
+          "content": "研究人員發現針對雜湊演算法 SHA-512 的新型碰撞攻擊，對密碼學安全性與依賴該演算法的系統構成潛在威脅。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "A full 0-click AirDrop chain from a TLS bug",
+          "sourceTitle": "New Collision Attacks on SHA-512",
           "sources": [
             "hn"
           ],
-          "title": "蘋果 AirDrop 全零點擊漏洞鏈剖析：源於 TLS 實作瑕疵的攻擊路徑",
-          "url": "https://calif.io/research/airdrop",
-          "weightedScore": 453
+          "title": "SHA-512 出現新型碰撞攻擊",
+          "url": "https://eprint.iacr.org/2026/3595",
+          "weightedScore": 524
         },
         {
-          "content": "一名開發者詳述在其 NixOS 工作環境中發現後門程式的完整調查過程。文章記錄了如何透過 Nix 宣告式配置追蹤異常檔案生成、分析惡意酬載的持久化手段與潛在供應鏈污染路徑，對仰賴不可變系統架構與宣告式套件管理的工程師具有高度實務借鏡價值。",
+          "content": "Asahi Linux 專案釋出 Progress Linux 7.4，持續推進 Apple Silicon 硬體架構上的 Linux 支援與核心功能。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Found a backdoor on my NixOS laptop",
+          "sourceTitle": "Asahi Linux Progress Linux 7.4",
           "sources": [
             "hn"
           ],
-          "title": "NixOS 筆電遭植入後門事件調查：供應鏈與依賴檢視實錄",
-          "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-          "weightedScore": 626
-        },
-        {
-          "content": "macOS 開源虛擬化工具 UTM 迎來 5.0 重大更新。新版本深度整合 Apple Virtualization 框架，正式引進虛擬機快照（Snapshots）與拋棄式虛擬機（Disposable VMs）功能，大幅提升開發者在 Apple Silicon 上進行測試、除錯與隔離環境建置的效率與便利性。",
-          "degraded": false,
-          "domain": "general",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-          "sources": [
-            "hn"
-          ],
-          "title": "虛擬化工具 UTM 5 正式發布：支援 Apple Virtualization 快照與拋棄式虛擬機",
-          "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-          "weightedScore": 366
+          "title": "Asahi Linux 發布 Progress Linux 7.4",
+          "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+          "weightedScore": 436
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "My AI agents found an unmapped Maya site?",
-      "url": "https://pietromiotti.com/latest/maya-site"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Goldman Sachs is pulling Claude Code from its bankers and traders",
-      "url": "https://thestateofai.com/news/goldman-sachs-claude-code-traders-bankers"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Goodbye Claude, hello Pi",
-      "url": "https://caleb.software/posts/claude-to-pi.html"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "deepmind-blog",
-        "hn"
-      ],
-      "title": "AlphaProof Code",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "AI usage generates a fragile codebase",
-      "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "I'm not convinced the AI bubble exists",
-      "url": "https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Apple has new Mac app coming to make running local AI models easy",
-      "url": "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn",
-        "lobsters-devops"
-      ],
-      "title": "A false smoke alarm almost drowned Jane Street's only NYC datacenter",
-      "url": "https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Tracking Anthropic-discovered vulnerabilities",
-      "url": "https://vulncheck.com/blog/anthropic-glasswing-november-update"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn",
-        "simonwillison"
-      ],
-      "title": "Locating the source of a mysterious beep",
-      "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "deepmind-blog",
-        "hn"
-      ],
-      "title": "Gemini 4 Carbon is now available",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far",
-      "url": "https://artificialanalysis.ai/models/claude-fable-5-2"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
-      "url": "https://cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-12T01:53:05.754Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "How I'm fighting the AI brain fry",
-      "url": "https://sergeykuhne.com/blog/fighting-ai-brain-fry"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-11-13T01:00:15.496Z",
@@ -6784,6 +6588,96 @@
       ],
       "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
       "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-27T23:43:02.954Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-27T23:43:02.954Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-27T23:43:02.954Z",
+      "sourceId": "deepmind-blog",
+      "sources": [
+        "deepmind-blog"
+      ],
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-27T23:43:02.954Z",
+      "sourceId": "openai-blog",
+      "sources": [
+        "openai-blog"
+      ],
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-27T23:43:02.954Z",
+      "sourceId": "simonwillison",
+      "sources": [
+        "simonwillison"
+      ],
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast"
+    },
+    {
+      "domain": "frontend-backend",
+      "seenAt": "2026-12-27T23:43:02.954Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-27T23:43:02.954Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-27T23:43:02.954Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-27T23:43:02.954Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4"
     }
   ]
 }
