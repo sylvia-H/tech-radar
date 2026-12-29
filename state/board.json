@@ -1,58 +1,67 @@
 {
   "board": {
-    "612230": {
+    "455229168": {
       "domain": "frontend-backend",
-      "firstSeenAt": "2026-12-22T02:03:22.624Z",
-      "fullName": "nvm-sh/nvm",
-      "language": "Shell",
+      "firstSeenAt": "2026-12-29T02:54:46.730Z",
+      "fullName": "immich-app/immich",
+      "language": "TypeScript",
       "rank": 10,
-      "starsThisWeek": 193,
-      "url": "https://github.com/nvm-sh/nvm"
+      "starsThisWeek": 1305,
+      "url": "https://github.com/immich-app/immich"
     },
     "997390194": {
       "domain": "ai",
       "firstSeenAt": "2026-12-22T02:03:22.624Z",
       "fullName": "BitterSecurity/Decepticon",
       "language": "Python",
-      "rank": 2,
-      "starsThisWeek": 8514,
+      "rank": 6,
+      "starsThisWeek": 5795,
       "url": "https://github.com/BitterSecurity/Decepticon"
     },
-    "1087192965": {
+    "997737944": {
+      "domain": "frontend-backend",
+      "firstSeenAt": "2026-12-29T02:54:46.730Z",
+      "fullName": "ruvnet/RuView",
+      "language": "Rust",
+      "rank": 9,
+      "starsThisWeek": 2819,
+      "url": "https://github.com/ruvnet/RuView"
+    },
+    "1106996539": {
       "domain": "ai",
-      "firstSeenAt": "2026-12-22T02:03:22.624Z",
-      "fullName": "shanraisshan/claude-code-best-practice",
-      "language": "HTML",
-      "rank": 7,
-      "starsThisWeek": 4857,
-      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      "firstSeenAt": "2026-12-29T02:54:46.730Z",
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "language": "Python",
+      "rank": 2,
+      "starsThisWeek": 8272,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     "1148788086": {
       "domain": "ai",
       "firstSeenAt": "2026-11-08T23:38:50.039Z",
       "fullName": "mattpocock/skills",
       "language": "Shell",
-      "rank": 4,
-      "starsThisWeek": 7815,
+      "rank": 8,
+      "starsThisWeek": 5058,
       "url": "https://github.com/mattpocock/skills"
     },
-    "1172963839": {
+    "1162410458": {
       "domain": "ai",
-      "firstSeenAt": "2026-12-22T02:03:22.624Z",
-      "fullName": "openai/plugins",
-      "language": "JavaScript",
-      "rank": 8,
-      "starsThisWeek": 3891,
-      "url": "https://github.com/openai/plugins"
+      "firstSeenAt": "2026-12-29T02:54:46.730Z",
+      "fullName": "Thysrael/Horizon",
+      "language": "Python",
+      "rank": 5,
+      "starsThisWeek": 6163,
+      "url": "https://github.com/Thysrael/Horizon"
     },
-    "1177402105": {
+    "1165277268": {
       "domain": "ai",
-      "firstSeenAt": "2026-12-22T02:03:22.624Z",
-      "fullName": "heygen-com/hyperframes",
-      "language": "TypeScript",
-      "rank": 3,
-      "starsThisWeek": 7969,
-      "url": "https://github.com/heygen-com/hyperframes"
+      "firstSeenAt": "2026-12-29T02:54:46.730Z",
+      "fullName": "Panniantong/Agent-Reach",
+      "language": "Python",
+      "rank": 7,
+      "starsThisWeek": 5726,
+      "url": "https://github.com/Panniantong/Agent-Reach"
     },
     "1183888342": {
       "domain": "ai",
@@ -60,35 +69,26 @@
       "fullName": "stablyai/orca",
       "language": "TypeScript",
       "rank": 1,
-      "starsThisWeek": 19593,
+      "starsThisWeek": 18464,
       "url": "https://github.com/stablyai/orca"
-    },
-    "1233418417": {
-      "domain": "frontend-backend",
-      "firstSeenAt": "2026-12-22T02:03:22.624Z",
-      "fullName": "bookorbit/bookorbit",
-      "language": "TypeScript",
-      "rank": 9,
-      "starsThisWeek": 726,
-      "url": "https://github.com/bookorbit/bookorbit"
-    },
-    "1266797999": {
-      "domain": "ai",
-      "firstSeenAt": "2026-12-07T01:49:47.854Z",
-      "fullName": "DietrichGebert/ponytail",
-      "language": "JavaScript",
-      "rank": 6,
-      "starsThisWeek": 4858,
-      "url": "https://github.com/DietrichGebert/ponytail"
     },
     "1393935935": {
       "domain": "ai",
       "firstSeenAt": "2026-12-22T02:03:22.624Z",
       "fullName": "Leonxlnx/cinetic",
       "language": "TypeScript",
-      "rank": 5,
-      "starsThisWeek": 6203,
+      "rank": 4,
+      "starsThisWeek": 6968,
       "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    "1510069953": {
+      "domain": "ai",
+      "firstSeenAt": "2026-12-29T02:54:46.730Z",
+      "fullName": "yetone/alma",
+      "language": "Go",
+      "rank": 3,
+      "starsThisWeek": 7735,
+      "url": "https://github.com/yetone/alma"
     }
   },
   "intros": {
@@ -119,6 +119,10 @@
     "357728969": {
       "intro": "Bun 是一款專為 JavaScript 和 TypeScript 設計的全方位工具套件，旨在解決開發環境冗長與執行效能瓶頸。它使用 Rust 開發，以 JavaScriptCore 為核心，不僅是 Node.js 的高效替代方案，更整合了測試執行器、指令碼執行器及相容 npm 的套件管理工具。Bun 提供極致的啟動速度與記憶體效率，適合追求高性能開發體驗的開發者，在現有 Node.js 專案中即可無縫整合使用。",
       "introAt": "2026-07-19T11:16:05.077Z"
+    },
+    "455229168": {
+      "intro": "Immich 是一個高效能且可自行架設的照片與影片管理解決方案，旨在解決個人與家庭的媒體備份與瀏覽需求。核心特色包含跨行動裝置與網頁端的自動備份、多用戶支援、防重複上傳、支援 RAW 格式與 LivePhoto，並提供人臉辨識、物件與詮釋資料搜尋、全域地圖、AI 智慧檢索、相簿共用及 OAuth 登入等功能。適合重視隱私、尋找 Google 相簿替代方案，並希望完全掌控自己珍貴照片與影片儲存空間的使用者。",
+      "introAt": "2026-12-29T02:54:46.730Z"
     },
     "476507964": {
       "intro": "ArtCraft 是一套專為藝術家打造的 AI 影音創作 IDE，旨在解決傳統 AI 產圖難以精準控制構圖與角色的問題。它結合 2D 畫布與 3D 場景調度，提供角色骨架擺放、圖片轉 3D 模型、場景預排及背景移除等視覺化工具，讓提示詞轉化為可重複、可掌控的精細工藝。內建支援超過 60 款影像、影片、3D 網格與音樂模型，適合追求精準視覺控制的影音創作者與 AI 藝術家。",
@@ -268,6 +272,10 @@
       "intro": "專案旨在解決 AI 產出前端設計千篇一律的問題（如 Inter 字體、紫藍色漸層與過度巢狀卡片）。核心包含 1 組核心技能、24 個設計指令、即時瀏覽器迭代，以及 59 項無需 API 金鑰的確定性偵測規則，並透過 PRODUCT.md 記錄持久產品真相。適合使用 AI 編碼工具進行前端開發、需精進介面設計與維持專案風格一致性的開發者與團隊。",
       "introAt": "2026-10-11T23:37:19.365Z"
     },
+    "1106996539": {
+      "intro": "這是一個專為多平台與框架打造的 AI 設計智慧技能，能快速解決專案介面設計難題。核心特色包含 v2.0 全新的設計系統生成器、194 種產業推理規則、80 種可搜尋的 UI 風格、194 種色彩組合、74 種字型搭配、25 種圖表類型、22 種技術堆疊支援，以及 141 項 UX 指南與強韌的文字排版規範。適合需要透過 AI 快速構建專業 UI/UX、產出客製化設計系統的開發者與設計師在命令列與多種 AI 協作工具中使用。",
+      "introAt": "2026-12-29T02:54:46.730Z"
+    },
     "1124219907": {
       "intro": "DeepTutor 專為終身個人化學習打造，透過多代理系統與 RAG 技術，提供沉浸式閱讀、自動生成教材、互動練習與知識庫管理。核心功能涵蓋 AI 家教、深度研究工具、CLI 介面與多模型支援。適合需要高效自主學習、文獻解析與客製化知識探索的使用者與開發者。",
       "introAt": "2026-11-01T23:30:25.194Z"
@@ -319,6 +327,10 @@
     "1161958643": {
       "intro": "`agent-desktop` 讓 AI 代理透過作業系統的無障礙功能樹（Accessibility Tree）直接檢視與操作桌面應用程式，免去截圖或像素比對。\n\n專案以 Rust 核心打造，提供命令列工具（CLI）與 C 語言函式庫，支援 macOS、Windows 與 Linux。它將介面元素轉換為包含參考指標（Ref）的 JSON 結構供 AI 讀取與操作，預設為無頭模式（Headless），並內建 MCP 服務。適合需要進行跨平臺桌面自動化與 AI 代理互動開發的使用者。",
       "introAt": "2026-11-08T23:38:50.039Z"
+    },
+    "1162410458": {
+      "intro": "Horizon 是專為你打造的 AI 新聞雷達，解決資訊碎片化與注意力有限的問題。它能自動聚合 RSS、社群、GitHub、財經等多元來源，透過自訂評分輪廓與 LLM 進行過濾、去重與深度解析，產出量身打造的中英雙語每日摘要。支援 CLI 操作或透過 MCP 整合 AI 助理，並可推送到 Email、飛書、微信、Webhook 或 GitHub Pages，讓你在資訊汪洋中精準掌握重點。",
+      "introAt": "2026-12-29T02:54:46.730Z"
     },
     "1164477708": {
       "intro": "Context Mode 解決 AI 程式碼編輯時，工具回傳大量原始資料導致 Context 窗口耗盡的問題。它作為 MCP 伺服器，透過沙盒工具節省高達 98% 空間、SQLite 結合 FTS5 維持跨工作階段的記憶與連續性，並讓 LLM 透過寫程式來分析資料而非塞入原文。適用於需頻繁調用大型工具、追求高效長對話的 AI 輔助工程團隊。",
@@ -575,136 +587,20 @@
     "1481116531": {
       "intro": "Forma 是一個專為 AI 代理打造的純 Rust 無頭 3D 多面體建模引擎，旨在取代笨重的無頭 Blender，提供極速的 3D 網格建模、布林運算與工作室預覽。\n\n核心特色包含體積小巧（原生約 1.7 MB、WASM 約 0.8 MB）、執行速度快且記憶體佔用極低；採用宣告式 `Forma-Pipe` 語言、語意化邊/面選擇器、嚴格流形 CSG 布林運算，並內建零 GPU 需求的工作室渲染器與 MCP 伺服器支援。\n\n…",
       "introAt": "2026-12-07T01:49:47.854Z"
+    },
+    "1510069953": {
+      "intro": "Alma 解決了需要同時管理多個 AI 代理程式的痛點，它是 herdr 的 GUI 用戶端與 AI 代理框架，支援跨 macOS、Windows、Linux、iOS 與 Android 平台。\n\n核心特色包含將 Claude Code、Codex 等代理程式以對話呈現，並內建具備各大模型供應商、技能、MCP、瀏覽器與本地記憶體的原生代理程式。\n\n適合需要隨時掌握 AI 狀態，並能透過電腦或手機直接回覆與互動的使用者。",
+      "introAt": "2026-12-29T02:54:46.730Z"
     }
   },
-  "lastBoardPushAt": "2026-12-22T02:03:22.624Z",
-  "lastNewsPushAt": "2026-12-27T23:43:02.954Z",
+  "lastBoardPushAt": "2026-12-29T02:54:46.730Z",
+  "lastNewsPushAt": "2026-12-29T02:54:46.730Z",
   "publish": {
     "boardSummary": {
-      "generatedAt": "2026-12-22T02:03:22.624Z",
-      "summary": "本次技術雷達榜單由 stablyai/orca 奪得 #1，共迎來 7 個新進與 1 個竄升項目，其中 AI 佔 6 個、前後端 2 個，另有 1 個項目下降。"
+      "generatedAt": "2026-12-29T02:54:46.730Z",
+      "summary": "本次榜單共新進 6 個、竄升 1 個（領域分布為 AI 5 個、前後端 2 個）、下降 2 個，由 stablyai/orca 奪下綜合榜 #1。"
     },
     "feed": [
-      {
-        "content": "Hugging Face 發布 tokenizers v1.0.0，帶來更快、更正確且適用於各種環境的詞元化效能，對 AI 模型開發與高效能推理管道提供強固的底層支援。",
-        "id": "news:https://huggingface.co/blog/tokenizers-v1-release",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "Hugging Face tokenizers v1.0.0 正式發布",
-        "type": "news",
-        "url": "https://huggingface.co/blog/tokenizers-v1-release"
-      },
-      {
-        "content": "OpenAI Codex 現在起拒絕透過 MIDI、樂譜與程式碼來創作原始音樂。這項模型行為的變更會影響依賴 Codex 進行音樂創作與相關應用的開發者。",
-        "id": "news:https://github.com/openai/codex/issues/70477",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "OpenAI Codex 停止支援創作原始音樂",
-        "type": "news",
-        "url": "https://github.com/openai/codex/issues/70477"
-      },
-      {
-        "content": "JetBrains 版 GitHub Copilot 最新更新帶來 inline 對話交接、自動化的排程選項（cron trigger）、遠端工作階段啟動新方式，並支援 MCP elicitation，提升開發者的自動化與協作效率。",
-        "id": "news:https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "GitHub Copilot for JetBrains 推出自動化 Cron 觸發等更新",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
-      },
-      {
-        "content": "vscode-typescript v1.1.0 正式發布，內部捆綁了來自 commit 936387e 的 TypeScript 7.1.2，為 VS Code 開發環境帶來最新的 TypeScript 支援。",
-        "id": "news:https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.1.0",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "vscode-typescript v1.1.0 發布",
-        "type": "news",
-        "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.1.0"
-      },
-      {
-        "content": "GitHub 密鑰掃描擴大偵測涵蓋範圍，正式新增針對 Confluent 的憑證偵測器，協助開發者及早發現並防範程式碼庫中的憑證外洩風險。",
-        "id": "news:https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "GitHub Secret Scanning 新增 Confluent 偵測器",
-        "type": "news",
-        "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/"
-      },
-      {
-        "content": "OpenAI 使用 GPT-Ada 在兩週內打造了兩款遊戲，並與電影製作者合作改編 CRITTERZ 以及從零開始建構 Bite Size Town，展現 AI 模型在遊戲開發與內容生成上的最新應用能力。",
-        "id": "news:https://openai.com/index/next-generation-game-development",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "OpenAI 利用 GPT-Ada 打造新一代遊戲開發體驗",
-        "type": "news",
-        "url": "https://openai.com/index/next-generation-game-development"
-      },
-      {
-        "content": "標準的 prefill-decode 分離架構在大規模服務多模態大模型時往往力有未逮。本文深入探討如何將詞元化器與視覺編碼器進行架構解耦，以實現更高效的請求路由與提升吞吐量。",
-        "id": "news:https://blog.cloudflare.com/tepd-disaggregation",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "超越 prefill-decode：利用 TEPD 分離架構擴展多模態 LLM",
-        "type": "news",
-        "url": "https://blog.cloudflare.com/tepd-disaggregation/"
-      },
-      {
-        "content": "探討企業為何採用託管資料庫（DBaaS）的優勢，並深入分析自行建構 DBaaS 所需考量的底層架構、自動備份、高可用性與維運負擔等關鍵技術實務。",
-        "id": "news:https://cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "如何從零打造專屬的資料庫即服務（DBaaS）",
-        "type": "news",
-        "url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/"
-      },
-      {
-        "content": "微軟 AI for Good Lab 的分析顯示，Copilot Fusion 在 Terminal-Bench 4.1 基準測試中，每次嘗試的平均耗電量比次佳方案顯著節省約 41%，展現 AI 程式碼代理的能源效率優化成果。",
-        "id": "news:https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "GitHub Copilot Fusion 在編碼代理任務中展現節能優勢",
-        "type": "news",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
-      },
-      {
-        "content": "作者深入調查 Pangram AI 檢測工具的誤報情況，並分享自己動手建構專屬 AI 檢測器的技術細節與實作經驗，提供對抗 AI 誤判的實務參考。",
-        "id": "news:https://xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "調查 Pangram 誤判並動手自建 AI 檢測器",
-        "type": "news",
-        "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
-      },
-      {
-        "content": "五位 GitHub 員工分享了他們如何運用 Copilot 工作、自動化日常任務，以及開發者如何建立自己的專屬 Copilot 技能，為日常開發工作流程提供具體實作借鏡。",
-        "id": "news:https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "GitHub 員工日常使用的 Copilot 技能解析",
-        "type": "news",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
-      },
-      {
-        "content": "提供逐步指南，教導開發者如何建立並改善日常使用的 GitHub Copilot 技能，透過評估機制來確保 AI 輔助開發工具的準確度與產出品質。",
-        "id": "news:https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "如何運用評測（Evals）提升 GitHub Copilot 成效",
-        "type": "news",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
-      },
-      {
-        "content": "探討在優化自動化工作流程成本的同時，如何正確調整並對齊存取權限，實現高 Token 效率與資訊安全的雙贏配置。",
-        "id": "news:https://githubnext.com/posts/token-efficiency-is-security",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "自動化如何兼顧 Token 效率與最小權限原則",
-        "type": "news",
-        "url": "https://githubnext.com/posts/token-efficiency-is-security/"
-      },
-      {
-        "content": "介紹一款運用 Cohere Transcribe 2 模型實現即時語音轉錄功能的開源網頁應用程式，為開發者提供整合語音 AI 服務的實作範例與架構參考。",
-        "id": "news:https://simonwillison.net/2026/Dec/7/transcribe-2",
-        "publishedAt": "2026-12-25T00:04:53.362Z",
-        "title": "透過 Cohere Transcribe 2 執行即時轉錄的網頁應用",
-        "type": "news",
-        "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
-      },
-      {
-        "content": "Google 官方正式宣布推出全新模型 Gemini Helium，進一步拓展旗下 Gemini 系列模型的架構能力與生態布局，為開發者在構建 AI 應用時提供新的模型選擇與技術支援。",
-        "id": "news:https://deepmind.google/blog/introducing-gemini-helium",
-        "publishedAt": "2026-12-25T23:52:44.159Z",
-        "title": "Google 正式發表 Gemini Helium 模型",
-        "type": "news",
-        "url": "https://deepmind.google/blog/introducing-gemini-helium/"
-      },
       {
         "content": "GitHub 官方宣布針對特定客戶群體於 GitHub Copilot 中提供 OpenAI 的 GPT-Ada 模型私人預覽測試。開發者將能測試該模型在輔助編程與工作流程中的實際表現，評估其程式碼生成與理解能力。",
         "id": "news:https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
@@ -984,413 +880,240 @@
         "title": "Asahi Linux 發布 Progress Linux 7.4",
         "type": "news",
         "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+      },
+      {
+        "id": "repo:1106996539:new:2026-12-29",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "nextlevelbuilder/ui-ux-pro-max-skill 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      {
+        "id": "repo:1510069953:new:2026-12-29",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "yetone/alma 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/yetone/alma"
+      },
+      {
+        "id": "repo:1393935935:climbed:2026-12-29",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "Leonxlnx/cinetic 竄升",
+        "type": "board-climbed",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "id": "repo:1162410458:new:2026-12-29",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "Thysrael/Horizon 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/Thysrael/Horizon"
+      },
+      {
+        "id": "repo:1165277268:new:2026-12-29",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "Panniantong/Agent-Reach 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/Panniantong/Agent-Reach"
+      },
+      {
+        "id": "repo:997737944:new:2026-12-29",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "ruvnet/RuView 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/ruvnet/RuView"
+      },
+      {
+        "id": "repo:455229168:new:2026-12-29",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "immich-app/immich 新進榜",
+        "type": "board-new",
+        "url": "https://github.com/immich-app/immich"
+      },
+      {
+        "content": "Ansible 官方元件倉庫 Ansible Galaxy 遭受重大安全侵害，導致服務陷入長期中斷。Ansible 作為廣泛使用的基礎設施配置與自動化工具，其官方 Registry 遭入侵不僅影響開發者與維運團隊拉取角色（Roles）與集合（Collections），更帶來潛在供應鏈安全風險，各團隊應審查相關相依套件與 CI/CD 流程。",
+        "id": "news:https://lava.security/blog/ansible-galaxy-compromise",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "Ansible 官方 Registry 遭遇重大安全入侵，服務中斷影響自動化部署",
+        "type": "news",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise"
+      },
+      {
+        "content": "Python 知名後端框架 FastAPI 正式宣布透過 FastMCP 支援模型脈絡協議（Model Context Protocol, MCP）。這項更新讓開發者能直接在 FastAPI 應用中建立標準化的 MCP 伺服器，將現有的 API 與業務邏輯無縫暴露給支援 MCP 的 LLM 或 AI Agent 作為工具呼叫，大幅簡化 AI 應用開發流程。",
+        "id": "news:https://fastapi.tiangolo.com/tutorial/mcp",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "FastAPI 正式支援 MCP 協議，助開發者快速將 API 接軌 AI Agent",
+        "type": "news",
+        "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+      },
+      {
+        "content": "社群研究者揭露 Anthropic 的 Claude Desktop 用戶端可能在使用者電腦上執行未公開說明的隱蔽裝置與環境檢查機制。該研究釋出檢測方法與腳本，協助開發者確認自身系統是否曾被掃描，並引發針對 AI 桌面工具隱私權限、遠端遙測與本地系統環境探測界限的廣泛技術與資安討論。",
+        "id": "news:https://github.com/LayoutXML/Umber-Finch-check",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "社群揭露 Claude Desktop 潛在隱蔽裝置檢查，提供工具供用戶自檢",
+        "type": "news",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check"
+      },
+      {
+        "content": "GitHub 發布技術長文，詳細剖析其重構內部 DNS 系統的架構決策。過往內部 DNS 查詢失敗時，因涉及解析器、權威伺服器與記錄同步系統而極難快速定位根因。GitHub 團隊透過簡化架構層次、消除複雜依賴並強化容錯機制，成功建立高可用且易於觀測的 DNS 基礎設施，為大規模分散式系統架構提供實戰借鑑。",
+        "id": "news:https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "GitHub 揭秘內部 DNS 架構重構：打造更簡潔具韌性的基礎設施",
+        "type": "news",
+        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+      },
+      {
+        "content": "本篇技術文章探討平台工程團隊如何在 Kubernetes 多租戶叢集上管理與路由 AI 模型推論。透過 Gateway API Inference Extension，團隊能使用標準 HTTPRoute 機制分流模型請求，並結合 Kyverno 實踐 Policy-as-Code，自動落實租戶隔離、存取控制與資源配額，為雲原生 AI 推論基礎設施提供標準化實踐指南。",
+        "id": "news:https://cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "運用 Gateway API 與 Kyverno 實作多租戶 AI 推論的 Policy-as-Code",
+        "type": "news",
+        "url": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/"
+      },
+      {
+        "content": "Claude Code 創作者 Boris Cherny 分享了一項工程實踐：藉由將專案所有的歷史 Bug 提供給 AI，讓模型自動編寫對應的 CI 靜態檢查規則，在短時間內便成功攔截了 40% 的同類潛在錯誤。此案例具體展示了如何將 AI 深度融入 CI/CD 流程以防範程式碼回歸，提供軟體工程團隊利用 AI 強化品質管控的新思路。",
+        "id": "news:https://thenewstack.io/claude-generated-ci-checks",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "Claude Code 創作者實踐：讓 AI 分析歷史 Bug 並自動建立 CI 守門規則",
+        "type": "news",
+        "url": "https://thenewstack.io/claude-generated-ci-checks/"
+      },
+      {
+        "content": "長期作為 Linux 系統呼叫、C 函式庫與核心工具標準參考文件的 Linux man-pages 專案，因維護者面臨資金不足問題而宣布不再維護。Linux man-pages 是整個 Unix/Linux 開發生態系不可或缺的底層文件標準，其停更凸顯出開源關鍵基礎設施的永續性挑戰，也將影響未來新核心特性的標準文件同步。",
+        "id": "news:https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "因資金短缺，Linux 核心基礎文件 Linux man-pages 宣布停止維護",
+        "type": "news",
+        "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+      },
+      {
+        "content": "針對在 Apple Silicon M4 Max 晶片上運行 Linux 的深度電源管理評測顯示，經過核心最佳化後的 Linux 在特定場景下的電池續航力可達 macOS 的 2.8 倍。該研究深入分析了 Linux 核心的 CPU 調度策略、時脈管理以及 GPU 閒置耗電控制，為 ARM64 架構與作業系統底層效能最佳化提供了詳實的數據參考。",
+        "id": "news:https://axxzywastaken.github.io/aurora-feed",
+        "publishedAt": "2026-12-29T02:54:46.730Z",
+        "title": "M4 Max 晶片運行 Linux 實測：電池續航力提升高達 2.8 倍",
+        "type": "news",
+        "url": "https://axxzywastaken.github.io/aurora-feed/"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-27T23:43:02.954Z",
+      "generatedAt": "2026-12-29T02:54:46.730Z",
       "items": [
         {
-          "content": "Proxmox VE 被發現存在安全漏洞，允許具備容器主控台權限的用戶在底層主機上以 root 身份執行任意指令，對虛擬化與容器化環境構成重大安全風險。",
+          "content": "Ansible 官方元件倉庫 Ansible Galaxy 遭受重大安全侵害，導致服務陷入長期中斷。Ansible 作為廣泛使用的基礎設施配置與自動化工具，其官方 Registry 遭入侵不僅影響開發者與維運團隊拉取角色（Roles）與集合（Collections），更帶來潛在供應鏈安全風險，各團隊應審查相關相依套件與 CI/CD 流程。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Proxmox VE flaw lets container console users run commands as root on the host",
+          "sourceTitle": "Major breach of Ansible's official registry",
           "sources": [
             "hn"
           ],
-          "title": "Proxmox VE 漏洞允許容器主控台用戶在主機以 root 執行指令",
-          "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-          "weightedScore": 215
+          "title": "Ansible 官方 Registry 遭遇重大安全入侵，服務中斷影響自動化部署",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise",
+          "weightedScore": 458
         },
         {
-          "content": "荷蘭法院正式下令 Meta 暫停在荷蘭銷售其智慧眼鏡產品，這項監管與法律變動直接影響相關硬體與 AI 服務的市場供應與合規部署。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-          "sources": [
-            "hn"
-          ],
-          "title": "荷蘭法院下令 Meta 停止在該國銷售智慧眼鏡",
-          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-          "weightedScore": 1009
-        },
-        {
-          "content": "Google 針對 Gemini 模型推出專屬的密碼分析安全防護，加強模型在應對加密分析與資安相關任務時的防禦能力與安全性。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "deepmind-blog",
-          "sourceTitle": "Dedicated cryptanalysis safeguards for Gemini",
-          "sources": [
-            "deepmind-blog"
-          ],
-          "title": "Gemini 推出專屬密碼分析安全防護機制",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-          "weightedScore": 100
-        },
-        {
-          "content": "官方發布關於如何利用 AI 建立與精進完全可編輯動畫的深度預覽，展示新一代 AI 輔助視覺創作與編輯的強大能力。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "openai-blog",
-          "sourceTitle": "Animating worlds",
-          "sources": [
-            "openai-blog"
-          ],
-          "title": "動畫世界：AI 內容創作與精進預覽",
-          "url": "https://openai.com/index/animating-worlds",
-          "weightedScore": 100
-        },
-        {
-          "content": "新一代模型 GPT-6.3 Astra 在影片生成與 3D 建模任務中展現出色的效能表現，大幅擴展 AI 在多模態創作領域的應用邊界。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "simonwillison",
-          "sourceTitle": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-          "sources": [
-            "simonwillison"
-          ],
-          "title": "GPT-6.3 Astra 在影片創作與 3D 建模展現強大效能",
-          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-          "weightedScore": 100
-        },
-        {
-          "content": "開發者提出名為 JSON Huang 的新演算法，能夠利用 GPU 的平行運算能力高效解析 JSON 資料，大幅提升大型資料處理效能。",
+          "content": "Python 知名後端框架 FastAPI 正式宣布透過 FastMCP 支援模型脈絡協議（Model Context Protocol, MCP）。這項更新讓開發者能直接在 FastAPI 應用中建立標準化的 MCP 伺服器，將現有的 API 與業務邏輯無縫暴露給支援 MCP 的 LLM 或 AI Agent 作為工具呼叫，大幅簡化 AI 應用開發流程。",
           "degraded": false,
           "domain": "frontend-backend",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "JSON Huang: an algorithm for parsing JSON on GPUs",
+          "sourceTitle": "FastAPI now supports MCP (powered by FastMCP)",
           "sources": [
             "hn"
           ],
-          "title": "JSON Huang：一種在 GPU 上解析 JSON 的演算法",
-          "url": "http://chunkofcoal.com/posts/gpu-json/",
-          "weightedScore": 415
+          "title": "FastAPI 正式支援 MCP 協議，助開發者快速將 API 接軌 AI Agent",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "weightedScore": 200
         },
         {
-          "content": "展示如何將在模擬環境中訓練的技能部署至 8 GB Jetson 邊緣裝置，成功驅動真實機械臂執行複雜操作，實現具體化 AI 應用。",
+          "content": "社群研究者揭露 Anthropic 的 Claude Desktop 用戶端可能在使用者電腦上執行未公開說明的隱蔽裝置與環境檢查機制。該研究釋出檢測方法與腳本，協助開發者確認自身系統是否曾被掃描，並引發針對 AI 桌面工具隱私權限、遠端遙測與本地系統環境探測界限的廣泛技術與資安討論。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "huggingface-blog",
-          "sourceTitle": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "sourceId": "hn",
+          "sourceTitle": "Check if Claude Desktop's hidden device check ran on your computer",
           "sources": [
-            "huggingface-blog"
+            "hn"
           ],
-          "title": "透過 8 GB Jetson 驅動真實機械臂",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "title": "社群揭露 Claude Desktop 潛在隱蔽裝置檢查，提供工具供用戶自檢",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "weightedScore": 730
+        },
+        {
+          "content": "GitHub 發布技術長文，詳細剖析其重構內部 DNS 系統的架構決策。過往內部 DNS 查詢失敗時，因涉及解析器、權威伺服器與記錄同步系統而極難快速定位根因。GitHub 團隊透過簡化架構層次、消除複雜依賴並強化容錯機制，成功建立高可用且易於觀測的 DNS 基礎設施，為大規模分散式系統架構提供實戰借鑑。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "github-blog-ai-ml",
+          "sourceTitle": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "sources": [
+            "github-blog-ai-ml"
+          ],
+          "title": "GitHub 揭秘內部 DNS 架構重構：打造更簡潔具韌性的基礎設施",
+          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
           "weightedScore": 100
         },
         {
-          "content": "研究人員發現針對雜湊演算法 SHA-512 的新型碰撞攻擊，對密碼學安全性與依賴該演算法的系統構成潛在威脅。",
+          "content": "本篇技術文章探討平台工程團隊如何在 Kubernetes 多租戶叢集上管理與路由 AI 模型推論。透過 Gateway API Inference Extension，團隊能使用標準 HTTPRoute 機制分流模型請求，並結合 Kyverno 實踐 Policy-as-Code，自動落實租戶隔離、存取控制與資源配額，為雲原生 AI 推論基礎設施提供標準化實踐指南。",
           "degraded": false,
-          "domain": "general",
+          "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "New Collision Attacks on SHA-512",
+          "sourceId": "cncf-blog",
+          "sourceTitle": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
           "sources": [
-            "hn"
+            "cncf-blog"
           ],
-          "title": "SHA-512 出現新型碰撞攻擊",
-          "url": "https://eprint.iacr.org/2026/3595",
-          "weightedScore": 524
+          "title": "運用 Gateway API 與 Kyverno 實作多租戶 AI 推論的 Policy-as-Code",
+          "url": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
+          "weightedScore": 100
         },
         {
-          "content": "Asahi Linux 專案釋出 Progress Linux 7.4，持續推進 Apple Silicon 硬體架構上的 Linux 支援與核心功能。",
+          "content": "Claude Code 創作者 Boris Cherny 分享了一項工程實踐：藉由將專案所有的歷史 Bug 提供給 AI，讓模型自動編寫對應的 CI 靜態檢查規則，在短時間內便成功攔截了 40% 的同類潛在錯誤。此案例具體展示了如何將 AI 深度融入 CI/CD 流程以防範程式碼回歸，提供軟體工程團隊利用 AI 強化品質管控的新思路。",
+          "degraded": false,
+          "domain": "devops",
+          "sourceCount": 1,
+          "sourceId": "thenewstack",
+          "sourceTitle": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+          "sources": [
+            "thenewstack"
+          ],
+          "title": "Claude Code 創作者實踐：讓 AI 分析歷史 Bug 並自動建立 CI 守門規則",
+          "url": "https://thenewstack.io/claude-generated-ci-checks/",
+          "weightedScore": 50
+        },
+        {
+          "content": "長期作為 Linux 系統呼叫、C 函式庫與核心工具標準參考文件的 Linux man-pages 專案，因維護者面臨資金不足問題而宣布不再維護。Linux man-pages 是整個 Unix/Linux 開發生態系不可或缺的底層文件標準，其停更凸顯出開源關鍵基礎設施的永續性挑戰，也將影響未來新核心特性的標準文件同步。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Asahi Linux Progress Linux 7.4",
+          "sourceTitle": "Linux man-pages are no longer maintained due to lack of funding",
           "sources": [
             "hn"
           ],
-          "title": "Asahi Linux 發布 Progress Linux 7.4",
-          "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-          "weightedScore": 436
+          "title": "因資金短缺，Linux 核心基礎文件 Linux man-pages 宣布停止維護",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+          "weightedScore": 644
+        },
+        {
+          "content": "針對在 Apple Silicon M4 Max 晶片上運行 Linux 的深度電源管理評測顯示，經過核心最佳化後的 Linux 在特定場景下的電池續航力可達 macOS 的 2.8 倍。該研究深入分析了 Linux 核心的 CPU 調度策略、時脈管理以及 GPU 閒置耗電控制，為 ARM64 架構與作業系統底層效能最佳化提供了詳實的數據參考。",
+          "degraded": false,
+          "domain": "general",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "M4 Max on Linux: up to 2.8× the battery life",
+          "sources": [
+            "hn"
+          ],
+          "title": "M4 Max 晶片運行 Linux 實測：電池續航力提升高達 2.8 倍",
+          "url": "https://axxzywastaken.github.io/aurora-feed/",
+          "weightedScore": 744
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Gemini Decisions API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "hn",
-      "sources": [
-        "deepmind-blog",
-        "hn"
-      ],
-      "title": "Gemini 4 Hydrogen",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Gemini 4 Carbon in GitHub Copilot",
-      "url": "https://github.blog/changelog/2026-11-10-gemini-4-carbon-in-github-copilot"
-    },
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "gh-nodejs",
-      "sources": [
-        "gh-nodejs"
-      ],
-      "title": "2026-11-12, Version 27.0.0-alpha.0.1.0 (Alpha), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.0"
-    },
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "gh-nodejs",
-      "sources": [
-        "gh-nodejs"
-      ],
-      "title": "2026-11-11, Version 26.13.1 'Lithium' (LTS), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v26.13.1"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Service degradation on Microsoft 365",
-      "url": "https://status.cloud.microsoft/"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Google’s Gemini 4 coding agent now switches models mid-task — and finishes 19% faster",
-      "url": "https://thenewstack.io/gemini-4-hydrogen-orchestrator"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Faster Retrieval for Better, More Efficient RAG",
-      "url": "https://machinelearning.apple.com/research/faster-retrieval"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "github-blog-ai-ml",
-      "sources": [
-        "github-blog-ai-ml"
-      ],
-      "title": "Build once, run on any agent: A practical guide to agent skills",
-      "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "cncf-blog",
-      "sources": [
-        "cncf-blog"
-      ],
-      "title": "Gang scheduling and topology-aware placement for AI training in Kubernetes",
-      "url": "https://cncf.io/blog/2026/11/12/gang-scheduling-and-topology-aware-placement-for-ai-training-in-kubernetes"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Choosing QuePaxa, an unusual consensus algorithm",
-      "url": "https://blog.cloudflare.com/choosing-quepaxa"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn",
-        "lobsters-devops"
-      ],
-      "title": "Lock Your GitHub Actions",
-      "url": "https://hugovk.dev/blog/2026/lock-github-actions"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-11-13T01:00:15.496Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Blender 5.3 released with Gaussian Splat support",
-      "url": "https://blender.org/download/releases/5-3"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "llama.cpp v1.0 is here 🦙",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1xv8t2e/llamacpp_v10_is_here"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Anthropic now lets you self-host Claude Managed Agents. The catch? 8 hours to act if it flags a safety risk",
-      "url": "https://thenewstack.io/self-hosted-claude-managed-agents"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "openai-blog",
-      "sources": [
-        "openai-blog"
-      ],
-      "title": "Introducing ChatGPT Wallet",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet"
-    },
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "gh-nodejs",
-      "sources": [
-        "gh-nodejs"
-      ],
-      "title": "2026-11-11, Version 24.22.3 'Krypton' (LTS), @aduh95",
-      "url": "https://github.com/nodejs/node/releases/tag/v24.22.3"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Upcoming deprecation of selected GitHub Copilot models in December",
-      "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-      "url": "https://status.claude.com/incidents/nn11wk485zfn"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
-      "url": "https://blog.cloudflare.com/spend-management"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Brave Search API now accepts agentic payments via the x402 protocol",
-      "url": "https://brave.com/blog/search-api-agentic-payments"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "cloudflare-blog",
-      "sources": [
-        "cloudflare-blog"
-      ],
-      "title": "Kitesurf is now open source",
-      "url": "https://blog.cloudflare.com/kitesurf-open-source"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Val Town is winding down",
-      "url": "https://blog.val.town/winding-down"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "DeepSeek’s coding agent is too tidy for its own good — and benchmarks are punishing it",
-      "url": "https://thenewstack.io/deepseek-harness-cleanup-benchmark"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "I'm making LLMs work on small and old devices",
-      "url": "https://github.com/hyperionaidev/smolmaxxing"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Protecting SSH Keys with macOS Secure Enclave",
-      "url": "https://gatezh.com/posts/macos-secure-enclave-ssh-keys"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-11-14T00:50:49.972Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "\"Humble Bundle just killed most of their security through vibecoding\"",
-      "url": "https://forums.spacebattles.com/threads/humble-bundle-just-completely-killed-most-of-their-security-through-vibecoding.1346295"
-    },
     {
       "domain": "devops",
       "seenAt": "2026-11-14T23:50:25.821Z",
@@ -6678,6 +6401,86 @@
       ],
       "title": "Asahi Linux Progress Linux 7.4",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-29T02:54:46.730Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "domain": "frontend-backend",
+      "seenAt": "2026-12-29T02:54:46.730Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-29T02:54:46.730Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2026-12-29T02:54:46.730Z",
+      "sourceId": "github-blog-ai-ml",
+      "sources": [
+        "github-blog-ai-ml"
+      ],
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-29T02:54:46.730Z",
+      "sourceId": "cncf-blog",
+      "sources": [
+        "cncf-blog"
+      ],
+      "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
+      "url": "https://cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2026-12-29T02:54:46.730Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+      "url": "https://thenewstack.io/claude-generated-ci-checks"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-29T02:54:46.730Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2026-12-29T02:54:46.730Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed"
     }
   ]
 }
