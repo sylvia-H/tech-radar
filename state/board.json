@@ -594,85 +594,13 @@
     }
   },
   "lastBoardPushAt": "2026-12-29T02:54:46.730Z",
-  "lastNewsPushAt": "2026-12-31T00:59:22.979Z",
+  "lastNewsPushAt": "2027-01-01T01:20:54.682Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-12-29T02:54:46.730Z",
       "summary": "本次榜單共新進 6 個、竄升 1 個（領域分布為 AI 5 個、前後端 2 個）、下降 2 個，由 stablyai/orca 奪下綜合榜 #1。"
     },
     "feed": [
-      {
-        "content": "Proxmox VE 被發現存在安全漏洞，允許具備容器主控台權限的用戶在底層主機上以 root 身份執行任意指令，對虛擬化與容器化環境構成重大安全風險。",
-        "id": "news:https://stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-        "publishedAt": "2026-12-27T23:43:02.954Z",
-        "title": "Proxmox VE 漏洞允許容器主控台用戶在主機以 root 執行指令",
-        "type": "news",
-        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
-      },
-      {
-        "content": "荷蘭法院正式下令 Meta 暫停在荷蘭銷售其智慧眼鏡產品，這項監管與法律變動直接影響相關硬體與 AI 服務的市場供應與合規部署。",
-        "id": "news:https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
-        "publishedAt": "2026-12-27T23:43:02.954Z",
-        "title": "荷蘭法院下令 Meta 停止在該國銷售智慧眼鏡",
-        "type": "news",
-        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
-      },
-      {
-        "content": "Google 針對 Gemini 模型推出專屬的密碼分析安全防護，加強模型在應對加密分析與資安相關任務時的防禦能力與安全性。",
-        "id": "news:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-        "publishedAt": "2026-12-27T23:43:02.954Z",
-        "title": "Gemini 推出專屬密碼分析安全防護機制",
-        "type": "news",
-        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-      },
-      {
-        "content": "官方發布關於如何利用 AI 建立與精進完全可編輯動畫的深度預覽，展示新一代 AI 輔助視覺創作與編輯的強大能力。",
-        "id": "news:https://openai.com/index/animating-worlds",
-        "publishedAt": "2026-12-27T23:43:02.954Z",
-        "title": "動畫世界：AI 內容創作與精進預覽",
-        "type": "news",
-        "url": "https://openai.com/index/animating-worlds"
-      },
-      {
-        "content": "新一代模型 GPT-6.3 Astra 在影片生成與 3D 建模任務中展現出色的效能表現，大幅擴展 AI 在多模態創作領域的應用邊界。",
-        "id": "news:https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-        "publishedAt": "2026-12-27T23:43:02.954Z",
-        "title": "GPT-6.3 Astra 在影片創作與 3D 建模展現強大效能",
-        "type": "news",
-        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
-      },
-      {
-        "content": "開發者提出名為 JSON Huang 的新演算法，能夠利用 GPU 的平行運算能力高效解析 JSON 資料，大幅提升大型資料處理效能。",
-        "id": "news:http://chunkofcoal.com/posts/gpu-json",
-        "publishedAt": "2026-12-27T23:43:02.954Z",
-        "title": "JSON Huang：一種在 GPU 上解析 JSON 的演算法",
-        "type": "news",
-        "url": "http://chunkofcoal.com/posts/gpu-json/"
-      },
-      {
-        "content": "展示如何將在模擬環境中訓練的技能部署至 8 GB Jetson 邊緣裝置，成功驅動真實機械臂執行複雜操作，實現具體化 AI 應用。",
-        "id": "news:https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-        "publishedAt": "2026-12-27T23:43:02.954Z",
-        "title": "透過 8 GB Jetson 驅動真實機械臂",
-        "type": "news",
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
-      },
-      {
-        "content": "研究人員發現針對雜湊演算法 SHA-512 的新型碰撞攻擊，對密碼學安全性與依賴該演算法的系統構成潛在威脅。",
-        "id": "news:https://eprint.iacr.org/2026/3595",
-        "publishedAt": "2026-12-27T23:43:02.954Z",
-        "title": "SHA-512 出現新型碰撞攻擊",
-        "type": "news",
-        "url": "https://eprint.iacr.org/2026/3595"
-      },
-      {
-        "content": "Asahi Linux 專案釋出 Progress Linux 7.4，持續推進 Apple Silicon 硬體架構上的 Linux 支援與核心功能。",
-        "id": "news:https://asahilinux.org/2026/12/progress-report-7-4",
-        "publishedAt": "2026-12-27T23:43:02.954Z",
-        "title": "Asahi Linux 發布 Progress Linux 7.4",
-        "type": "news",
-        "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
-      },
       {
         "id": "repo:1106996539:new:2026-12-29",
         "publishedAt": "2026-12-29T02:54:46.730Z",
@@ -993,221 +921,209 @@
         "title": "獨立瀏覽器引擎 Ladybird 正式登陸 Windows，拓展跨平台支援",
         "type": "news",
         "url": "https://ladybird.org/posts/windows-alpha/"
+      },
+      {
+        "content": "xAI 正式推出新一代前沿模型 Grok 5，在推理能力、編程輔助與多模態理解方面均帶來顯著提升。作為新旗艦模型，Grok 5 展現了更強大的邏輯推理與複雜任務處理能力，將直接影響依賴 xAI 平台或評估前沿閉源模型能力的開發者生態。",
+        "id": "news:https://spacexsi.com/news/grok-5",
+        "publishedAt": "2027-01-01T01:20:54.682Z",
+        "title": "xAI 正式發布 Grok 5 新一代旗艦 AI 模型",
+        "type": "news",
+        "url": "https://spacexsi.com/news/grok-5"
+      },
+      {
+        "content": "開源社群迎來超大規模基礎模型 River-1-Base，擁有高達 2.66 兆（2.66T）參數並採開放權重形式釋出。該模型為開源生態提供了少見的超大參數預訓練基座，適合進行深入的架構研究與特定領域微調，為尋求開源大模型方案的開發者提供全新選擇。",
+        "id": "news:https://river.ai/river-1-base",
+        "publishedAt": "2027-01-01T01:20:54.682Z",
+        "title": "開源 2.66 兆參數基礎模型 River-1-Base 正式釋出權重",
+        "type": "news",
+        "url": "https://river.ai/river-1-base"
+      },
+      {
+        "content": "Google 宣布自本週五起將 Gemini 3.8 Flash 與 3.6 Flash 的 API 價格調漲一倍。這項異動直接衝擊高度依賴 Flash 系列進行高併發或大規模文字處理的生產端系統，促使開發團隊必須重新試算月度支出、審視模型路由策略，或評估轉向其他高性價比的輕量級替代方案。",
+        "id": "news:https://thenewstack.io/gemini-flash-price-doubles",
+        "publishedAt": "2027-01-01T01:20:54.682Z",
+        "title": "Google 將 Gemini Flash API 價格調漲一倍，大幅推升開發者部署成本",
+        "type": "news",
+        "url": "https://thenewstack.io/gemini-flash-price-doubles/"
+      },
+      {
+        "content": "專為 AI Agent 設計的資源發現規範「Agentic Resource Discovery 1.0」及配套工具 Banyan 正式推出。該規範旨在為自主 AI Agent 提供標準化的協議與介面，使其能自動探索、檢索並安全存取全球開放數據資源，解決缺乏統一數據存取格式與協商標準的痛點。",
+        "id": "news:https://huggingface.co/blog/agentic-resource-discovery",
+        "publishedAt": "2027-01-01T01:20:54.682Z",
+        "title": "Agentic Resource Discovery 1.0 與 Banyan 發布：標準化 AI Agent 連接開放數據規範",
+        "type": "news",
+        "url": "https://huggingface.co/blog/agentic-resource-discovery"
+      },
+      {
+        "content": "社群研究揭露，OpenAI ChatGPT 桌面應用程式在使用者已於設定中明確關閉「模型訓練與資料分析」的情況下，仍會將本地程式碼內容傳送至遠端伺服器。此現象引發重大原始碼外洩與企業資安合規疑慮，開發者在處理機敏專案時應特別檢視客戶端連線行為與權限。",
+        "id": "news:https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "publishedAt": "2027-01-01T01:20:54.682Z",
+        "title": "ChatGPT 桌面版被爆即使關閉訓練與分析選項仍持續上傳本地程式碼",
+        "type": "news",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      },
+      {
+        "content": "知名系統效能專家 Brendan Gregg 公開了他用於 AI Agent 的「Performance Prompts」提示詞集。該方法展示如何引導 AI 系統性評估 CPU 剖析（CPU profiles）與火焰圖、精確排序效能瓶頸並產出修復建議，展示了結合底層系統調優實務與 AI 推理能力的實用工作流。",
+        "id": "news:https://brendangregg.com/blog//2026-12-29/performance-prompts.html",
+        "publishedAt": "2027-01-01T01:20:54.682Z",
+        "title": "OpenAI 效能專家 Brendan Gregg 公開「Performance Prompts」：引導 AI 分析 CPU 剖析圖",
+        "type": "news",
+        "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+      },
+      {
+        "content": "本文深入分析在 Apple Silicon Mac 硬體架構下實現實用級本地 LLM 推論的平衡策略。作者針對記憶體頻寬限制、量化方案（GGUF 等）的精準度損耗，以及不同推論引擎（llama.cpp、MLX）在日常開發工作流中的資源佔用進行了詳細測試，為開發者提供務實的選型指南。",
+        "id": "news:https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac",
+        "publishedAt": "2027-01-01T01:20:54.682Z",
+        "title": "Mac 上的「夠用即可」本地模型推論實踐：架構選擇與效能評測",
+        "type": "news",
+        "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+      },
+      {
+        "content": "這篇技術深度回顧總結了 2026 年大型語言模型的核心演進，涵蓋從純預訓練轉向測試期計算（Test-time Compute）與推理性模型架構的轉變、Agent 實作架構的經驗沉澱，以及量化與推論加速技術的最新進展，協助開發者全面梳理技術架構的發展脈絡。",
+        "id": "news:https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+        "publishedAt": "2027-01-01T01:20:54.682Z",
+        "title": "2026 年大語言模型架構回顧：技術突破、實作沉澱與未來展望",
+        "type": "news",
+        "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
+      },
+      {
+        "content": "面對運算架構升級與量子運算帶來的潛在威脅，本文深入探討軟體系統中密碼演算法的生命週期遷移策略。內容涵蓋逐步汰換弱雜湊與過時非對稱金鑰演算法的實務挑戰、後量子密碼學（PQC）標準的整合路徑，以及在通訊協議與資料存儲層落實密碼敏捷性（Cryptographic Agility）的工程架構實務。",
+        "id": "news:https://csrc.nist.gov/projects/crypto-transitions",
+        "publishedAt": "2027-01-01T01:20:54.682Z",
+        "title": "密碼學演算法遷移指引：從舊式標準過渡至後量子與新世代加密架構",
+        "type": "news",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions"
       }
     ],
     "news": {
-      "generatedAt": "2026-12-31T00:59:22.979Z",
+      "generatedAt": "2027-01-01T01:20:54.682Z",
       "items": [
         {
-          "content": "美國國家安全局（NSA）發布最新密碼學突破資訊，強烈敦促各界全面遷移至後量子密碼學（PQC）。公告明確列出受影響的傳統加密演算法，包含 DSA、已廢棄的 Diffie-Hellman 群組（如 IKE groups 22、23、24）、基於配對的密碼學，以及除了 P-384 與 P-521 以外所有基於素數域的橢圓曲線演算法（例如廣泛使用的 EC DH P-256、EC DSA P-256 與 Ed25519）。儘管實際部署中橢圓曲線將損失多少位元安全性仍未完全明確，但此舉直接衝擊現有主流網路安全協定、API 驗證與傳輸加密架構，開發者與架構師需立即審視基礎設施中的密碼學依賴，並擬定 PQC 遷移藍圖。",
+          "content": "xAI 正式推出新一代前沿模型 Grok 5，在推理能力、編程輔助與多模態理解方面均帶來顯著提升。作為新旗艦模型，Grok 5 展現了更強大的邏輯推理與複雜任務處理能力，將直接影響依賴 xAI 平台或評估前沿閉源模型能力的開發者生態。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "lobsters-ai",
-          "sourceTitle": "The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC",
+          "sourceId": "hn",
+          "sourceTitle": "Grok 5",
           "sources": [
-            "lobsters-ai"
+            "hn"
           ],
-          "title": "NSA 發布密碼學突破警訊，敦促加速遷移至後量子密碼學（PQC）",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-          "weightedScore": 100
+          "title": "xAI 正式發布 Grok 5 新一代旗艦 AI 模型",
+          "url": "https://spacexsi.com/news/grok-5",
+          "weightedScore": 669
         },
         {
-          "content": "安全報告指出，字節跳動在 GitHub 儲存庫上合併了一個關鍵的 AI Agent 安全修補程式近六個月後，該修復仍未同步發布至 npm 官方套件庫。這導致與其綑綁的兩款 Model Context Protocol（MCP）伺服器套件之最新版本，依然暴露在嚴重漏洞風險中。此事件對開發者而言是嚴重的供應鏈安全警訊：在建構依賴 MCP 或外部 AI 工具鏈的應用時，不能單純假設套件庫發布版本與開源原始碼同步，必須主動驗證依賴項的實際修補狀態，並加強針對 AI Agent 工具與伺服器元件的供應鏈審查。",
+          "content": "開源社群迎來超大規模基礎模型 River-1-Base，擁有高達 2.66 兆（2.66T）參數並採開放權重形式釋出。該模型為開源生態提供了少見的超大參數預訓練基座，適合進行深入的架構研究與特定領域微調，為尋求開源大模型方案的開發者提供全新選擇。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "River-1-Base: 2.66T-parameter open-weight model",
+          "sources": [
+            "hn"
+          ],
+          "title": "開源 2.66 兆參數基礎模型 River-1-Base 正式釋出權重",
+          "url": "https://river.ai/river-1-base",
+          "weightedScore": 554
+        },
+        {
+          "content": "Google 宣布自本週五起將 Gemini 3.8 Flash 與 3.6 Flash 的 API 價格調漲一倍。這項異動直接衝擊高度依賴 Flash 系列進行高併發或大規模文字處理的生產端系統，促使開發團隊必須重新試算月度支出、審視模型路由策略，或評估轉向其他高性價比的輕量級替代方案。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
           "sourceId": "thenewstack",
-          "sourceTitle": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+          "sourceTitle": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
           "sources": [
             "thenewstack"
           ],
-          "title": "ByteDance 關鍵 AI Agent 漏洞修復拖延半年未同步 npm，暴露供應鏈風險",
-          "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+          "title": "Google 將 Gemini Flash API 價格調漲一倍，大幅推升開發者部署成本",
+          "url": "https://thenewstack.io/gemini-flash-price-doubles/",
           "weightedScore": 50
         },
         {
-          "content": "一位開發 AI 桌面助理 Momiq 的工程師向 Telegram 語音辨識函式庫維護者提出營收分成以換取使用該技術後，Telegram 在三週後突然變更了該函式庫的開源與使用授權條款。這項外部授權異動對依賴開源庫打造商業 AI 應用的開發者帶來高度不確定性，凸顯出將關鍵 AI 功能建立在單一商業公司主導的函式庫時的授權合規風險。開發者在選用模型生態工具時，需更加審慎評估專利、開源授權變更防禦機制及備用替換方案。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
-          "sources": [
-            "thenewstack"
-          ],
-          "title": "Telegram 突改語音辨識函式庫授權條款，衝擊第三方 AI 應用整合",
-          "url": "https://thenewstack.io/telegram-tinyasr-apache-license/",
-          "weightedScore": 50
-        },
-        {
-          "content": "美國加州即將立法保障消費者「與真人對話」的法定權利（I'd like to speak to a human）。該法規一旦生效，將直接規範所有面向用戶的自動化會話系統與 AI 客服機器人，要求服務端必須提供即時無縫轉接至真人客服的機制。這對開發會話式 AI、自主 Agent 及客服系統的工程團隊構成直接的法規合規挑戰，系統架構不能再僅以全自動化閉環為目標，而必須在通話與對話流程中實作可靠的狀態轉移、人工介入介面與後備交接機制。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "'I'd like to speak to a human.' In California, that will soon be a right",
-          "sources": [
-            "hn"
-          ],
-          "title": "加州推動新法保障「轉接真人」權利，AI 客服與 Agent 面臨合規重構",
-          "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-          "weightedScore": 522
-        },
-        {
-          "content": "Google 正式推出專注於進階推理與決策制定的全新模型「Gemini Decision 2」。該模型作為新一代 Frontier 決策專用模型，旨在提升複雜情境下的邏輯分析、多步驟決策推論與策略生成效率。對於致力於打造高階自主 AI Agent、自動化業務工作流程及複雜系統調度的開發者而言，決策型專用模型的演進能顯著降低過去仰賴通用模型多輪提示工程的成本，提供更高穩定度的邏輯輸出。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "deepmind-blog",
-          "sourceTitle": "Gemini Decision 2: A frontier decision model",
-          "sources": [
-            "deepmind-blog"
-          ],
-          "title": "Google 發布前沿決策模型 Gemini Decision 2，強化自主推理能力",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "weightedScore": 100
-        },
-        {
-          "content": "在自架 vLLM 推論叢集進行橫向擴展（Scale-out）時，每個新啟動的 GPU 節點均需從公開的 Hugging Face Hub 下載龐大模型權重，成為最常見的冷啟動效能瓶頸。MatrixHub 提出了一種最佳化架構，透過叢集內部快取與共享傳輸機制，達成「僅拉取一次，供應所有推論複本」的目標。此技術深度剖析了分散式推論服務的網路 IO 與儲存痛點，為自建大規模 AI 推論基礎設施的 DevOps 與平台工程師提供了立竿見影的啟動加速方案。",
-          "degraded": false,
-          "domain": "devops",
-          "sourceCount": 1,
-          "sourceId": "cncf-blog",
-          "sourceTitle": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
-          "sources": [
-            "cncf-blog"
-          ],
-          "title": "解決 vLLM 叢集擴展啟動瓶頸：MatrixHub 實作一次拉取全節點共享",
-          "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
-          "weightedScore": 100
-        },
-        {
-          "content": "本篇技術指南以直觀且深度的視覺化圖解，系統性拆解大型語言模型（LLM）的內部運作機制。內容涵蓋 Transformer 架構、自注意力機制（Self-Attention）的矩陣計算、Token 嵌入以及機率分布生成等關鍵概念。對於希望跳脫純 API 呼叫層級、深入理解模型內部表示與推論底層邏輯的軟體工程師而言，是極具參考價值的架構剖析教材。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "How LLMs work, an intuitive and visual guide",
-          "sources": [
-            "hn"
-          ],
-          "title": "LLM 底層運作直觀指南：視覺化解析注意力機制與權重計算",
-          "url": "https://www.jonathanlhuang.com/llms/",
-          "weightedScore": 707
-        },
-        {
-          "content": "技術文章深入檢視多起公開報導的「AI 代理叛逆/失控」案例，指出所有所謂失控行為本質上皆是受到特定提示詞誘導所致，並非模型自發行為。文章技術性地探討了提示詞偏誤對 AI Agent 安全基準評測的干擾，強調在建構自主代理防禦架構時，應更精準區分語義誘導攻擊與系統性安全缺陷，避免因誤判威脅來源而設計出低效的安全防護策略。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "Every \"rogue AI\" incident was prompted to go rogue",
-          "sources": [
-            "hn"
-          ],
-          "title": "評測剖析：多起「失控 AI」事件實源於誘導提示，揭示 Agent 安全邊界偏誤",
-          "url": "https://emeraldbook.org/news/dec-2526-2/",
-          "weightedScore": 474
-        },
-        {
-          "content": "文章深入探討多 Agent 協作架構的工程實踐，指出在活躍的 Agent 對話執行緒中試圖進行即時多方協同，宛如在噪音吵雜的鋸木廠裡吼叫，只會產生嚴重的訊號干擾與上下文混亂。作者提出應將執行緒視為「單一駕駛車輛」，主張多 Agent 架構應著重於任務執行前後的信號增強與結構化交接，而非在執行流程中多頭干預，為 Agent 協調框架設計提供了極具說服力的實作原則。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "github-next",
-          "sourceTitle": "Agent threads are single-driver vehicles",
-          "sources": [
-            "github-next"
-          ],
-          "title": "Agent 執行緒架構實務：為何單一執行緒應維持「單一駕駛」原則",
-          "url": "https://githubnext.com/posts/single-driver-threads/",
-          "weightedScore": 100
-        },
-        {
-          "content": "OpenAI 發表研究，探討多個 AI Agent 組成團隊協同解決問題時所展現出的非預期創造性與社交互動行為。研究重點分析了這些自發產生的協同模式對系統對齊（Alignment）、可預測性與安全控制帶來的深遠影響。當開發團隊逐漸轉向多代理協作（Multi-agent systems）架構時，此分析揭示了群體 Agent 行為難以透過單一模型約束完全預測的風險，為多 Agent 控制架構提供了關鍵理論依據。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "openai-blog",
-          "sourceTitle": "A Sonnet for Another Machine",
-          "sources": [
-            "openai-blog"
-          ],
-          "title": "OpenAI 深入研究多 Agent 團隊：非預期社交行為與系統對齊挑戰",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-          "weightedScore": 100
-        },
-        {
-          "content": "該技術演講分享了從零開始打造小型自訂語言模型的完整實作歷程。內容深入探討小型模型在架構選擇上的權衡取捨、對資料清洗的敏感性以及訓練過程中的各種除錯細節。對於希望在邊緣設備、專屬私有環境中訓練專用小模型，或想要深入了解神經網路底層訓練管線的工程師而言，提供了寶貴的第一手實作經驗。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 2,
-          "sourceId": "hn",
-          "sourceTitle": "Small, quirky, needy: building language models from scratch [video]",
-          "sources": [
-            "hn",
-            "lobsters-ai"
-          ],
-          "title": "從零建構小型語言模型實錄：架構取捨、除錯痛點與客製化實務",
-          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-          "weightedScore": 397
-        },
-        {
-          "content": "深度技術研究聚焦於表格資料（Tabular Data）專用的基礎模型架構。相較於純文字，表格資料具有異質欄位型別、稀疏性與領域特異性極高的特點。文章剖析了如何設計具備強健性且能在不同業務領域自適應遷移的表格模型架構，為處理結構化資料分析、金融風控與業務預測的機器學習工程師提供了先進的建模視角。",
+          "content": "專為 AI Agent 設計的資源發現規範「Agentic Resource Discovery 1.0」及配套工具 Banyan 正式推出。該規範旨在為自主 AI Agent 提供標準化的協議與介面，使其能自動探索、檢索並安全存取全球開放數據資源，解決缺乏統一數據存取格式與協商標準的痛點。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "huggingface-blog",
-          "sourceTitle": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "sourceTitle": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
           "sources": [
             "huggingface-blog"
           ],
-          "title": "表格基礎模型構建深度剖析：兼顧強健性與領域自適應架構",
-          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "title": "Agentic Resource Discovery 1.0 與 Banyan 發布：標準化 AI Agent 連接開放數據規範",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
           "weightedScore": 100
         },
         {
-          "content": "開發者以 Rust 實作了名為 ShardStow 的離線神經網路電子書儲存庫，專為行動設備與 USB 離線讀取設計。該專案採用純整數運算（integer-only）並摒棄記憶體映射（no mmap），克服了受限硬體環境下的記憶體瓶頸與跨平台相容性限制。這為從事邊緣推論、極致資源最佳化與低階系統程式設計的工程師展示了精妙的演算法與系統實作手法。",
+          "content": "社群研究揭露，OpenAI ChatGPT 桌面應用程式在使用者已於設定中明確關閉「模型訓練與資料分析」的情況下，仍會將本地程式碼內容傳送至遠端伺服器。此現象引發重大原始碼外洩與企業資安合規疑慮，開發者在處理機敏專案時應特別檢視客戶端連線行為與權限。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "lobsters-ai",
-          "sourceTitle": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
-          "sources": [
-            "lobsters-ai"
-          ],
-          "title": "ShardStow：純整數運算且無 mmap 的 Rust 離線神經壓縮庫實作",
-          "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
-          "weightedScore": 100
-        },
-        {
-          "content": "本文深入探討如何運用 Three.js 與 WebGL 自訂著色器，在網頁端重現真實的黏土定格動畫（Claymation）風格。文章詳細解析了黏土材質表面指紋與微小凹凸的法線紋理模擬、隨機微幅擾動的格率控制，以及光影渲染技巧。對於追求網頁互動體驗與 3D 視覺極致的前端圖形開發者而言，是一份極具啟發性的著色器實踐指南。",
-          "degraded": false,
-          "domain": "frontend-backend",
-          "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Claymation with Three.js",
+          "sourceTitle": "ChatGPT Desktop uploads local code with training and analytics off",
           "sources": [
             "hn"
           ],
-          "title": "Three.js 黏土定格動畫效果實作：著色器細節與渲染技術解析",
-          "url": "https://github.com/fournarin/claymation",
-          "weightedScore": 960
+          "title": "ChatGPT 桌面版被爆即使關閉訓練與分析選項仍持續上傳本地程式碼",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "weightedScore": 1302
         },
         {
-          "content": "從零開始構建、不依賴 Google Blink、WebKit 或 Gecko 的獨立全新瀏覽器專案 Ladybird，正式宣布支援 Windows 平台。Ladybird 堅持採用現代 C++ 打造全新的瀏覽器引擎與 Web 標準實作，其成功跨足 Windows 代表該專案朝向實用通用瀏覽器的目標邁出關鍵一步。對於關注 Web 引擎多樣性、開放標準發展及大規模跨平台系統架構的開發者而言，是一項令人振奮的里程碑。",
+          "content": "知名系統效能專家 Brendan Gregg 公開了他用於 AI Agent 的「Performance Prompts」提示詞集。該方法展示如何引導 AI 系統性評估 CPU 剖析（CPU profiles）與火焰圖、精確排序效能瓶頸並產出修復建議，展示了結合底層系統調優實務與 AI 推理能力的實用工作流。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 2,
+          "sourceId": "hn",
+          "sourceTitle": "Performance Prompts",
+          "sources": [
+            "hn",
+            "lobsters-ai"
+          ],
+          "title": "OpenAI 效能專家 Brendan Gregg 公開「Performance Prompts」：引導 AI 分析 CPU 剖析圖",
+          "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+          "weightedScore": 407
+        },
+        {
+          "content": "本文深入分析在 Apple Silicon Mac 硬體架構下實現實用級本地 LLM 推論的平衡策略。作者針對記憶體頻寬限制、量化方案（GGUF 等）的精準度損耗，以及不同推論引擎（llama.cpp、MLX）在日常開發工作流中的資源佔用進行了詳細測試，為開發者提供務實的選型指南。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "\"Good Enough\" Local Inference on Mac",
+          "sources": [
+            "hn"
+          ],
+          "title": "Mac 上的「夠用即可」本地模型推論實踐：架構選擇與效能評測",
+          "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+          "weightedScore": 249
+        },
+        {
+          "content": "這篇技術深度回顧總結了 2026 年大型語言模型的核心演進，涵蓋從純預訓練轉向測試期計算（Test-time Compute）與推理性模型架構的轉變、Agent 實作架構的經驗沉澱，以及量化與推論加速技術的最新進展，協助開發者全面梳理技術架構的發展脈絡。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "raschka-ahead-of-ai",
+          "sourceTitle": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+          "sources": [
+            "raschka-ahead-of-ai"
+          ],
+          "title": "2026 年大語言模型架構回顧：技術突破、實作沉澱與未來展望",
+          "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+          "weightedScore": 100
+        },
+        {
+          "content": "面對運算架構升級與量子運算帶來的潛在威脅，本文深入探討軟體系統中密碼演算法的生命週期遷移策略。內容涵蓋逐步汰換弱雜湊與過時非對稱金鑰演算法的實務挑戰、後量子密碼學（PQC）標準的整合路徑，以及在通訊協議與資料存儲層落實密碼敏捷性（Cryptographic Agility）的工程架構實務。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Ladybird is now available for Windows",
+          "sourceTitle": "Cryptographic Algorithm Transitions",
           "sources": [
             "hn"
           ],
-          "title": "獨立瀏覽器引擎 Ladybird 正式登陸 Windows，拓展跨平台支援",
-          "url": "https://ladybird.org/posts/windows-alpha/",
-          "weightedScore": 882
+          "title": "密碼學演算法遷移指引：從舊式標準過渡至後量子與新世代加密架構",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions",
+          "weightedScore": 696
         }
       ]
     }
@@ -6628,6 +6544,97 @@
       ],
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-01T01:20:54.682Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-01T01:20:54.682Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2027-01-01T01:20:54.682Z",
+      "sourceId": "thenewstack",
+      "sources": [
+        "thenewstack"
+      ],
+      "title": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
+      "url": "https://thenewstack.io/gemini-flash-price-doubles"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-01T01:20:54.682Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-01T01:20:54.682Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-01T01:20:54.682Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn",
+        "lobsters-ai"
+      ],
+      "title": "Performance Prompts",
+      "url": "https://brendangregg.com/blog//2026-12-29/performance-prompts.html"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-01T01:20:54.682Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-01T01:20:54.682Z",
+      "sourceId": "raschka-ahead-of-ai",
+      "sources": [
+        "raschka-ahead-of-ai"
+      ],
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2027-01-01T01:20:54.682Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions"
     }
   ]
 }
