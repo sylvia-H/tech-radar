@@ -594,86 +594,13 @@
     }
   },
   "lastBoardPushAt": "2026-12-29T02:54:46.730Z",
-  "lastNewsPushAt": "2027-01-01T01:20:54.682Z",
+  "lastNewsPushAt": "2027-01-02T01:10:12.334Z",
   "publish": {
     "boardSummary": {
       "generatedAt": "2026-12-29T02:54:46.730Z",
       "summary": "本次榜單共新進 6 個、竄升 1 個（領域分布為 AI 5 個、前後端 2 個）、下降 2 個，由 stablyai/orca 奪下綜合榜 #1。"
     },
     "feed": [
-      {
-        "id": "repo:1106996539:new:2026-12-29",
-        "publishedAt": "2026-12-29T02:54:46.730Z",
-        "title": "nextlevelbuilder/ui-ux-pro-max-skill 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
-      },
-      {
-        "id": "repo:1510069953:new:2026-12-29",
-        "publishedAt": "2026-12-29T02:54:46.730Z",
-        "title": "yetone/alma 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/yetone/alma"
-      },
-      {
-        "id": "repo:1393935935:climbed:2026-12-29",
-        "publishedAt": "2026-12-29T02:54:46.730Z",
-        "title": "Leonxlnx/cinetic 竄升",
-        "type": "board-climbed",
-        "url": "https://github.com/Leonxlnx/cinetic"
-      },
-      {
-        "id": "repo:1162410458:new:2026-12-29",
-        "publishedAt": "2026-12-29T02:54:46.730Z",
-        "title": "Thysrael/Horizon 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/Thysrael/Horizon"
-      },
-      {
-        "id": "repo:1165277268:new:2026-12-29",
-        "publishedAt": "2026-12-29T02:54:46.730Z",
-        "title": "Panniantong/Agent-Reach 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/Panniantong/Agent-Reach"
-      },
-      {
-        "id": "repo:997737944:new:2026-12-29",
-        "publishedAt": "2026-12-29T02:54:46.730Z",
-        "title": "ruvnet/RuView 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/ruvnet/RuView"
-      },
-      {
-        "id": "repo:455229168:new:2026-12-29",
-        "publishedAt": "2026-12-29T02:54:46.730Z",
-        "title": "immich-app/immich 新進榜",
-        "type": "board-new",
-        "url": "https://github.com/immich-app/immich"
-      },
-      {
-        "content": "Ansible 官方元件倉庫 Ansible Galaxy 遭受重大安全侵害，導致服務陷入長期中斷。Ansible 作為廣泛使用的基礎設施配置與自動化工具，其官方 Registry 遭入侵不僅影響開發者與維運團隊拉取角色（Roles）與集合（Collections），更帶來潛在供應鏈安全風險，各團隊應審查相關相依套件與 CI/CD 流程。",
-        "id": "news:https://lava.security/blog/ansible-galaxy-compromise",
-        "publishedAt": "2026-12-29T02:54:46.730Z",
-        "title": "Ansible 官方 Registry 遭遇重大安全入侵，服務中斷影響自動化部署",
-        "type": "news",
-        "url": "https://lava.security/blog/ansible-galaxy-compromise"
-      },
-      {
-        "content": "Python 知名後端框架 FastAPI 正式宣布透過 FastMCP 支援模型脈絡協議（Model Context Protocol, MCP）。這項更新讓開發者能直接在 FastAPI 應用中建立標準化的 MCP 伺服器，將現有的 API 與業務邏輯無縫暴露給支援 MCP 的 LLM 或 AI Agent 作為工具呼叫，大幅簡化 AI 應用開發流程。",
-        "id": "news:https://fastapi.tiangolo.com/tutorial/mcp",
-        "publishedAt": "2026-12-29T02:54:46.730Z",
-        "title": "FastAPI 正式支援 MCP 協議，助開發者快速將 API 接軌 AI Agent",
-        "type": "news",
-        "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
-      },
-      {
-        "content": "社群研究者揭露 Anthropic 的 Claude Desktop 用戶端可能在使用者電腦上執行未公開說明的隱蔽裝置與環境檢查機制。該研究釋出檢測方法與腳本，協助開發者確認自身系統是否曾被掃描，並引發針對 AI 桌面工具隱私權限、遠端遙測與本地系統環境探測界限的廣泛技術與資安討論。",
-        "id": "news:https://github.com/LayoutXML/Umber-Finch-check",
-        "publishedAt": "2026-12-29T02:54:46.730Z",
-        "title": "社群揭露 Claude Desktop 潛在隱蔽裝置檢查，提供工具供用戶自檢",
-        "type": "news",
-        "url": "https://github.com/LayoutXML/Umber-Finch-check"
-      },
       {
         "content": "GitHub 發布技術長文，詳細剖析其重構內部 DNS 系統的架構決策。過往內部 DNS 查詢失敗時，因涉及解析器、權威伺服器與記錄同步系統而極難快速定位根因。GitHub 團隊透過簡化架構層次、消除複雜依賴並強化容錯機制，成功建立高可用且易於觀測的 DNS 基礎設施，為大規模分散式系統架構提供實戰借鑑。",
         "id": "news:https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
@@ -993,252 +920,236 @@
         "title": "密碼學演算法遷移指引：從舊式標準過渡至後量子與新世代加密架構",
         "type": "news",
         "url": "https://csrc.nist.gov/projects/crypto-transitions"
+      },
+      {
+        "content": "OpenAI 的 Codex Desktop 應用程式被發現即使在設定中停用分析功能，仍會將未處理的本地 Git diff 傳送至遠端分析伺服器，引發嚴重的開發者隱私與資料安全疑慮。",
+        "id": "news:https://github.com/openai/codex/issues/71902",
+        "publishedAt": "2027-01-02T01:10:12.334Z",
+        "title": "Codex Desktop 在停用分析時仍傳送 Git diff",
+        "type": "news",
+        "url": "https://github.com/openai/codex/issues/71902"
+      },
+      {
+        "content": "Kubernetes v1.38 引入了一項 alpha 新功能，讓管理者在執行 kubectl drain 時能清楚看到節點排空的進度與完成狀態，方便其他系統元件進行調度與監控。",
+        "id": "news:https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions",
+        "publishedAt": "2027-01-02T01:10:12.334Z",
+        "title": "Kubernetes v1.38 新增節點排空進度回報功能",
+        "type": "news",
+        "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/"
+      },
+      {
+        "content": "Anthropic 官方釋出 Claude 5.6 Sonnet 與 Opus 模型，為開發者與企業用戶帶來效能更強、能力更全面的新一代 AI 模型。",
+        "id": "news:https://simonwillison.net/2026/Dec/21/claude-5-6",
+        "publishedAt": "2027-01-02T01:10:12.334Z",
+        "title": "Anthropic 發布 Claude 5.6 Sonnet 與 Opus",
+        "type": "news",
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+      },
+      {
+        "content": "Anthropic 官方已移除 Claude 中會靜默掃描使用者裝置的功能，此項重大更動有助於恢復開發者對於 AI 桌面工具的隱私信任與合規性。",
+        "id": "news:https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "publishedAt": "2027-01-02T01:10:12.334Z",
+        "title": "Anthropic 移除 Claude 悄悄掃描裝置的功能",
+        "type": "news",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      },
+      {
+        "content": "開源專案 Diffusers.js 正式亮相，讓開發者能夠直接在瀏覽器端執行本機的圖像、影片與音樂生成，拓展前端應用可能性。",
+        "id": "news:https://huggingface.co/blog/diffusersjs",
+        "publishedAt": "2027-01-02T01:10:12.334Z",
+        "title": "Diffusers.js 推出：支援在瀏覽器中進行本機多媒體生成",
+        "type": "news",
+        "url": "https://huggingface.co/blog/diffusersjs"
+      },
+      {
+        "content": "開發者推出開源工具 Trapman，透過設置無盡的蜜罐迷宮來誘捕並防範像是 ARTEX 等新型態的 AI 攻擊代理。",
+        "id": "news:https://github.com/colombo-77/trapman",
+        "publishedAt": "2027-01-02T01:10:12.334Z",
+        "title": "Trapman：針對 AI 攻擊代理的無盡蜜罐迷宮",
+        "type": "news",
+        "url": "https://github.com/colombo-77/trapman"
+      },
+      {
+        "content": "TRELLIS.3 模型正式亮相，帶來更先進的 3D 生成與處理能力，為相關領域的開發與應用提供新工具。",
+        "id": "news:https://microsoft.github.io/TRELLIS.3",
+        "publishedAt": "2027-01-02T01:10:12.334Z",
+        "title": "TRELLIS.3 3D AI 模型正式發布",
+        "type": "news",
+        "url": "https://microsoft.github.io/TRELLIS.3/"
+      },
+      {
+        "content": "bcrypt 共同創作者 Niels Provos 深入分享了過去編寫加密程式碼的實務經驗，並探討確保 AI 代理安全與防範系統故障的架構思維。",
+        "id": "news:https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+        "publishedAt": "2027-01-02T01:10:12.334Z",
+        "title": "bcrypt 共同創作者談加密程式碼、蜜罐與 AI 代理安全",
+        "type": "news",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+      },
+      {
+        "content": "文章深入探討 AI 代理在實際執行任務時的行為表現，分析大眾常稱的「幻覺」現象背後的真實原因與技術運作機制。",
+        "id": "news:https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+        "publishedAt": "2027-01-02T01:10:12.334Z",
+        "title": "AI 代理不會產生幻覺？探討行為模式與本質",
+        "type": "news",
+        "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/"
+      },
+      {
+        "content": "探討 localhost 具備自動子網域的特性與運作方式，為本機軟體開發、測試環境配置及多租戶架構帶來便利性。",
+        "id": "news:https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
+        "publishedAt": "2027-01-02T01:10:12.334Z",
+        "title": "localhost 支援自動子網域功能",
+        "type": "news",
+        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
       }
     ],
     "news": {
-      "generatedAt": "2027-01-01T01:20:54.682Z",
+      "generatedAt": "2027-01-02T01:10:12.334Z",
       "items": [
         {
-          "content": "xAI 正式推出新一代前沿模型 Grok 5，在推理能力、編程輔助與多模態理解方面均帶來顯著提升。作為新旗艦模型，Grok 5 展現了更強大的邏輯推理與複雜任務處理能力，將直接影響依賴 xAI 平台或評估前沿閉源模型能力的開發者生態。",
+          "content": "OpenAI 的 Codex Desktop 應用程式被發現即使在設定中停用分析功能，仍會將未處理的本地 Git diff 傳送至遠端分析伺服器，引發嚴重的開發者隱私與資料安全疑慮。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Grok 5",
+          "sourceTitle": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
           "sources": [
             "hn"
           ],
-          "title": "xAI 正式發布 Grok 5 新一代旗艦 AI 模型",
-          "url": "https://spacexsi.com/news/grok-5",
-          "weightedScore": 669
+          "title": "Codex Desktop 在停用分析時仍傳送 Git diff",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "weightedScore": 972
         },
         {
-          "content": "開源社群迎來超大規模基礎模型 River-1-Base，擁有高達 2.66 兆（2.66T）參數並採開放權重形式釋出。該模型為開源生態提供了少見的超大參數預訓練基座，適合進行深入的架構研究與特定領域微調，為尋求開源大模型方案的開發者提供全新選擇。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "River-1-Base: 2.66T-parameter open-weight model",
-          "sources": [
-            "hn"
-          ],
-          "title": "開源 2.66 兆參數基礎模型 River-1-Base 正式釋出權重",
-          "url": "https://river.ai/river-1-base",
-          "weightedScore": 554
-        },
-        {
-          "content": "Google 宣布自本週五起將 Gemini 3.8 Flash 與 3.6 Flash 的 API 價格調漲一倍。這項異動直接衝擊高度依賴 Flash 系列進行高併發或大規模文字處理的生產端系統，促使開發團隊必須重新試算月度支出、審視模型路由策略，或評估轉向其他高性價比的輕量級替代方案。",
+          "content": "Kubernetes v1.38 引入了一項 alpha 新功能，讓管理者在執行 kubectl drain 時能清楚看到節點排空的進度與完成狀態，方便其他系統元件進行調度與監控。",
           "degraded": false,
           "domain": "devops",
           "sourceCount": 1,
-          "sourceId": "thenewstack",
-          "sourceTitle": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
+          "sourceId": "kubernetes-blog",
+          "sourceTitle": "Kubernetes v1.38: Reporting Node Drain Progress",
           "sources": [
-            "thenewstack"
+            "kubernetes-blog"
           ],
-          "title": "Google 將 Gemini Flash API 價格調漲一倍，大幅推升開發者部署成本",
-          "url": "https://thenewstack.io/gemini-flash-price-doubles/",
-          "weightedScore": 50
+          "title": "Kubernetes v1.38 新增節點排空進度回報功能",
+          "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+          "weightedScore": 100
         },
         {
-          "content": "專為 AI Agent 設計的資源發現規範「Agentic Resource Discovery 1.0」及配套工具 Banyan 正式推出。該規範旨在為自主 AI Agent 提供標準化的協議與介面，使其能自動探索、檢索並安全存取全球開放數據資源，解決缺乏統一數據存取格式與協商標準的痛點。",
+          "content": "Anthropic 官方釋出 Claude 5.6 Sonnet 與 Opus 模型，為開發者與企業用戶帶來效能更強、能力更全面的新一代 AI 模型。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "simonwillison",
+          "sourceTitle": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "sources": [
+            "simonwillison"
+          ],
+          "title": "Anthropic 發布 Claude 5.6 Sonnet 與 Opus",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "weightedScore": 100
+        },
+        {
+          "content": "Anthropic 官方已移除 Claude 中會靜默掃描使用者裝置的功能，此項重大更動有助於恢復開發者對於 AI 桌面工具的隱私信任與合規性。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "Anthropic removes Claude feature that silently scanned your devices",
+          "sources": [
+            "hn"
+          ],
+          "title": "Anthropic 移除 Claude 悄悄掃描裝置的功能",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "weightedScore": 667
+        },
+        {
+          "content": "開源專案 Diffusers.js 正式亮相，讓開發者能夠直接在瀏覽器端執行本機的圖像、影片與音樂生成，拓展前端應用可能性。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "huggingface-blog",
-          "sourceTitle": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "sourceTitle": "Introducing Diffusers.js: local image, video and music generation in your browser",
           "sources": [
             "huggingface-blog"
           ],
-          "title": "Agentic Resource Discovery 1.0 與 Banyan 發布：標準化 AI Agent 連接開放數據規範",
-          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "title": "Diffusers.js 推出：支援在瀏覽器中進行本機多媒體生成",
+          "url": "https://huggingface.co/blog/diffusersjs",
           "weightedScore": 100
         },
         {
-          "content": "社群研究揭露，OpenAI ChatGPT 桌面應用程式在使用者已於設定中明確關閉「模型訓練與資料分析」的情況下，仍會將本地程式碼內容傳送至遠端伺服器。此現象引發重大原始碼外洩與企業資安合規疑慮，開發者在處理機敏專案時應特別檢視客戶端連線行為與權限。",
+          "content": "開發者推出開源工具 Trapman，透過設置無盡的蜜罐迷宮來誘捕並防範像是 ARTEX 等新型態的 AI 攻擊代理。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "ChatGPT Desktop uploads local code with training and analytics off",
+          "sourceTitle": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
           "sources": [
             "hn"
           ],
-          "title": "ChatGPT 桌面版被爆即使關閉訓練與分析選項仍持續上傳本地程式碼",
-          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-          "weightedScore": 1302
+          "title": "Trapman：針對 AI 攻擊代理的無盡蜜罐迷宮",
+          "url": "https://github.com/colombo-77/trapman",
+          "weightedScore": 205
         },
         {
-          "content": "知名系統效能專家 Brendan Gregg 公開了他用於 AI Agent 的「Performance Prompts」提示詞集。該方法展示如何引導 AI 系統性評估 CPU 剖析（CPU profiles）與火焰圖、精確排序效能瓶頸並產出修復建議，展示了結合底層系統調優實務與 AI 推理能力的實用工作流。",
+          "content": "TRELLIS.3 模型正式亮相，帶來更先進的 3D 生成與處理能力，為相關領域的開發與應用提供新工具。",
+          "degraded": false,
+          "domain": "ai",
+          "sourceCount": 1,
+          "sourceId": "hn",
+          "sourceTitle": "TRELLIS.3",
+          "sources": [
+            "hn"
+          ],
+          "title": "TRELLIS.3 3D AI 模型正式發布",
+          "url": "https://microsoft.github.io/TRELLIS.3/",
+          "weightedScore": 665
+        },
+        {
+          "content": "bcrypt 共同創作者 Niels Provos 深入分享了過去編寫加密程式碼的實務經驗，並探討確保 AI 代理安全與防範系統故障的架構思維。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 2,
-          "sourceId": "hn",
-          "sourceTitle": "Performance Prompts",
+          "sourceId": "github-blog-ai-ml",
+          "sourceTitle": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "sources": [
-            "hn",
+            "github-blog-ai-ml",
             "lobsters-ai"
           ],
-          "title": "OpenAI 效能專家 Brendan Gregg 公開「Performance Prompts」：引導 AI 分析 CPU 剖析圖",
-          "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-          "weightedScore": 407
+          "title": "bcrypt 共同創作者談加密程式碼、蜜罐與 AI 代理安全",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "weightedScore": 200
         },
         {
-          "content": "本文深入分析在 Apple Silicon Mac 硬體架構下實現實用級本地 LLM 推論的平衡策略。作者針對記憶體頻寬限制、量化方案（GGUF 等）的精準度損耗，以及不同推論引擎（llama.cpp、MLX）在日常開發工作流中的資源佔用進行了詳細測試，為開發者提供務實的選型指南。",
+          "content": "文章深入探討 AI 代理在實際執行任務時的行為表現，分析大眾常稱的「幻覺」現象背後的真實原因與技術運作機制。",
           "degraded": false,
           "domain": "ai",
           "sourceCount": 1,
-          "sourceId": "hn",
-          "sourceTitle": "\"Good Enough\" Local Inference on Mac",
+          "sourceId": "lobsters-ai",
+          "sourceTitle": "Agents Don’t Hallucinate",
           "sources": [
-            "hn"
+            "lobsters-ai"
           ],
-          "title": "Mac 上的「夠用即可」本地模型推論實踐：架構選擇與效能評測",
-          "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-          "weightedScore": 249
-        },
-        {
-          "content": "這篇技術深度回顧總結了 2026 年大型語言模型的核心演進，涵蓋從純預訓練轉向測試期計算（Test-time Compute）與推理性模型架構的轉變、Agent 實作架構的經驗沉澱，以及量化與推論加速技術的最新進展，協助開發者全面梳理技術架構的發展脈絡。",
-          "degraded": false,
-          "domain": "ai",
-          "sourceCount": 1,
-          "sourceId": "raschka-ahead-of-ai",
-          "sourceTitle": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
-          "sources": [
-            "raschka-ahead-of-ai"
-          ],
-          "title": "2026 年大語言模型架構回顧：技術突破、實作沉澱與未來展望",
-          "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+          "title": "AI 代理不會產生幻覺？探討行為模式與本質",
+          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
           "weightedScore": 100
         },
         {
-          "content": "面對運算架構升級與量子運算帶來的潛在威脅，本文深入探討軟體系統中密碼演算法的生命週期遷移策略。內容涵蓋逐步汰換弱雜湊與過時非對稱金鑰演算法的實務挑戰、後量子密碼學（PQC）標準的整合路徑，以及在通訊協議與資料存儲層落實密碼敏捷性（Cryptographic Agility）的工程架構實務。",
+          "content": "探討 localhost 具備自動子網域的特性與運作方式，為本機軟體開發、測試環境配置及多租戶架構帶來便利性。",
           "degraded": false,
           "domain": "general",
           "sourceCount": 1,
           "sourceId": "hn",
-          "sourceTitle": "Cryptographic Algorithm Transitions",
+          "sourceTitle": "localhost has automatic subdomains",
           "sources": [
             "hn"
           ],
-          "title": "密碼學演算法遷移指引：從舊式標準過渡至後量子與新世代加密架構",
-          "url": "https://csrc.nist.gov/projects/crypto-transitions",
-          "weightedScore": 696
+          "title": "localhost 支援自動子網域功能",
+          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+          "weightedScore": 871
         }
       ]
     }
   },
   "seenNews": [
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-17T02:53:01.850Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Qwen4-Max",
-      "url": "https://qwen.ai/blog?id=qwen4-max"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-17T02:53:01.850Z",
-      "sourceId": "kubernetes-blog",
-      "sources": [
-        "kubernetes-blog"
-      ],
-      "title": "Scheduling the removal of the kube-proxy IPVS backend",
-      "url": "https://kubernetes.io/blog/2026/11/16/ipvs-removal"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-17T02:53:01.850Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "VS Code retires the Local harness in February 2027",
-      "url": "https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-17T02:53:01.850Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "GitHub Copilot models deprecated on November 16, 2026",
-      "url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-17T02:53:01.850Z",
-      "sourceId": "github-changelog-copilot",
-      "sources": [
-        "github-changelog-copilot"
-      ],
-      "title": "Control where GitHub Copilot customizations come from",
-      "url": "https://github.blog/changelog/2026-11-16-control-where-github-copilot-customizations-come-from"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-17T02:53:01.850Z",
-      "sourceId": "huggingface-blog",
-      "sources": [
-        "huggingface-blog"
-      ],
-      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-      "url": "https://huggingface.co/blog/openrouter"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-17T02:53:01.850Z",
-      "sourceId": "reddit-localllama",
-      "sources": [
-        "reddit-localllama"
-      ],
-      "title": "Why download abliterated Flash Next models when LoRA exists?",
-      "url": "https://reddit.com/r/LocalLLaMA/comments/1xxawbh/why_download_abliterated_flash_next_models_when"
-    },
-    {
-      "domain": "devops",
-      "seenAt": "2026-11-17T02:53:01.850Z",
-      "sourceId": "thenewstack",
-      "sources": [
-        "thenewstack"
-      ],
-      "title": "Dax Raad rebuilt his browser tool in Rust for $60. Then memory use fell 97%.",
-      "url": "https://thenewstack.io/opencode-browse-rust-rewrite"
-    },
-    {
-      "domain": "ai",
-      "seenAt": "2026-11-17T02:53:01.850Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use",
-      "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry"
-    },
-    {
-      "domain": "frontend-backend",
-      "seenAt": "2026-11-17T02:53:01.850Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Protomaps: Self-hosting map tiles has gotten cheap and easy",
-      "url": "https://bruceroettgers.eu/blog/protomaps"
-    },
-    {
-      "domain": "general",
-      "seenAt": "2026-11-17T02:53:01.850Z",
-      "sourceId": "hn",
-      "sources": [
-        "hn"
-      ],
-      "title": "Universal XSS in uBlock Origin from website-driven element picker",
-      "url": "https://iter.ca/post/ubo-uxss"
-    },
     {
       "domain": "ai",
       "seenAt": "2026-11-18T02:20:18.033Z",
@@ -6635,6 +6546,107 @@
       ],
       "title": "Cryptographic Algorithm Transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-02T01:10:12.334Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902"
+    },
+    {
+      "domain": "devops",
+      "seenAt": "2027-01-02T01:10:12.334Z",
+      "sourceId": "kubernetes-blog",
+      "sources": [
+        "kubernetes-blog"
+      ],
+      "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+      "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-02T01:10:12.334Z",
+      "sourceId": "simonwillison",
+      "sources": [
+        "simonwillison"
+      ],
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-02T01:10:12.334Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-02T01:10:12.334Z",
+      "sourceId": "huggingface-blog",
+      "sources": [
+        "huggingface-blog"
+      ],
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-02T01:10:12.334Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-02T01:10:12.334Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-02T01:10:12.334Z",
+      "sourceId": "github-blog-ai-ml",
+      "sources": [
+        "github-blog-ai-ml",
+        "lobsters-ai"
+      ],
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong"
+    },
+    {
+      "domain": "ai",
+      "seenAt": "2027-01-02T01:10:12.334Z",
+      "sourceId": "lobsters-ai",
+      "sources": [
+        "lobsters-ai"
+      ],
+      "title": "Agents Don’t Hallucinate",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate"
+    },
+    {
+      "domain": "general",
+      "seenAt": "2027-01-02T01:10:12.334Z",
+      "sourceId": "hn",
+      "sources": [
+        "hn"
+      ],
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost"
     }
   ]
 }
